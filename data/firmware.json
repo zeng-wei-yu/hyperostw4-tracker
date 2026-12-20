@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-20",
   "summary": {
-    "total": 13,
+    "total": 14,
     "stable": 11,
-    "unconfirmed": 2,
+    "unconfirmed": 3,
     "scope": [
       "phone",
       "tablet"
@@ -442,6 +442,29 @@
       ],
       "verification": "台灣 Stable 韌體已上架；下載入口為資訊頁",
       "notes": "Xiaomi Pad Mini 與 Redmi K Pad 使用相同 TURNER 平台及台灣版韌體識別。台灣官方發行時程將 Xiaomi Pad Mini 列入 2026 年 12 月批次。尚未取得可直接寫入的 CDN 檔案網址，因此此處連至韌體資訊頁，不冒充直連。"
+    },
+    {
+      "number": "14",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "POCO X8 Pro Max",
+      "codename": "dash_tw_global",
+      "version": "OS4.0.0.4.XPLTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "韌體索引紀錄日期為 2026-11-12；此日期不代表公開推送日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣測試韌體索引",
+          "url": "https://t.me/s/miui_download?q=%23dash_tw_global"
+        }
+      ],
+      "verification": "已找到台灣 Internal Beta 索引紀錄；尚未確認公開推送",
+      "notes": "已找到台灣分支測試版本 OS4.0.0.4.XPLTWXM，索引日期為 2026-11-12。此前亦有 OS4.0.0.1、OS4.0.0.2、OS4.0.0.3 的測試版本索引紀錄。現階段僅列為 Internal Beta／未確認，不代表已公開推送或一般使用者已收到 OTA；套件下載資訊與 MD5 尚待補充。",
+      "device_type": "phone"
     }
   ],
   "device_types": {
