@@ -31,10 +31,11 @@ fetch("data/firmware.json").then(r => { if (!r.ok) throw Error("資料讀取失�
     const latest = [...stable].sort((a,b)=>(b.release_date||"").localeCompare(a.release_date||"")).slice(0,4);
     $("#latest-firmware").innerHTML = latest.map(x => '<article class="firmware-card"><div class="card-topline"><span class="pill blue">'+(x.device_type==="tablet"?"平板":"手機")+'</span><span class="pill green">'+esc(x.stage)+'</span></div><h3>'+esc(x.device)+'</h3><div class="device-code">'+esc(x.version)+'</div><p class="firmware-notes">發布日期：'+esc(x.release_date||"待核實")+'</p><a class="button" href="firmware.html">查看韌體資料 →</a></article>').join("");
   }
-  const search = $("#firmware-search"), count = $("#result-count");
+  const search = $("#firmware-search"), deviceFilter = $("#device-filter"), count = $("#result-count");
   const render = () => {
     const q = (search?.value || "").trim().toLowerCase();
-    const match = x => [x.device,x.codename,x.version,x.stage,x.android,...(x.models||[])].join(" ").toLowerCase().includes(q);
+    const type = deviceFilter?.value || "all";
+    const match = x => [x.device,x.codename,x.version,x.stage,x.android,...(x.models||[])].join(" ").toLowerCase().includes(q) && (type === "all" || (x.device_type || "phone") === type);
     const a = stable.filter(match), b = pending.filter(match);
     if ($("#stable-firmware")) $("#stable-firmware").innerHTML = a.map(card).join("") || '<p class="empty-state">找不到符合的韌體紀錄</p>';
     if ($("#pending-firmware")) $("#pending-firmware").innerHTML = b.map(card).join("") || '<p class="empty-state">目前沒有符合的待核實紀錄</p>';
@@ -42,6 +43,7 @@ fetch("data/firmware.json").then(r => { if (!r.ok) throw Error("資料讀取失�
   };
   render();
   if (search) search.addEventListener("input",render);
+  if (deviceFilter) deviceFilter.addEventListener("change",render);
 }).catch(() => ["#stable-firmware","#pending-firmware","#latest-firmware"].forEach(s => { const e=$(s); if(e)e.textContent="目前無法載入資料，請稍後再試"; }));
 const quotes = ["你又來啦？新版還在施工喔","這裡不是故障，只是還沒準備好","網站管理員正在努力讓資料保持正確","謝謝你願意等等，更新正在路上"];
 const quote = $("#random-quote");
