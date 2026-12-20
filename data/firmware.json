@@ -63,12 +63,23 @@
       "packages": [
         {
           "type": "Recovery ROM",
-          "size": "9.4 GB"
+          "size": "9.4 GB",
+          "url": "https://bigota.d.miui.com/OS4.0.1.0.XOATWXM/xuanyuan_tw_global-ota_full-OS4.0.1.0.XOATWXM-user-17.0-1815f108fa.zip",
+          "source": "小米官方 CDN 直連；由第三方韌體索引交叉確認"
         }
       ],
       "md5": "1815f108faad2d5985f91718c8c90256",
-      "sources": [],
-      "verification": "來源待核實",
+      "sources": [
+        {
+          "label": "韌體與下載資訊",
+          "url": "https://hyperosupdate.com/firmware/xuanyuan_tw_global-Stable-OS4.0.1.0.XOATWXM"
+        },
+        {
+          "label": "版本資料與官方下載連結核對",
+          "url": "https://xmfirmwareupdater.com/hyperos/xuanyuan/stable/OS4.0.1.0.XOATWXM/"
+        }
+      ],
+      "verification": "台灣 Stable 韌體已上架；Recovery ROM 官方 CDN 下載連結已補齊",
       "device_type": "phone"
     },
     {
