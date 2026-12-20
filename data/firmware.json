@@ -167,17 +167,26 @@
       "android": "Android 17",
       "region": "TWXM",
       "release_date": "2026-12-19",
-      "release_date_note": "依更新發布消息",
+      "release_date_note": "使用者後續提供的更新發布消息日期；Canva v2.0 原始紀錄另標示 2026-12-09，兩者先保留來源差異，待核實。",
       "build_date": "2026-12-01",
       "packages": [
         {
+          "type": "Recovery ROM",
+          "size": "8.2 GB",
+          "source": "Canva v2.0 第二頁原始紀錄",
+          "url": null
+        },
+        {
           "type": "Full OTA",
           "size": "8.2 GB",
-          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global-ota_full-OS4.0.1.0.XOMTWXM-user-17.0-8373410ea4.zip"
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global-ota_full-OS4.0.1.0.XOMTWXM-user-17.0-8373410ea4.zip",
+          "source": "使用者後續提供的下載連結"
         },
         {
           "type": "Fastboot ROM",
-          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global_images_OS4.0.1.0.XOMTWXM_20261201.0000.00_17.0_tw_3cbb9c1b03.tgz"
+          "size": null,
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global_images_OS4.0.1.0.XOMTWXM_20261201.0000.00_17.0_tw_3cbb9c1b03.tgz",
+          "source": "使用者後續提供的下載連結"
         }
       ],
       "md5": "8373410ea4ed41924458c4cf220f5b2a",
@@ -186,10 +195,30 @@
         {
           "label": "更新內容來源",
           "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Canva v2.0 原始紀錄（Recovery 資訊）",
+          "url": null
+        },
+        {
+          "label": "更新內容來源",
+          "url": "https://t.me/TECH_MUKUL/82565"
         }
       ],
       "verification": "版本與發布資訊已收錄",
-      "notes": "Canva 原始紀錄列為 Recovery ROM；現依後續提供的下載資料改列 Full OTA 與 Fastboot ROM，MD5 尚待獨立核對。Fastboot 檔名日期 2026-12-01 為建置日期，與發布日期分開記錄。"
+      "notes": "完整保留不同時間提供的資料：Canva v2.0 原始頁記載 Recovery ROM、8.2 GB、MD5 8373410ea4ed41924458c4cf220f5b2a，日期為 2026-12-09；使用者後續另提供 Full OTA 與 Fastboot ROM 直連，並以 2026-12-19 作為更新消息發布日期。Fastboot 檔名中的 20261201 為建置日期。不同來源的日期與套件資訊不擅自合併成單一已核實結論。",
+      "reported_dates": [
+        {
+          "date": "2026-12-09",
+          "source": "Canva v2.0 第二頁原始紀錄",
+          "note": "原頁標示日期"
+        },
+        {
+          "date": "2026-12-19",
+          "source": "使用者後續提供的更新發布消息",
+          "note": "後續更新消息日期"
+        }
+      ]
     },
     {
       "number": "08",
@@ -277,7 +306,8 @@
         }
       ],
       "verification": "資訊頁已收錄，套件細節待核實",
-      "notes": "目前提供的是資訊頁，並非已核實的直接下載連結。更新內容摘要包含降低系統負載與記憶體使用、改善 CPU/GPU 與介面耗電，以及提升遊戲頻率穩定性。"
+      "notes": "使用者於 2026-12-19 提供台灣版資訊：OS4.0.2.0.XPATWXM、Android 17、代號 nezha_tw_global，適用 Xiaomi 17 Ultra、Xiaomi 17 Ultra Leica、Leitzphone。提供的是 Recovery ROM 資訊頁，並非已核實的直接下載連結。更新內容摘要包含降低系統負載與記憶體使用、改善 CPU/GPU 與介面耗電，以及提升遊戲頻率穩定性。套件大小、安全性更新與實際發布日期仍待核實。",
+      "user_supplied": true
     },
     {
       "number": "11",
