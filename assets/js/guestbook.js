@@ -157,7 +157,7 @@
       const response = await fetch(apiUrl(""), {
         method: "POST",
         headers: headers({ "Content-Type": "application/json", Prefer: "return=minimal" }),
-        body: JSON.stringify({ nickname, message, status: "pending" })
+        body: JSON.stringify({ nickname, message, status: "approved" })
       });
       if (!response.ok) {
         const detail = await response.text();
@@ -166,7 +166,7 @@
       sessionStorage.setItem("hytw_guestbook_last_submit", String(Date.now()));
       form.reset();
       length.textContent = "0／120";
-      setStatus("留言已送出，審核通過後就會出現在留聲機裡", "success");
+      setStatus("留言已公開收錄，謝謝你留下這段話", "success");
     } catch (error) {
       setStatus(error.message || "送出失敗，請稍後再試", "error");
     } finally {
