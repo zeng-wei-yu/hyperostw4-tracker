@@ -51,7 +51,13 @@
   };
   const makeArchiveCard = item => {
     const article = document.createElement("article");
-    article.className = "archive-message";
+    article.className = "archive-message" + (item.is_pinned ? " is-pinned" : "");
+    if (item.is_pinned) {
+      const pin = document.createElement("span");
+      pin.className = "archive-pin-label";
+      pin.textContent = "置頂留言";
+      article.append(pin);
+    }
     const quote = document.createElement("p");
     quote.textContent = item.message;
     const footer = document.createElement("footer");
@@ -78,7 +84,7 @@
       return;
     }
     const start = reset ? 0 : archiveOffset;
-    const url = apiUrl("?select=id,nickname,message,created_at&status=eq.approved&order=created_at.desc&limit=" + pageSize + "&offset=" + start);
+    const url = apiUrl("?select=id,nickname,message,created_at,is_pinned&status=eq.approved&order=is_pinned.desc,created_at.desc&limit=" + pageSize + "&offset=" + start);
     try {
       const response = await fetch(url, { headers: headers() });
       if (!response.ok) throw new Error("留言讀取失敗（" + response.status + "）");
