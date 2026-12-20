@@ -184,3 +184,59 @@
 @media(prefers-reduced-motion:no-preference){.phonograph-platter .record{animation:record-spin 18s linear infinite}@keyframes record-spin{to{transform:rotate(360deg)}}}
 
 .guestbook-history-link{display:block;width:max-content;margin:13px auto 0;color:var(--cyan);font-size:11px;font-weight:700}
+
+/* Combined website history & Easter egg room */
+.easter-archive-page{padding-top:58px;padding-bottom:80px}
+.easter-intro{max-width:850px;margin:0 auto 34px}
+.easter-intro h1{font-size:clamp(35px,6vw,58px);line-height:1.2;letter-spacing:-.04em;margin:14px 0 24px}
+.easter-intro h1 span{display:block;color:var(--cyan)}
+.easter-intro-copy{padding:23px 26px;border:1px solid #55d7e83a;border-radius:17px;background:linear-gradient(145deg,#112b43,#0a1d31)}
+.easter-intro-copy h2{font-size:17px;margin:0 0 12px;color:#eaf5ff}
+.easter-intro-copy p,.easter-story-card p,.easter-fun-card p{font-size:13px;line-height:1.95;color:#b8cadd;margin:8px 0}
+.easter-story-grid{max-width:950px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.easter-story-card{padding:23px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#112b43,#0a1d31)}
+.easter-story-card h2,.easter-fun-section h2{font-size:21px;margin:8px 0 12px}
+.easter-story-card .eyebrow{color:var(--cyan);font-size:9px;letter-spacing:.16em}
+.easter-wide-card{grid-column:1/-1}
+.easter-history-section,.easter-fun-section,.easter-guestbook-section{max-width:950px;margin:65px auto 0}
+.easter-section-heading{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}
+.easter-section-heading h2{font-size:30px;margin:5px 0}
+.easter-section-heading>span{font-size:10px;color:var(--muted)}
+.easter-section-heading p{font-size:12px;color:var(--muted);margin:5px 0}
+.easter-timeline{max-width:none}
+.easter-timeline .history-entry-card h3{font-size:14px;margin:13px 0 2px;color:#e3edf7}
+.easter-timeline .history-entry-card>p{font-weight:400;margin:2px 0 7px;line-height:1.85}
+.easter-fun-card{padding:22px 25px;border:1px solid #55d7e83a;border-radius:17px;background:linear-gradient(135deg,#12334d,#0b1d31)}
+.easter-fun-card p{font-size:14px;margin:5px 0}
+.easter-guestbook-section{padding-top:4px}
+.easter-guestbook-window{width:min(100%,700px);margin:0 auto 18px}
+.easter-guestbook-window .chat-messages{min-height:92px}
+.easter-guestbook-controls{max-width:700px;margin:auto}
+.easter-guestbook-form,.easter-archive-panel{padding:22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#112b43,#0a1d31)}
+.easter-guestbook-form{margin-bottom:14px}
+.easter-guestbook-form .form-field{margin-bottom:13px}
+.easter-guestbook-form input,.easter-guestbook-form textarea{width:100%;border:1px solid #8eabc42b;border-radius:10px;padding:12px 13px;background:#071a2c;color:var(--text);font:inherit;font-size:13px}
+.easter-guestbook-form .form-field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}
+.easter-guestbook-form .field-label-row{display:flex;justify-content:space-between}
+.easter-guestbook-form .field-label-row span{font-size:10px;color:#7892a9}
+.easter-guestbook-form .form-consent{font-size:10px;color:#718aa2;margin:12px 0 0}
+.easter-guestbook-form #form-status{font-size:11px;color:#8ca5bc}
+.easter-guestbook-form #form-status.is-error{color:#ffc28d}
+.easter-guestbook-form #form-status.is-success{color:#6ce0b1}
+.easter-archive-panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}
+.easter-archive-panel-head strong{font-size:13px}
+.easter-archive-panel-head .button{font-size:10px;padding:7px 10px}
+.easter-archive-panel .message-archive-list{grid-template-columns:1fr}
+@media(max-width:760px){
+.easter-archive-page{padding-top:40px;padding-bottom:60px}
+.easter-intro h1{font-size:39px}
+.easter-intro-copy{padding:19px}
+.easter-story-grid{grid-template-columns:1fr}
+.easter-wide-card{grid-column:auto}
+.easter-story-card{padding:19px}
+.easter-history-section,.easter-fun-section,.easter-guestbook-section{margin-top:48px}
+.easter-section-heading{align-items:flex-start;flex-direction:column;gap:4px}
+.easter-section-heading h2{font-size:25px}
+.easter-guestbook-form,.easter-archive-panel{padding:17px}
+.easter-guestbook-form .form-submit-row{align-items:flex-start;flex-direction:column;gap:9px}
+}
