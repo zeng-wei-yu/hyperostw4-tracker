@@ -1,9 +1,9 @@
 /* Public Supabase project settings for the visitor guestbook.
- * The anon key is designed for browser use. Never put a service_role key here.
- * Configure Row Level Security using docs/GUESTBOOK_SETUP.md before enabling submissions.
+ * The publishable key is designed for browser use.
+ * Never put a service_role or secret key here.
  */
 window.HYTW_GUESTBOOK_CONFIG = {
-  supabaseUrl: "",
-  anonKey: "",
+  supabaseUrl: "https://yzheftuuzlpwmsmovelo.supabase.co",
+  anonKey: "sb_publishable_1VQQswlSSd3h0iTB2ykmZA_Vol8A6c3",
   table: "guestbook_messages"
 };
