@@ -51,7 +51,7 @@
   };
   const makeArchiveCard = item => {
     const article = document.createElement("article");
-    article.className = "archive-message" + (item.is_pinned ? " is-pinned" : "");
+    article.className = "archive-message" + (item.is_pinned ? " is-pinned" : "") + (String(item.nickname).trim().toLowerCase() === "chatgpt" ? " is-chatgpt" : "");
     if (item.is_pinned) {
       const pin = document.createElement("span");
       pin.className = "archive-pin-label";
