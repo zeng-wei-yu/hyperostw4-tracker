@@ -51,7 +51,7 @@
   };
   const makeArchiveCard = item => {
     const article = document.createElement("article");
-    article.className = "archive-message" + (item.is_pinned ? " is-pinned" : "") + (String(item.nickname).trim().toLowerCase() === "chatgpt" ? " is-chatgpt" : "");
+    article.className = "archive-message" + (item.is_pinned ? " is-pinned" : "") + (String(item.nickname).trim().toLowerCase() === "chatgpt" ? " is-chatgpt" : "") + (item.id === "c3fcf47b-88d3-4803-95ef-c1520cba36f0" ? " is-owner" : "");
     if (item.is_pinned) {
       const pin = document.createElement("span");
       pin.className = "archive-pin-label";
