@@ -4,3 +4,31 @@
 /* Firmware directory page */
 .firmware-intro{padding:12px 0 24px}.firmware-intro>p{max-width:780px}.firmware-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:28px}.firmware-stats article{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#112b43,#0a1d31);display:flex;align-items:baseline;gap:12px}.firmware-stats strong{font-size:30px;color:var(--cyan);line-height:1}.firmware-stats span{font-size:12px;color:var(--muted)}.firmware-toolbar{margin:24px 0 30px}.firmware-section{margin:35px 0 52px}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:19px}.section-heading h2{font-size:27px;margin:7px 0}.section-heading h2 small{font-size:12px;color:var(--muted);font-weight:500}.section-heading p{font-size:12px;color:var(--muted);margin:0}.firmware-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.firmware-card{min-width:0;padding:21px;background:linear-gradient(145deg,#112b43,#0a1d31);border:1px solid var(--line);border-radius:17px}.firmware-card.is-pending{border-color:#ffb26755;background:linear-gradient(145deg,#30283a,#101e32)}.card-topline{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.record-number{font-size:11px;font-weight:800;color:var(--cyan);letter-spacing:.1em}.verification{font-size:10px;color:var(--muted);margin-left:auto}.firmware-card h3{font-size:19px;margin:13px 0 0}.firmware-card .device-code{overflow-wrap:anywhere}.model-alias{font-size:11px;color:var(--muted);margin:8px 0}.firmware-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:17px;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.firmware-fact{min-width:0}.firmware-fact small{display:block;font-size:10px;color:#819ab2;margin-bottom:3px}.firmware-fact strong{display:block;font-size:11px;overflow-wrap:anywhere;line-height:1.55}.package-list{margin-top:14px}.package-list h4{font-size:11px;color:var(--muted);margin:0 0 7px}.package-list>p{font-size:11px;color:var(--muted);margin:0}.package-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid #ffffff0d;font-size:11px}.package-row span{color:#c8d9e8}.package-row strong{color:var(--cyan);font-size:11px}.package-row a,.card-links a{font-size:10px;color:var(--cyan);border:1px solid #55d7e83b;padding:5px 8px;border-radius:7px}.firmware-notes{font-size:11px;color:var(--muted);line-height:1.7;margin:13px 0 0}.card-links{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.download-warning{display:flex;gap:17px;padding:22px;margin:45px 0 25px;border:1px solid #ffb26744;background:#ffb2670d;border-radius:15px}.warning-symbol{flex:0 0 34px;height:34px;border:1px solid #ffc28d77;border-radius:50%;display:grid;place-items:center;color:#ffc28d;font-weight:800}.download-warning h2{font-size:17px;margin:0 0 5px}.download-warning p{font-size:12px;color:var(--muted);margin:0}.download-warning .actions{margin-top:13px}.empty-state{color:var(--muted);font-size:13px;padding:20px}.pending-section .eyebrow{color:#ffc28d}
 @media(max-width:760px){.firmware-stats{gap:8px}.firmware-stats article{padding:13px 10px;display:block}.firmware-stats strong{display:block;font-size:25px;margin-bottom:5px}.firmware-stats span{font-size:10px}.firmware-grid{grid-template-columns:1fr}.section-heading h2{font-size:23px}.firmware-card{padding:18px}.firmware-facts{gap:10px}.download-warning{padding:17px}.firmware-intro{padding-top:4px}}
+
+/* Easter egg chat room */
+.easter-egg-page{padding-top:55px;padding-bottom:75px}
+.easter-egg-page>p{margin:0 0 22px}
+.chat-window{width:min(100%,460px);margin:12px auto 28px;text-align:left;background:#0b1d30;border:1px solid #55d7e833;border-radius:22px;overflow:hidden;box-shadow:0 20px 65px #0005}
+.chat-top{display:flex;align-items:center;gap:11px;padding:15px 17px;background:#102840;border-bottom:1px solid var(--line)}
+.chat-status{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 12px #6ce0b177}
+.chat-top>div{display:flex;flex-direction:column;flex:1}
+.chat-top strong{font-size:13px}.chat-top small{font-size:10px;color:var(--muted)}
+.chat-menu{color:var(--muted);letter-spacing:2px}
+.chat-messages{display:flex;flex-direction:column;gap:17px;padding:20px 15px;min-height:245px;background:radial-gradient(ellipse at 50% 0%,#16304a88,transparent 70%)}
+.chat-message{display:flex;align-items:flex-start;gap:9px;max-width:94%;animation:chat-in .35s ease both}
+.chat-message:nth-child(2){animation-delay:.08s}.chat-message:nth-child(3){animation-delay:.16s}
+.chat-avatar{width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;background:#21415c;border:1px solid #55d7e855;color:var(--cyan);font-size:11px;font-weight:800}
+.chat-content{min-width:0}
+.chat-meta{display:flex;align-items:center;gap:9px;margin:0 0 5px 3px}
+.chat-meta strong{font-size:10px;color:#c5d8e9}.chat-meta small{font-size:9px;color:#7089a1}
+.chat-bubble{padding:10px 13px;border:1px solid #8db5d51c;background:#142d45;border-radius:4px 14px 14px 14px;color:#e5f0fa;font-size:12px;line-height:1.7;overflow-wrap:anywhere}
+.chat-message.ai .chat-avatar{color:#b8a5ff;border-color:#b8a5ff55;background:#302b50}
+.chat-message.ai .chat-bubble{background:#201f3a;border-color:#b8a5ff2b}
+.chat-message.admin .chat-avatar{color:#ffc28d;border-color:#ffc28d55;background:#49352c}
+.chat-message.admin .chat-bubble{background:#30271f;border-color:#ffc28d2b}
+.chat-message.guest .chat-avatar{color:#8ce1c2;border-color:#8ce1c255;background:#204437}
+.chat-message.data .chat-avatar{color:#8bb8ff;border-color:#8bb8ff55;background:#223858}
+.chat-bottom{display:flex;justify-content:space-between;padding:11px 16px;border-top:1px solid var(--line);background:#0d2237;color:#718ba4;font-size:10px}
+.chat-loading{margin:auto;color:var(--muted);font-size:12px}
+@keyframes chat-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.easter-egg-page{padding:42px 16px 55px}.chat-window{border-radius:18px}.chat-messages{padding:17px 12px;min-height:225px}.chat-message{max-width:100%}}
