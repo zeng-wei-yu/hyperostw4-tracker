@@ -13,7 +13,7 @@ function card(x) {
   const sources = (x.sources || []).map(s => link(s.url,s.label)).join("");
   const deviceType = x.device_type === "tablet" ? "平板" : "手機";
   const models = x.models && x.models.length ? '<p class="model-alias">適用型號：'+x.models.map(esc).join("・")+'</p>' : "";
-  const facts = [["HyperOS 版本",x.version],["Android",x.android],["發布日期",x.release_date||x.release_date_note||"待補／待核實"],["建置日期",x.build_date||"未提供"],["安全性更新",x.security_patch||"尚未提供"],["MD5",x.md5||"待補／待核實"]]
+  const facts = [["HyperOS 4 版本",x.version],["Android",x.android],["發布日期",x.release_date||x.release_date_note||"待補／待核實"],["建置日期",x.build_date||"未提供"],["安全性更新",x.security_patch||"尚未提供"],["MD5",x.md5||"待補／待核實"]]
     .map(([k,v]) => '<div class="firmware-fact"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("");
   return '<article class="firmware-card '+(x.category==="unconfirmed"?"is-pending":"")+'"><div class="card-topline"><span class="record-number">#'+esc(x.number)+'</span><span class="pill blue">'+deviceType+'</span><span class="pill '+(x.category==="unconfirmed"?"orange":"green")+'">'+esc(x.stage)+'</span><span class="verification">'+esc(x.verification||"狀態待確認")+'</span></div><h3>'+esc(x.device)+'</h3><div class="device-code">'+esc(x.codename)+' · '+esc(x.region||"TWXM")+'</div>'+models+'<div class="firmware-facts">'+facts+'</div>'+(packages?'<div class="package-list"><h4>套件／大小</h4>'+packages+'</div>':'<div class="package-list"><h4>套件／大小</h4><p>待補／待核實</p></div>')+(x.notes?'<p class="firmware-notes">'+esc(x.notes)+'</p>':"")+(sources?'<div class="card-links">'+sources+'</div>':"")+'</article>';
 }
