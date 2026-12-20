@@ -48,7 +48,9 @@
         }
       ],
       "verification": "已有來源索引",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-15/pc/2fb551f068f8de5461069dab5cf84556.jpg?f=webp",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "02",
@@ -80,7 +82,9 @@
         }
       ],
       "verification": "台灣 Stable 韌體已上架；Recovery ROM 官方 CDN 下載連結已補齊",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-15-ultra/pc/8d37a7f2e7af06521ae6b5f32924d141.jpg",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "03",
@@ -115,7 +119,9 @@
       "verification": "Stable／Pilot 分批推送；以裝置 OTA 為準",
       "device_type": "phone",
       "security_patch": "2026-12",
-      "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。"
+      "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17/pc/cbsuibuswegr87t387t76tfsvcshvaygu.png?q=100",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "04",
@@ -141,7 +147,9 @@
         }
       ],
       "verification": "已有來源索引",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-15t-pro/pc/43ae224614d1cd4bd3d99d187ef0feca.jpg",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "05",
@@ -186,7 +194,9 @@
       "verification": "Stable；Recovery 與 Fastboot 已有下載資訊",
       "device_type": "phone",
       "security_patch": "2026-11",
-      "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。"
+      "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17t-pro/pc/screen01-bg.png",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "06",
@@ -212,7 +222,9 @@
         }
       ],
       "verification": "已有來源索引",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f7-pro/pc/1e7c743971c5d34b1d27e82b5c070da1.jpg",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "07",
@@ -272,7 +284,9 @@
           "note": "後續更新消息日期"
         }
       ],
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f7-ultra/PC/705a27ca864053389f86eb033b19e000.jpg",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "08",
@@ -298,7 +312,9 @@
         }
       ],
       "verification": "已有來源索引",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f8-ultra/pc/ac50e5698c4d521bccb27cfe62dad362.jpg",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "09",
@@ -330,7 +346,9 @@
       ],
       "verification": "MD5 待補／待核實",
       "notes": "與 Redmi K90 為同一機型系列。",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/550_operator_sg/16/11/2025/2b8e8a7404eee32e1034bce875893472.png",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "10",
@@ -370,7 +388,9 @@
       "notes": "台灣版 OS4.0.2.0.XPATWXM，Android 17，安全性更新 2026-12。韌體索引資料記載發布日期 2026-12-14；12/19 為社群更新消息日期，兩者意義不同。Recovery ROM 9.6 GB，MD5 已取得。",
       "user_supplied": true,
       "device_type": "phone",
-      "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期"
+      "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17-ultra/pc/489eb45a3fd47a6c3c09a0a94fa5bace.jpg",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "11",
@@ -387,7 +407,9 @@
       "sources": [],
       "verification": "使用者回報，未獨立核實",
       "notes": "日期、套件、大小與 MD5 待補／待核實。不將 Global 或 EEA 版本誤列為台灣版本。",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f7/pc/837222dcf1c0c4a47659f44e9ac81b2a.jpg",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "12",
@@ -414,7 +436,9 @@
       ],
       "verification": "使用者回報，待核實",
       "notes": "發布日期、套件類型與 MD5 待補／待核實。",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x7-pro/pc/1a097d170ec6940798552eee961fc641.png",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "13",
@@ -452,7 +476,9 @@
         }
       ],
       "verification": "台灣 Stable 韌體已上架；下載入口為資訊頁",
-      "notes": "Xiaomi Pad Mini 與 Redmi K Pad 使用相同 TURNER 平台及台灣版韌體識別。台灣官方發行時程將 Xiaomi Pad Mini 列入 2026 年 12 月批次。尚未取得可直接寫入的 CDN 檔案網址，因此此處連至韌體資訊頁，不冒充直連。"
+      "notes": "Xiaomi Pad Mini 與 Redmi K Pad 使用相同 TURNER 平台及台灣版韌體識別。台灣官方發行時程將 Xiaomi Pad Mini 列入 2026 年 12 月批次。尚未取得可直接寫入的 CDN 檔案網址，因此此處連至韌體資訊頁，不冒充直連。",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-pad-mini/pc/741a8549e84553c6d99008197f48940e.png",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     },
     {
       "number": "14",
@@ -475,7 +501,9 @@
       ],
       "verification": "已找到台灣 Internal Beta 索引紀錄；尚未確認公開推送",
       "notes": "已找到台灣分支測試版本 OS4.0.0.4.XPLTWXM，索引日期為 2026-11-12。此前亦有 OS4.0.0.1、OS4.0.0.2、OS4.0.0.3 的測試版本索引紀錄。現階段僅列為 Internal Beta／未確認，不代表已公開推送或一般使用者已收到 OTA；套件下載資訊與 MD5 尚待補充。",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x8-pro-max/pc/6d1b661a2f437894cff49de1b5c756c7.jpg",
+      "image_source": "Xiaomi／POCO 官方產品頁"
     }
   ],
   "device_types": {
