@@ -11,7 +11,7 @@
   const sample = {
     id: "sample-note",
     nickname: "匿名旅人",
-    message: "謝謝這個追蹤站，讓每次更新都不再錯過。祝 HyperOS 越來越順！",
+    message: "每一則留言，都是這個社群留下的聲音。",
     created_at: "2026-12-20T00:00:00+08:00"
   };
   const form = $("#guestbook-form");
