@@ -1,42 +1,325 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "last_updated": "2026-12-20",
+  "summary": {
+    "total": 12,
+    "stable": 10,
+    "unconfirmed": 2
+  },
+  "sections": {
+    "stable": {
+      "label": "STABLE · 已有來源或索引",
+      "title": "已收錄韌體紀錄",
+      "description": "Stable 版本與已有來源或索引的紀錄。來源連結為外部網站，本站不代管任何檔案。"
+    },
+    "unconfirmed": {
+      "label": "UNCONFIRMED · 待核實",
+      "title": "未確認機型／使用者回報",
+      "description": "尚未獨立確認，不視為官方發布。"
+    }
+  },
   "firmware": [
     {
-      "device": "POCO F7 Ultra",
-      "codename": "miro",
-      "region": "Taiwan",
-      "version": "OS4.0.1.0.XOMTWXM",
+      "number": "01",
+      "category": "stable",
+      "stage": "Stable",
+      "device": "Xiaomi 15",
+      "codename": "dada_tw_global",
+      "version": "OS4.0.1.0.XOCTWXM",
       "android": "Android 17",
-      "status": "Full Release",
-      "security_patch": "2026-11",
-      "release_date": "2026-12-19",
-      "build_date": "2026-12-01",
-      "package_size": "8.2 GB",
-      "downloads": {
-        "full_ota": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global-ota_full-OS4.0.1.0.XOMTWXM-user-17.0-8373410ea4.zip",
-        "fastboot": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global_images_OS4.0.1.0.XOMTWXM_20261201.0000.00_17.0_tw_3cbb9c1b03.tgz"
-      },
-      "changelog": "https://t.me/TECH_MUKUL/82565",
-      "notes": "Fastboot 檔名顯示建置日期為 2026-12-01，與消息發布日期分開記錄。"
+      "region": "TWXM",
+      "release_date": "2026-12-14",
+      "release_date_note": "來源標示日期",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "8.6 GB"
+        }
+      ],
+      "md5": "85bfe8fa86f2062eaa469dac9924e23c",
+      "sources": [
+        {
+          "label": "韌體來源",
+          "url": "https://hyperosupdate.com/firmware/dada_tw_global-Stable-OS4.0.1.0.XOCTWXM"
+        }
+      ],
+      "verification": "已有來源索引"
     },
     {
+      "number": "02",
+      "category": "stable",
+      "stage": "Stable",
+      "device": "Xiaomi 15 Ultra",
+      "codename": "xuanyuan_tw_global",
+      "version": "OS4.0.1.0.XOATWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-11",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "9.4 GB"
+        }
+      ],
+      "md5": "1815f108faad2d5985f91718c8c90256",
+      "sources": [],
+      "verification": "來源待核實"
+    },
+    {
+      "number": "03",
+      "category": "stable",
+      "stage": "Stable",
+      "device": "Xiaomi 17",
+      "codename": "pudding_tw_global",
+      "version": "OS4.0.2.0.XPCTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "索引日期 2026-12-14（實際發布日期待核實）",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "HyperOS 4 索引",
+          "url": "https://hyperosupdate.com/hyperos-4.0"
+        }
+      ],
+      "verification": "欄位待補／待核實"
+    },
+    {
+      "number": "04",
+      "category": "stable",
+      "stage": "Stable",
+      "device": "Xiaomi 15T Pro",
+      "codename": "klimt_tw_global",
+      "version": "OS4.0.1.0.XOSTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-14",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "7.6 GB"
+        }
+      ],
+      "md5": "b5ff0aae8c816aa679d070f780b13862",
+      "sources": [
+        {
+          "label": "韌體來源",
+          "url": "https://hyperosupdate.com/firmware/klimt_tw_global-Stable-OS4.0.1.0.XOSTWXM"
+        }
+      ],
+      "verification": "已有來源索引"
+    },
+    {
+      "number": "05",
+      "category": "stable",
+      "stage": "Stable / Public",
+      "device": "Xiaomi 17T Pro",
+      "codename": "warhol_tw_global",
+      "version": "OS4.0.1.0.XPSTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "12-08 使用者回報，待核實",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "參考來源",
+          "url": "https://xiaomifirmware.com/news/hyperos-4-global-rollout-status/"
+        }
+      ],
+      "verification": "使用者回報，待核實"
+    },
+    {
+      "number": "06",
+      "category": "stable",
+      "stage": "Stable",
+      "device": "POCO F7 Pro",
+      "codename": "zorn_tw_global",
+      "version": "OS4.0.1.0.XOKTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-11",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "6.8 GB"
+        }
+      ],
+      "md5": "f9117548c129f2d39ae47a68e758bb80",
+      "sources": [
+        {
+          "label": "韌體來源",
+          "url": "https://hyperosupdate.com/firmware/zorn_tw_global-Stable-OS4.0.1.0.XOKTWXM"
+        }
+      ],
+      "verification": "已有來源索引"
+    },
+    {
+      "number": "07",
+      "category": "stable",
+      "stage": "Full Release",
+      "device": "POCO F7 Ultra",
+      "codename": "miro_tw_global",
+      "version": "OS4.0.1.0.XOMTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-19",
+      "release_date_note": "依更新發布消息",
+      "build_date": "2026-12-01",
+      "packages": [
+        {
+          "type": "Full OTA",
+          "size": "8.2 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global-ota_full-OS4.0.1.0.XOMTWXM-user-17.0-8373410ea4.zip"
+        },
+        {
+          "type": "Fastboot ROM",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global_images_OS4.0.1.0.XOMTWXM_20261201.0000.00_17.0_tw_3cbb9c1b03.tgz"
+        }
+      ],
+      "md5": "8373410ea4ed41924458c4cf220f5b2a",
+      "security_patch": "2026-11",
+      "sources": [
+        {
+          "label": "更新內容來源",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        }
+      ],
+      "verification": "版本與發布資訊已收錄",
+      "notes": "Canva 原始紀錄列為 Recovery ROM；現依後續提供的下載資料改列 Full OTA 與 Fastboot ROM，MD5 尚待獨立核對。Fastboot 檔名日期 2026-12-01 為建置日期，與發布日期分開記錄。"
+    },
+    {
+      "number": "08",
+      "category": "stable",
+      "stage": "Stable",
+      "device": "POCO F8 Ultra",
+      "codename": "myron_tw_global",
+      "version": "OS4.0.1.0.XPMTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-02",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "8.7 GB"
+        }
+      ],
+      "md5": "05b5dcf568c8c3bfe6ce5e75a5222389",
+      "sources": [
+        {
+          "label": "韌體來源",
+          "url": "https://hyperosupdate.com/firmware/myron_tw_global-Stable-OS4.0.1.0.XPMTWXM"
+        }
+      ],
+      "verification": "已有來源索引"
+    },
+    {
+      "number": "09",
+      "category": "stable",
+      "stage": "Stable",
+      "device": "POCO F8 Pro",
+      "codename": "annibale_tw_global",
+      "version": "OS4.0.2.0.XPKTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-11-26",
+      "release_date_note": "Recovery 發布日期；Fastboot 索引日期 2026-11-15",
+      "packages": [
+        {
+          "type": "Fastboot ROM",
+          "size": "9.4 GB"
+        },
+        {
+          "type": "Recovery ROM",
+          "size": "7.6 GB"
+        }
+      ],
+      "md5": null,
+      "sources": [
+        {
+          "label": "韌體來源",
+          "url": "https://hyperosupdate.com/firmware/annibale_tw_global-Stable-OS4.0.2.0.XPKTWXM"
+        }
+      ],
+      "verification": "MD5 待補／待核實",
+      "notes": "與 Redmi K90 為同一機型系列。"
+    },
+    {
+      "number": "10",
+      "category": "stable",
+      "stage": "Stable",
       "device": "Xiaomi 17 Ultra 系列",
-      "models": ["Xiaomi 17 Ultra", "Xiaomi 17 Ultra Leica", "Leitzphone"],
+      "models": [
+        "Xiaomi 17 Ultra",
+        "Xiaomi 17 Ultra Leica",
+        "Leitzphone"
+      ],
       "codename": "nezha_tw_global",
-      "region": "Taiwan",
       "version": "OS4.0.2.0.XPATWXM",
       "android": "Android 17",
-      "status": "狀態待進一步核實",
-      "security_patch": null,
+      "region": "TWXM",
       "release_date": "2026-12-19",
-      "build_date": null,
-      "package_size": null,
-      "downloads": {
-        "recovery_info": "https://memeosupdates.com/hyperos/nezha/version/OS4.0.2.0.XPATWXM"
-      },
-      "changelog": null,
-      "notes": "目前提供的是 Recovery ROM 資訊頁，並非已核實的直接下載連結。更新內容摘要包含降低系統負載與記憶體使用、改善 CPU/GPU 與介面耗電，以及提升遊戲頻率穩定性。"
+      "packages": [
+        {
+          "type": "Recovery ROM 資訊頁",
+          "url": "https://memeosupdates.com/hyperos/nezha/version/OS4.0.2.0.XPATWXM"
+        }
+      ],
+      "md5": null,
+      "security_patch": null,
+      "sources": [
+        {
+          "label": "Recovery ROM 資訊頁",
+          "url": "https://memeosupdates.com/hyperos/nezha/version/OS4.0.2.0.XPATWXM"
+        }
+      ],
+      "verification": "資訊頁已收錄，套件細節待核實",
+      "notes": "目前提供的是資訊頁，並非已核實的直接下載連結。更新內容摘要包含降低系統負載與記憶體使用、改善 CPU/GPU 與介面耗電，以及提升遊戲頻率穩定性。"
+    },
+    {
+      "number": "10",
+      "category": "unconfirmed",
+      "stage": "未確認",
+      "device": "POCO F7",
+      "codename": "onyx_tw_global",
+      "version": "OS4.0.0.1.XOLTWXM（Public Beta）／OS4.0.0.2.XOLTWXM（Internal Beta）",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "packages": [],
+      "md5": null,
+      "sources": [],
+      "verification": "使用者回報，未獨立核實",
+      "notes": "日期、套件、大小與 MD5 待補／待核實。不將 Global 或 EEA 版本誤列為台灣版本。"
+    },
+    {
+      "number": "11",
+      "category": "unconfirmed",
+      "stage": "未確認",
+      "device": "POCO X7 Pro",
+      "codename": "rodin_tw_global",
+      "version": "OS4.0.1.0.XOJTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "packages": [
+        {
+          "type": "套件類型待確認",
+          "size": "7.1 GB"
+        }
+      ],
+      "md5": null,
+      "sources": [
+        {
+          "label": "Threads 回報",
+          "url": "https://www.threads.com/share/GFLLCtpDQ"
+        }
+      ],
+      "verification": "使用者回報，待核實",
+      "notes": "發布日期、套件類型與 MD5 待補／待核實。"
     }
   ]
 }
