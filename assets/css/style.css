@@ -158,6 +158,8 @@
 .privacy-note strong{font-size:11px;color:#ffc994}.privacy-note p{font-size:11px;color:#9eacb9;margin:3px 0 0;line-height:1.7}
 .message-archive-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .archive-message{padding:17px 18px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#112b43,#0a1d31)}
+.archive-message.is-pinned{border-color:#48c9df88;box-shadow:inset 3px 0 0 #48c9df}
+.archive-pin-label{display:inline-flex;align-items:center;width:max-content;margin:0 0 10px;padding:3px 8px;border:1px solid #48c9df66;border-radius:999px;color:#72dced;font-size:9px;letter-spacing:.06em}
 .archive-message p{font-size:12px;line-height:1.8;color:#d8e5f0;margin:0 0 13px;overflow-wrap:anywhere}
 .archive-message footer{display:flex;justify-content:space-between;gap:10px;border:0;background:none;padding:0}
 .archive-message strong{font-size:10px;color:#a9c0d5}.archive-message time{font-size:9px;color:#7089a1}
