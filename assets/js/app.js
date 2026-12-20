@@ -45,7 +45,20 @@ fetch("data/firmware.json").then(r => { if (!r.ok) throw Error("資料讀取失�
   if (search) search.addEventListener("input",render);
   if (deviceFilter) deviceFilter.addEventListener("change",render);
 }).catch(() => ["#stable-firmware","#pending-firmware","#latest-firmware"].forEach(s => { const e=$(s); if(e)e.textContent="目前無法載入資料，請稍後再試"; }));
-const quotes = ["你又來啦？新版還在施工喔","這裡不是故障，只是還沒準備好","網站管理員正在努力讓資料保持正確","謝謝你願意等等，更新正在路上"];
-const quote = $("#random-quote");
-if (quote) quote.textContent = quotes[Math.floor(Math.random()*quotes.length)];
+const chat = $("#random-chat");
+if (chat) {
+  const speakers = [
+    {name:"鮪魚",avatar:"鮪",kind:"tuna",lines:["我只是路過，真的沒有要檢查網站進度 🤫","今天的韌體資料有更新嗎？我來巡一下","這個彩蛋室以後還能藏更多東西吧","先別催，讓網站慢慢長大啦"]},
+    {name:"ChatGPT",avatar:"AI",kind:"ai",lines:["我有在施工，沒有在偷懶……大概","這個按鈕看起來很正常，我們先不要碰它","我建議先驗收，畢竟上次有人太急著發布","我只是程式碼，為什麼還要負責聊天啦"]},
+    {name:"網頁管理員",avatar:"管",kind:"admin",lines:["本聊天室目前沒有客服，請自行享受安靜","網站還在打磨中，請勿敲打螢幕","今日公告：沒有公告也是一種公告","我只是想安靜地維護網站，真的"]},
+    {name:"路過的訪客",avatar:"客",kind:"guest",lines:["咦？這裡怎麼還有聊天室","我是不是發現隱藏頁面了","有人知道這裡可以點什麼嗎？","我本來只想查個更新，結果迷路了"]},
+    {name:"資料整理員",avatar:"DB",kind:"data",lines:["TWXM，記得是 TWXM，不要看錯區域","這筆資料還在核實，先不要急著下結論","資料可以慢慢補，正確比較重要","今天也要跟 MD5 和版本號和平相處"]}
+  ];
+  const shuffled = [...speakers].sort(() => Math.random() - .5).slice(0,3);
+  chat.innerHTML = shuffled.map((s,i) => {
+    const line = s.lines[Math.floor(Math.random()*s.lines.length)];
+    const time = ["剛剛","現在","1 分鐘前"][i];
+    return '<article class="chat-message '+s.kind+'"><div class="chat-avatar">'+s.avatar+'</div><div class="chat-content"><div class="chat-meta"><strong>'+s.name+'</strong><small>'+time+'</small></div><div class="chat-bubble">'+line+'</div></div></article>';
+  }).join("");
+}
 })();
