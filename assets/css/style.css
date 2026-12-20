@@ -240,3 +240,9 @@
 .easter-guestbook-form,.easter-archive-panel{padding:17px}
 .easter-guestbook-form .form-submit-row{align-items:flex-start;flex-direction:column;gap:9px}
 }
+
+/* Guestbook archive is part of the public message room */
+.easter-guestbook-window .easter-archive-panel{padding:18px 20px 22px;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent}
+.easter-guestbook-window .easter-archive-panel-head{margin-bottom:13px}
+.easter-guestbook-window .message-archive-list{grid-template-columns:1fr}
+@media(max-width:760px){.easter-guestbook-window .easter-archive-panel{padding:16px 13px 19px}}
