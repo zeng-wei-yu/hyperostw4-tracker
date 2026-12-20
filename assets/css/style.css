@@ -169,8 +169,8 @@
 .archive-message.is-owner strong{color:#b9e8ff}
 .archive-message.is-owner p{color:#e1f4ff}
 .archive-message.is-owner .archive-pin-label{border-color:#8bd5ff88;color:#b9e8ff}
-.archive-message.is-friend{border-color:#ff5555;background:#ff0000;box-shadow:inset 3px 0 0 #ffffff,0 0 20px #ff000055}
-.archive-message.is-friend.is-pinned{border-color:#ff7777;box-shadow:inset 3px 0 0 #ffffff,0 0 24px #ff000077}
+.archive-message.is-friend{border-color:#ff5555;background:rgba(255,0,0,.6);box-shadow:inset 3px 0 0 #ffffff,0 0 14px #ff000033}
+.archive-message.is-friend.is-pinned{border-color:#ff7777;box-shadow:inset 3px 0 0 #ffffff,0 0 16px #ff000044}
 .archive-message.is-friend strong{color:#ffffff}
 .archive-message.is-friend p{color:#ffffff}
 .archive-message.is-friend .archive-pin-label{border-color:#ffffff99;color:#ffffff}
