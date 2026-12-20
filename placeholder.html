@@ -4,29 +4,74 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#071426">
-<title>彩蛋室｜台灣 HyperOS 追蹤站</title>
+<meta name="description" content="把想說的話，交給台灣 HyperOS 追蹤站的留聲機">
+<title>話語留聲機｜台灣 HyperOS 追蹤站</title>
 <link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/guestbook-config.js" defer></script>
 <script src="assets/js/app.js" defer></script>
+<script src="assets/js/guestbook.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="index.html"><span class="brand-mark">HY<br>TW</span><span>台灣 HyperOS 追蹤站<small>TAIWAN HYPEROS TRACKER</small></span></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">選單 ☰</button>
-<nav id="site-nav"><a href="index.html">首頁</a><a href="firmware.html">韌體列表</a><a href="labels.html">標籤說明</a><a href="report.html">回報窗口</a><a class="active" href="placeholder.html">✳ 彩蛋室</a></nav>
+<nav id="site-nav"><a href="index.html">首頁</a><a href="firmware.html">韌體列表</a><a href="labels.html">標籤說明</a><a href="report.html">回報窗口</a><a class="active" href="placeholder.html">✳ 留言本</a></nav>
 </div></header>
-<main class="placeholder easter-egg-page">
-<div class="orbit">✳</div>
-<div class="eyebrow">A LITTLE SPACE FOR LATER</div>
-<h1>你闖進了<span>彩蛋室</span></h1>
-<p>這裡偶爾有人聊天，內容嘛……每次都不太一樣</p>
-<section class="chat-window" aria-label="隨機聊天室">
-<div class="chat-top"><span class="chat-status"></span><div><strong>HYTW 小聊天室</strong><small>幾個人正在這裡閒聊</small></div><span class="chat-menu">•••</span></div>
-<div id="random-chat" class="chat-messages" aria-live="polite">
-<div class="chat-loading">正在看看今天誰在聊天…</div>
-</div>
-<div class="chat-bottom"><span>這裡暫時只能旁聽</span><span>✳</span></div>
+<main class="guestbook-page">
+<section class="guestbook-hero">
+<div class="guestbook-kicker"><span class="kicker-dot"></span> HY / TW · MESSAGE ARCHIVE · v2.0</div>
+<h1>話語<span>留聲機</span></h1>
+<p class="guestbook-intro">把想說的話，交給留聲機。<br>每一則留言，都是一張從唱盤滑出的紙條。</p>
+<div class="guestbook-actions"><a class="button primary" href="#leave-message">留下話語 <span aria-hidden="true">↗</span></a><a class="guestbook-text-link" href="#message-archive">瀏覽歷史留言 <span aria-hidden="true">→</span></a></div>
+<div class="guestbook-concept-note">留言本概念將延續至 v2.1 彩蛋頁</div>
 </section>
-<a class="button primary" href="history.html">前往 GitHub Pages 上的 History →</a>
+
+<section class="phonograph-stage" aria-label="留聲機與訪客留言">
+<div class="phonograph-wrap" aria-hidden="true">
+<div class="phonograph-caption"><span>HYTW · ARCHIVE NO. 001</span><span>PLAYING A MESSAGE</span></div>
+<div class="phonograph">
+<div class="phonograph-horn"><span></span></div>
+<div class="phonograph-base">
+<div class="phonograph-platter"><div class="record"><span class="record-label">HY<br><small>TW</small></span><i class="record-groove groove-one"></i><i class="record-groove groove-two"></i></div><span class="record-spindle"></span></div>
+<div class="tonearm"><span class="tonearm-head"></span></div>
+<div class="phonograph-controls"><span class="control-knob"></span><span class="control-label">MESSAGE / 01</span><span class="control-light"></span></div>
+</div>
+<div class="phonograph-foot foot-left"></div><div class="phonograph-foot foot-right"></div>
+</div>
+<div class="phonograph-glow"></div>
+<p class="phonograph-smallprint">A LITTLE NOTE, KEPT IN TIME</p>
+</div>
+
+<article class="message-slip" aria-live="polite">
+<div class="slip-topline"><span>此刻從唱盤滑出的一則留言</span><span class="slip-index" id="featured-index">NO. 001</span></div>
+<div class="slip-decoration" aria-hidden="true">“</div>
+<blockquote id="featured-message">謝謝這個追蹤站，讓每次更新都不再錯過。祝 HyperOS 越來越順！</blockquote>
+<div class="slip-footer"><div><strong id="featured-nickname">匿名旅人</strong><time id="featured-date" datetime="2026-12-20">2026.12.20</time></div><span class="slip-stamp">HY / TW<br>留聲典藏</span></div>
+<div class="slip-controls"><button class="button" id="random-message" type="button">再抽一則 <span aria-hidden="true">⟳</span></button><span id="message-counter">等待留言資料</span></div>
+</article>
+</section>
+
+<section class="guestbook-form-section" id="leave-message">
+<div class="section-heading guestbook-heading"><div><div class="eyebrow">LEAVE YOUR WORDS</div><h2>留下話語</h2></div><span>YOUR NOTE MATTERS</span></div>
+<div class="guestbook-form-card">
+<p class="form-lead">寫下一句想對這個社群說的話。經過確認後，它可能會成為下一張從留聲機裡滑出的紙條。</p>
+<form id="guestbook-form">
+<div class="form-field"><label for="guest-nickname">暱稱</label><input id="guest-nickname" name="nickname" type="text" maxlength="20" placeholder="例如：小夜燈" autocomplete="nickname" required></div>
+<div class="form-field"><div class="field-label-row"><label for="guest-message">想說的話</label><span id="message-length">0／120</span></div><textarea id="guest-message" name="message" rows="4" maxlength="120" placeholder="在這裡寫下你的留言…" required></textarea></div>
+<div class="guestbook-honeypot" aria-hidden="true"><label for="guest-website">網站</label><input id="guest-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<div class="form-submit-row"><button class="button primary" id="submit-message" type="submit">送出留言 <span aria-hidden="true">→</span></button><span id="form-status" role="status" aria-live="polite">送出後將進入審核流程</span></div>
+<p class="form-consent">送出即表示你同意留言可能經過審核，並在公開顯示時一併展示暱稱。</p>
+</form>
+</div>
+<aside class="privacy-note"><span class="privacy-icon" aria-hidden="true">i</span><div><strong>隱私與審核</strong><p>留言可能會先經過審核才會顯示。請勿填寫個人或敏感資料，例如電話、住址或帳號密碼。</p></div></aside>
+</section>
+
+<section class="message-archive-section" id="message-archive">
+<div class="section-heading guestbook-heading"><div><div class="eyebrow">THE ARCHIVE</div><h2>更早留下的話</h2></div><span id="archive-count">MESSAGE ARCHIVE</span></div>
+<div id="message-archive-list" class="message-archive-list"><p class="archive-empty">留聲機正在等待第一批公開留言</p></div>
+<button class="button archive-more" id="load-more-messages" type="button" hidden>瀏覽更早留言 ↓</button>
+</section>
+<p class="guestbook-version-note">本頁為 v2.0 留言本實裝版型，留言資料將獨立保存，並延續至 v2.1 彩蛋頁。</p>
 </main>
 <footer><div class="container foot"><b>HY / TW <small>台灣 HyperOS 追蹤站</small></b><p>非官方資訊整理平台，與 Xiaomi 無隸屬或合作關係。</p><span>© <span data-year></span></span></div></footer>
 </body></html>
