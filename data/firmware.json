@@ -2,8 +2,8 @@
   "schema_version": 2,
   "last_updated": "2026-12-20",
   "summary": {
-    "total": 12,
-    "stable": 10,
+    "total": 13,
+    "stable": 11,
     "unconfirmed": 2,
     "scope": [
       "phone",
@@ -80,18 +80,31 @@
       "version": "OS4.0.2.0.XPCTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": null,
-      "release_date_note": "索引日期 2026-12-14（實際發布日期待核實）",
-      "packages": [],
+      "release_date": "2026-12-14",
+      "release_date_note": "索引日期與韌體頁一致；部分來源將推送階段標示為 Pilot／分批推送",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "8.3 GB",
+          "url": "https://xiaomifirmware.com/firmware/pudding/os4-0-2-0-xpctwxm/",
+          "source": "韌體資訊頁；下載檔名已確認，頁面提供下載入口"
+        }
+      ],
       "md5": null,
       "sources": [
         {
-          "label": "HyperOS 4 索引",
-          "url": "https://hyperosupdate.com/hyperos-4.0"
+          "label": "韌體與推送狀態",
+          "url": "https://xiaomifirmware.com/firmware/pudding/os4-0-2-0-xpctwxm/"
+        },
+        {
+          "label": "版本資料交叉核對",
+          "url": "https://rom.123wen.cn/en/firmware/xiaomi-17-pudding/tw/os4.0.2.0.xpctwxm/"
         }
       ],
-      "verification": "欄位待補／待核實",
-      "device_type": "phone"
+      "verification": "Stable／Pilot 分批推送；以裝置 OTA 為準",
+      "device_type": "phone",
+      "security_patch": "2026-12",
+      "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。"
     },
     {
       "number": "04",
@@ -129,17 +142,40 @@
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
-      "release_date_note": "12-08 使用者回報，待核實",
-      "packages": [],
-      "md5": null,
-      "sources": [
+      "release_date_note": "Recovery ROM 資料頁標示 2026-12-08；Fastboot 資料頁標示 2026-12-14；另有索引標示 12-02，日期依套件／資料源而異",
+      "packages": [
         {
-          "label": "參考來源",
-          "url": "https://xiaomifirmware.com/news/hyperos-4-global-rollout-status/"
+          "type": "Recovery ROM",
+          "size": "7.5 GB",
+          "url": "https://cpidmi.com/xiaomi-17t-pro-warhol-os4-0-1-0-xpstwxm-49780",
+          "source": "Recovery 資訊頁"
+        },
+        {
+          "type": "Fastboot ROM",
+          "size": "8.5 GB",
+          "url": "https://mifirmware.com/xiaomi-17t-pro-firmware/",
+          "source": "Fastboot 資訊頁"
         }
       ],
-      "verification": "使用者回報，待核實",
-      "device_type": "phone"
+      "md5": "3701da017491cf543631ad9d0018c287",
+      "sources": [
+        {
+          "label": "Recovery ROM 資訊",
+          "url": "https://cpidmi.com/xiaomi-17t-pro-warhol-os4-0-1-0-xpstwxm-49780"
+        },
+        {
+          "label": "Fastboot ROM 資訊",
+          "url": "https://mifirmware.com/xiaomi-17t-pro-firmware/"
+        },
+        {
+          "label": "版本資料交叉核對",
+          "url": "https://rom.123wen.cn/en/firmware/xiaomi-17t-pro-warhol/tw/os4.0.1.0.xpstwxm/"
+        }
+      ],
+      "verification": "Stable；Recovery 與 Fastboot 已有下載資訊",
+      "device_type": "phone",
+      "security_patch": "2026-11",
+      "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。"
     },
     {
       "number": "06",
@@ -176,15 +212,15 @@
       "version": "OS4.0.1.0.XOMTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-19",
-      "release_date_note": "使用者後續提供的更新發布消息日期；Canva v2.0 原始紀錄另標示 2026-12-09，兩者先保留來源差異，待核實。",
+      "release_date": "2026-12-09",
+      "release_date_note": "韌體索引資料記載 12/09；12/19 為後續社群發布消息日期，Fastboot 套件另有資料源標示 12/18",
       "build_date": "2026-12-01",
       "packages": [
         {
           "type": "Recovery ROM",
           "size": "8.2 GB",
-          "source": "Canva v2.0 第二頁原始紀錄",
-          "url": null
+          "source": "韌體資訊頁",
+          "url": "https://hyperosupdate.com/firmware/miro_tw_global-Stable-OS4.0.1.0.XOMTWXM"
         },
         {
           "type": "Full OTA",
@@ -194,7 +230,7 @@
         },
         {
           "type": "Fastboot ROM",
-          "size": null,
+          "size": "9.5 GB",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global_images_OS4.0.1.0.XOMTWXM_20261201.0000.00_17.0_tw_3cbb9c1b03.tgz",
           "source": "使用者後續提供的下載連結"
         }
@@ -203,20 +239,16 @@
       "security_patch": "2026-11",
       "sources": [
         {
-          "label": "更新內容來源",
-          "url": "https://t.me/TECH_MUKUL/82565"
+          "label": "韌體與下載資訊",
+          "url": "https://hyperosupdate.com/firmware/miro_tw_global-Stable-OS4.0.1.0.XOMTWXM"
         },
         {
-          "label": "Canva v2.0 原始紀錄（Recovery 資訊）",
-          "url": null
-        },
-        {
-          "label": "更新內容來源",
-          "url": "https://t.me/TECH_MUKUL/82565"
+          "label": "套件日期與大小交叉核對",
+          "url": "https://mifirmware.com/redmi-k80-pro/"
         }
       ],
-      "verification": "版本與發布資訊已收錄",
-      "notes": "完整保留不同時間提供的資料：Canva v2.0 原始頁記載 Recovery ROM、8.2 GB、MD5 8373410ea4ed41924458c4cf220f5b2a，日期為 2026-12-09；使用者後續另提供 Full OTA 與 Fastboot ROM 直連，並以 2026-12-19 作為更新消息發布日期。Fastboot 檔名中的 20261201 為建置日期。不同來源的日期與套件資訊不擅自合併成單一已核實結論。",
+      "verification": "Stable；Recovery 與 Fastboot 資訊已收錄",
+      "notes": "台灣版本 OS4.0.1.0.XOMTWXM 對應 miro_tw_global，資料庫原有 POCO F7 Ultra 名稱保留；部分韌體資料站亦以 Redmi K80 Pro 標示同一平台。Recovery ROM 8.2 GB，MD5 8373410ea4ed41924458c4cf220f5b2a；Fastboot ROM 約 9.5 GB，建置日期 2026-12-01。韌體索引記載 12/09，社群後續消息日期 12/19，另有套件資料頁標示 Fastboot 12/18。",
       "reported_dates": [
         {
           "date": "2026-12-09",
@@ -293,35 +325,41 @@
       "number": "10",
       "category": "stable",
       "stage": "Stable",
-      "device": "Xiaomi 17 Ultra 系列",
+      "device": "Xiaomi 17 Ultra",
       "models": [
-        "Xiaomi 17 Ultra",
         "Xiaomi 17 Ultra Leica",
-        "Leitzphone"
+        "Leitzphone powered by Xiaomi"
       ],
       "codename": "nezha_tw_global",
       "version": "OS4.0.2.0.XPATWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-19",
+      "release_date": "2026-12-14",
       "packages": [
         {
-          "type": "Recovery ROM 資訊頁",
-          "url": "https://memeosupdates.com/hyperos/nezha/version/OS4.0.2.0.XPATWXM"
+          "type": "Recovery ROM",
+          "size": "9.6 GB",
+          "url": "https://hyperosupdate.com/firmware/nezha_tw_global-Stable-OS4.0.2.0.XPATWXM",
+          "source": "韌體資訊頁；頁面提供官方 CDN 下載入口"
         }
       ],
-      "md5": null,
-      "security_patch": null,
+      "md5": "b6b953b30f34cbb46c24e9e0ed3dee32",
+      "security_patch": "2026-12",
       "sources": [
         {
-          "label": "Recovery ROM 資訊頁",
-          "url": "https://memeosupdates.com/hyperos/nezha/version/OS4.0.2.0.XPATWXM"
+          "label": "韌體與下載資訊",
+          "url": "https://hyperosupdate.com/firmware/nezha_tw_global-Stable-OS4.0.2.0.XPATWXM"
+        },
+        {
+          "label": "版本資料交叉核對",
+          "url": "https://xmfirmwareupdater.com/hyperos/nezha/stable/OS4.0.2.0.XPATWXM/"
         }
       ],
-      "verification": "資訊頁已收錄，套件細節待核實",
-      "notes": "使用者於 2026-12-19 提供台灣版資訊：OS4.0.2.0.XPATWXM、Android 17、代號 nezha_tw_global，適用 Xiaomi 17 Ultra、Xiaomi 17 Ultra Leica、Leitzphone。提供的是 Recovery ROM 資訊頁，並非已核實的直接下載連結。更新內容摘要包含降低系統負載與記憶體使用、改善 CPU/GPU 與介面耗電，以及提升遊戲頻率穩定性。套件大小、安全性更新與實際發布日期仍待核實。",
+      "verification": "台灣 Stable 韌體已上架",
+      "notes": "台灣版 OS4.0.2.0.XPATWXM，Android 17，安全性更新 2026-12。韌體索引資料記載發布日期 2026-12-14；12/19 為社群更新消息日期，兩者意義不同。Recovery ROM 9.6 GB，MD5 已取得。",
       "user_supplied": true,
-      "device_type": "phone"
+      "device_type": "phone",
+      "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期"
     },
     {
       "number": "11",
@@ -366,6 +404,44 @@
       "verification": "使用者回報，待核實",
       "notes": "發布日期、套件類型與 MD5 待補／待核實。",
       "device_type": "phone"
+    },
+    {
+      "number": "13",
+      "category": "stable",
+      "stage": "Stable",
+      "device": "Xiaomi Pad Mini",
+      "models": [
+        "Redmi K Pad（台灣同平台／別名）"
+      ],
+      "device_type": "tablet",
+      "codename": "turner_tw_global",
+      "version": "OS4.0.1.0.XAOTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-14",
+      "build_date": null,
+      "security_patch": "2026-11",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "6.8 GB",
+          "url": "https://hyperosupdate.com/firmware/turner_tw_global-Stable-OS4.0.1.0.XAOTWXM",
+          "source": "韌體資訊頁；頁面提供官方 CDN 下載入口"
+        }
+      ],
+      "md5": "cac59eaf0b75c6f45a1421ccc8724556",
+      "sources": [
+        {
+          "label": "韌體與下載資訊",
+          "url": "https://hyperosupdate.com/firmware/turner_tw_global-Stable-OS4.0.1.0.XAOTWXM"
+        },
+        {
+          "label": "版本資料交叉核對",
+          "url": "https://rom.123wen.cn/en/firmware/redmi-k-pad-turner/tw/os4.0.1.0.xaotwxm/"
+        }
+      ],
+      "verification": "台灣 Stable 韌體已上架；下載入口為資訊頁",
+      "notes": "Xiaomi Pad Mini 與 Redmi K Pad 使用相同 TURNER 平台及台灣版韌體識別。台灣官方發行時程將 Xiaomi Pad Mini 列入 2026 年 12 月批次。尚未取得可直接寫入的 CDN 檔案網址，因此此處連至韌體資訊頁，不冒充直連。"
     }
   ],
   "device_types": {
