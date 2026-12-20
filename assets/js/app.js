@@ -16,6 +16,6 @@ return '<article class="firmware-card"><span class="pill green">'+(x.status||"�
 fetch("data/firmware.json").then(r=>{if(!r.ok)throw Error("資料讀取失敗");return r.json();}).then(data=>{
 const items=data.firmware||[],latest=$("#latest-firmware"),list=$("#firmware-list"),search=$("#firmware-search"),count=$("#result-count");
 if(latest)latest.innerHTML=items.slice(0,2).map(card).join("")||"目前沒有更新資料";
-if(list){const render=()=>{const q=(search?search.value:"").trim().toLowerCase(),filtered=items.filter(x=>[x.device,x.codename,x.version,x.status].join(" ").toLowerCase().includes(q));list.innerHTML=filtered.map(card).join("")||"找不到符合的韌體資料";if(count)count.textContent="共 "+filtered.length+" 筆資料";};render();if(search)search.addEventListener("input",render);}
+if(list){const render=()=>{const q=(search?search.value:"").trim().toLowerCase(),filtered=items.filter(x=>[x.device,(x.models||[]).join(" "),x.codename,x.version,x.status].join(" ").toLowerCase().includes(q));list.innerHTML=filtered.map(card).join("")||"找不到符合的韌體資料";if(count)count.textContent="共 "+filtered.length+" 筆資料";};render();if(search)search.addEventListener("input",render);}
 }).catch(()=>["#latest-firmware","#firmware-list"].forEach(s=>{const e=$(s);if(e)e.textContent="目前無法載入資料，請稍後再試";}));
 })();
