@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-20",
+  "firmware": [
+    {
+      "device": "POCO F7 Ultra",
+      "codename": "miro",
+      "region": "Taiwan",
+      "version": "OS4.0.1.0.XOMTWXM",
+      "android": "Android 17",
+      "status": "Full Release",
+      "security_patch": "2026-11",
+      "release_date": "2026-12-19",
+      "build_date": "2026-12-01",
+      "package_size": "8.2 GB",
+      "downloads": {
+        "full_ota": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global-ota_full-OS4.0.1.0.XOMTWXM-user-17.0-8373410ea4.zip",
+        "fastboot": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global_images_OS4.0.1.0.XOMTWXM_20261201.0000.00_17.0_tw_3cbb9c1b03.tgz"
+      },
+      "changelog": "https://t.me/TECH_MUKUL/82565",
+      "notes": "Fastboot 檔名顯示建置日期為 2026-12-01，與消息發布日期分開記錄。"
+    },
+    {
+      "device": "Xiaomi 17 Ultra 系列",
+      "models": ["Xiaomi 17 Ultra", "Xiaomi 17 Ultra Leica", "Leitzphone"],
+      "codename": "nezha_tw_global",
+      "region": "Taiwan",
+      "version": "OS4.0.2.0.XPATWXM",
+      "android": "Android 17",
+      "status": "狀態待進一步核實",
+      "security_patch": null,
+      "release_date": "2026-12-19",
+      "build_date": null,
+      "package_size": null,
+      "downloads": {
+        "recovery_info": "https://memeosupdates.com/hyperos/nezha/version/OS4.0.2.0.XPATWXM"
+      },
+      "changelog": null,
+      "notes": "目前提供的是 Recovery ROM 資訊頁，並非已核實的直接下載連結。更新內容摘要包含降低系統負載與記憶體使用、改善 CPU/GPU 與介面耗電，以及提升遊戲頻率穩定性。"
+    }
+  ]
+}
