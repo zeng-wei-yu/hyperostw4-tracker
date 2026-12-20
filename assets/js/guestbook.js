@@ -167,6 +167,7 @@
       form.reset();
       length.textContent = "0／120";
       setStatus("留言已公開收錄，謝謝你留下這段話", "success");
+      await fetchMessages(true);
     } catch (error) {
       setStatus(error.message || "送出失敗，請稍後再試", "error");
     } finally {
