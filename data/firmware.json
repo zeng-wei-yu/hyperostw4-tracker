@@ -280,7 +280,7 @@
       "notes": "目前提供的是資訊頁，並非已核實的直接下載連結。更新內容摘要包含降低系統負載與記憶體使用、改善 CPU/GPU 與介面耗電，以及提升遊戲頻率穩定性。"
     },
     {
-      "number": "10",
+      "number": "11",
       "category": "unconfirmed",
       "stage": "未確認",
       "device": "POCO F7",
@@ -296,7 +296,7 @@
       "notes": "日期、套件、大小與 MD5 待補／待核實。不將 Global 或 EEA 版本誤列為台灣版本。"
     },
     {
-      "number": "11",
+      "number": "12",
       "category": "unconfirmed",
       "stage": "未確認",
       "device": "POCO X7 Pro",
