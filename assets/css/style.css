@@ -87,3 +87,98 @@
 .history-nav-card{padding:16px;gap:11px}
 .history-nav-card>span{font-size:17px}
 }
+
+/* Message Phonograph — Canva-approved layout implementation */
+.guestbook-page{width:min(1120px,calc(100% - 40px));margin:auto;padding:64px 0 90px}
+.guestbook-hero{max-width:760px;margin:0 auto 34px;text-align:center}
+.guestbook-kicker{display:inline-flex;align-items:center;gap:9px;color:#8fa9bf;font-size:10px;letter-spacing:.19em;font-weight:800}
+.kicker-dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 13px #55d7e899}
+.guestbook-hero h1{font-size:clamp(42px,7vw,70px);line-height:1.12;letter-spacing:-.045em;margin:18px 0 13px}
+.guestbook-hero h1 span{background:linear-gradient(105deg,#55d7e8,#9db9ff);color:transparent;background-clip:text}
+.guestbook-intro{color:#b2c4d5;font-size:15px;line-height:1.9;margin:0}
+.guestbook-actions{display:flex;justify-content:center;align-items:center;gap:22px;flex-wrap:wrap;margin-top:23px}
+.guestbook-text-link{font-size:12px;color:var(--cyan);font-weight:700}
+.guestbook-concept-note{font-size:10px;letter-spacing:.06em;color:#718aa2;margin-top:22px}
+.phonograph-stage{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(330px,.95fr);align-items:center;gap:clamp(28px,5vw,70px);max-width:1000px;margin:0 auto 88px;padding:36px 40px;border:1px solid #55d7e82b;border-radius:25px;background:radial-gradient(ellipse at 23% 42%,#1b476344,transparent 44%),linear-gradient(135deg,#102840,#091b2e 75%);overflow:hidden;position:relative}
+.phonograph-wrap{position:relative;min-height:345px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.phonograph-caption{width:100%;display:flex;justify-content:space-between;color:#7d9bb4;font-size:8px;letter-spacing:.15em;margin-bottom:20px}
+.phonograph{width:min(100%,400px);height:265px;position:relative;display:flex;align-items:flex-end;justify-content:center;filter:drop-shadow(0 22px 20px #0005);z-index:1}
+.phonograph-horn{position:absolute;right:7%;top:0;width:145px;height:118px;border-radius:85% 15% 65% 35%;transform:rotate(-9deg);background:linear-gradient(135deg,#e4c995,#9b7548 55%,#5c4937);clip-path:polygon(44% 0,100% 0,84% 100%,0 73%);box-shadow:inset -12px -8px 20px #38271966}
+.phonograph-horn:before{content:"";position:absolute;width:74px;height:74px;border-radius:50%;right:17px;top:12px;background:radial-gradient(circle at 40% 40%,#f0dfb8,#a27c4e 62%,#60472f);box-shadow:inset 0 0 0 7px #755638}
+.phonograph-horn span{position:absolute;bottom:3px;left:4px;width:54px;height:23px;border-radius:50%;background:#4a392a;transform:rotate(18deg)}
+.phonograph-base{position:absolute;bottom:25px;width:100%;height:150px;border-radius:15px 15px 21px 21px;background:linear-gradient(160deg,#c7a875,#8e6c43 62%,#60472f);border:1px solid #e5c99588;box-shadow:inset 0 5px 9px #fff4,inset 0 -13px 20px #30201466}
+.phonograph-base:before{content:"";position:absolute;inset:8px;border:1px solid #f2d9a266;border-radius:10px;pointer-events:none}
+.phonograph-platter{position:absolute;left:7%;top:-35px;width:195px;height:195px;border-radius:50%;background:radial-gradient(circle,#292d32 0 58%,#111a22 59% 64%,#8b704d 65% 68%,#40382d 69%);border:5px solid #5c4934;box-shadow:0 7px 15px #24190f99}
+.record{position:absolute;inset:10px;border-radius:50%;background:repeating-radial-gradient(circle at center,#15191e 0 2px,#22272d 3px 4px,#10151a 5px 6px);border:1px solid #ffffff20;display:grid;place-items:center}
+.record-label{width:65px;height:65px;border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle,#d8bd88,#9e7745);color:#172333;font-weight:900;font-size:16px;line-height:1.05;box-shadow:0 0 0 5px #b18c5c44}
+.record-label small{font-size:10px;letter-spacing:.15em}
+.record-groove{position:absolute;border:1px solid #ffffff13;border-radius:50%;inset:21px}
+.groove-two{inset:34px}
+.record-spindle{position:absolute;left:50%;top:50%;width:7px;height:7px;transform:translate(-50%,-50%);border-radius:50%;background:#e4d2ad;z-index:2}
+.tonearm{position:absolute;z-index:3;left:59%;top:-24px;width:11px;height:112px;border-radius:10px;background:linear-gradient(90deg,#55452f,#ead5a5,#735a39);transform:rotate(-28deg);transform-origin:top center;box-shadow:2px 3px 5px #30201488}
+.tonearm:before{content:"";position:absolute;top:-7px;left:-5px;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4e1b7,#7b6240);border:2px solid #57432b}
+.tonearm-head{position:absolute;bottom:-5px;left:-5px;width:22px;height:15px;border-radius:4px;background:#403b35;border:1px solid #c6aa7a}
+.phonograph-controls{position:absolute;right:7%;bottom:16px;display:flex;align-items:center;gap:12px;color:#443321}
+.control-knob{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4dfae,#705331);border:2px solid #6c5130;box-shadow:0 2px 3px #30201466}
+.control-label{font-size:7px;letter-spacing:.13em;font-weight:900}
+.control-light{width:6px;height:6px;border-radius:50%;background:#71e0b3;box-shadow:0 0 8px #71e0b3}
+.phonograph-foot{position:absolute;bottom:15px;width:30px;height:13px;background:#4b3928;border-radius:0 0 5px 5px}
+.foot-left{left:12%}.foot-right{right:12%}
+.phonograph-glow{position:absolute;width:310px;height:100px;bottom:17px;background:#55d7e81a;filter:blur(35px);border-radius:50%}
+.phonograph-smallprint{font-size:8px;letter-spacing:.22em;color:#7892a8;margin:16px 0 0;z-index:1}
+.message-slip{position:relative;min-height:290px;padding:24px 25px 20px;background:linear-gradient(145deg,#f4ead5,#dfcfad);color:#253345;border-radius:3px 13px 5px 4px;box-shadow:0 18px 32px #0005;transform:rotate(1.2deg)}
+.message-slip:before{content:"";position:absolute;left:9px;top:0;bottom:0;border-left:1px dashed #a58d68aa}
+.message-slip:after{content:"";position:absolute;right:0;top:0;border-style:solid;border-width:0 30px 30px 0;border-color:transparent #bca77f transparent transparent;filter:brightness(.92)}
+.slip-topline{display:flex;justify-content:space-between;gap:12px;color:#82775f;font-size:9px;letter-spacing:.08em;border-bottom:1px solid #b7a58288;padding-bottom:13px}
+.slip-index{font-weight:800}
+.slip-decoration{font-family:Georgia,serif;font-size:58px;height:43px;line-height:1;color:#ad946b;margin-top:14px}
+.message-slip blockquote{font-family:"Noto Sans TC",sans-serif;font-size:clamp(16px,2vw,20px);font-weight:600;line-height:1.9;margin:2px 0 22px;min-height:92px;overflow-wrap:anywhere}
+.slip-footer{display:flex;justify-content:space-between;align-items:end;border-top:1px solid #b7a58288;padding-top:13px}
+.slip-footer>div{display:flex;flex-direction:column;gap:5px}.slip-footer strong{font-size:12px}.slip-footer time{font-size:10px;color:#85775e}
+.slip-stamp{border:1px solid #a98b5c;color:#9b7d4e;padding:5px 8px;text-align:center;font-size:8px;line-height:1.5;letter-spacing:.1em;transform:rotate(-7deg)}
+.slip-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:15px}
+.slip-controls .button{padding:8px 12px;color:#35465a;border-color:#b5a27f;font-size:10px;background:#fff8}
+.slip-controls>span{font-size:9px;color:#8a7b61}
+.guestbook-form-section,.message-archive-section{max-width:820px;margin:0 auto 72px}
+.guestbook-heading{margin-bottom:19px}.guestbook-heading h2{font-size:31px;margin:5px 0}.guestbook-heading>span{font-size:9px;color:#728ba3;letter-spacing:.15em}
+.guestbook-form-card{padding:clamp(21px,4vw,34px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#112b43,#0a1d31)}
+.form-lead{font-size:13px;color:#a9bed1;margin:0 0 23px}
+.form-field{margin:0 0 18px}.form-field label,.field-label-row label{display:block;font-size:12px;font-weight:700;margin-bottom:8px;color:#e2edf7}
+.form-field input,.form-field textarea{width:100%;border:1px solid #8eabc42b;border-radius:10px;padding:13px 14px;background:#071a2c;color:var(--text);font:inherit;font-size:13px;outline:none;resize:vertical}
+.form-field input:focus,.form-field textarea:focus{border-color:#55d7e899;box-shadow:0 0 0 3px #55d7e814}
+.form-field input::placeholder,.form-field textarea::placeholder{color:#657f98}
+.field-label-row{display:flex;justify-content:space-between;align-items:center}.field-label-row span{font-size:10px;color:#7892a9}
+.form-submit-row{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.form-submit-row #form-status{font-size:10px;color:#8ca5bc}
+.form-submit-row #form-status.is-error{color:#ffc28d}.form-submit-row #form-status.is-success{color:#6ce0b1}
+.form-consent{font-size:10px;color:#718aa2;margin:13px 0 0}
+.guestbook-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.privacy-note{display:flex;gap:13px;margin-top:15px;padding:17px 19px;border:1px solid #ffc28d2c;background:#ffc28d09;border-radius:13px}
+.privacy-icon{width:22px;height:22px;flex:0 0 22px;border:1px solid #ffc28d88;border-radius:50%;display:grid;place-items:center;color:#ffc28d;font-size:12px;font-weight:800}
+.privacy-note strong{font-size:11px;color:#ffc994}.privacy-note p{font-size:11px;color:#9eacb9;margin:3px 0 0;line-height:1.7}
+.message-archive-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.archive-message{padding:17px 18px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#112b43,#0a1d31)}
+.archive-message p{font-size:12px;line-height:1.8;color:#d8e5f0;margin:0 0 13px;overflow-wrap:anywhere}
+.archive-message footer{display:flex;justify-content:space-between;gap:10px;border:0;background:none;padding:0}
+.archive-message strong{font-size:10px;color:#a9c0d5}.archive-message time{font-size:9px;color:#7089a1}
+.archive-empty{grid-column:1/-1;padding:20px;border:1px dashed #7894ad44;border-radius:14px;color:#849db4;font-size:12px;text-align:center}
+.archive-more{margin-top:18px;background:#102840;color:var(--cyan)}
+.guestbook-version-note{text-align:center;color:#667f97;font-size:10px;letter-spacing:.04em}
+@media(max-width:760px){
+.guestbook-page{width:calc(100% - 32px);padding:42px 0 65px}
+.guestbook-hero{margin-bottom:24px}.guestbook-hero h1{font-size:43px}.guestbook-intro{font-size:13px}
+.guestbook-actions{gap:15px;margin-top:18px}.guestbook-concept-note{margin-top:17px}
+.phonograph-stage{grid-template-columns:1fr;gap:10px;padding:21px 15px 22px;margin-bottom:60px;border-radius:19px}
+.phonograph-wrap{min-height:260px}.phonograph-caption{padding:0 5px;margin-bottom:13px}
+.phonograph{width:min(100%,330px);height:215px;transform:scale(.88);transform-origin:center}
+.phonograph-base{height:125px;bottom:19px}.phonograph-platter{width:165px;height:165px;top:-28px}.record-label{width:55px;height:55px}
+.phonograph-horn{width:118px;height:98px}.tonearm{height:96px;top:-19px}
+.phonograph-smallprint{margin-top:0}.message-slip{width:calc(100% - 12px);margin:0 auto;min-height:260px;padding:20px 20px 17px}
+.message-slip blockquote{font-size:16px;min-height:70px}.slip-decoration{font-size:48px;height:35px}
+.guestbook-form-section,.message-archive-section{margin-bottom:58px}
+.guestbook-heading h2{font-size:26px}.guestbook-heading>span{font-size:8px}
+.guestbook-form-card{padding:20px 16px}.form-lead{font-size:12px}
+.form-submit-row{align-items:flex-start;flex-direction:column;gap:9px}
+.message-archive-list{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:no-preference){.phonograph-platter .record{animation:record-spin 18s linear infinite}@keyframes record-spin{to{transform:rotate(360deg)}}}
