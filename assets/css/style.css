@@ -289,7 +289,7 @@
 @media(max-width:760px){.easter-behind-chat{margin-top:48px}.behind-chat-messages{padding:18px 12px;gap:17px}.behind-chat-row{max-width:100%}.behind-chat-foot{flex-direction:column;gap:3px}.behind-chat-window{border-radius:17px}}
 
 /* Device product images in firmware cards */
-.device-image-wrap{width:120px!important;height:104px!important;margin:8px auto!important;padding:5px!important;border:1px solid var(--line);border-radius:10px;background:radial-gradient(ellipse at 50% 100%,#1b3c55,#0a1d31 72%);overflow:hidden}
-.device-image-wrap img{display:block!important;width:100%!important;height:76px!important;max-width:100%!important;max-height:76px!important;object-fit:contain!important;object-position:center!important;border-radius:6px}
+.device-image-wrap{width:100%!important;height:156px!important;margin:12px 0!important;padding:8px!important;border:1px solid var(--line);border-radius:12px;background:radial-gradient(ellipse at 50% 100%,#1b3c55,#0a1d31 72%);overflow:hidden}
+.device-image-wrap img{display:block!important;width:100%!important;height:124px!important;max-width:100%!important;max-height:124px!important;object-fit:contain!important;object-position:center!important;border-radius:7px}
 .device-image-wrap span{display:block;margin-top:3px;text-align:center;font-size:8px!important;color:#7892aa;letter-spacing:.02em}
-@media(max-width:760px){.device-image-wrap{width:104px!important;height:91px!important;margin:7px auto!important;padding:4px!important}.device-image-wrap img{height:65px!important;max-height:65px!important}}
+@media(max-width:760px){.device-image-wrap{height:142px!important;margin:10px 0!important;padding:7px!important}.device-image-wrap img{height:110px!important;max-height:110px!important}}
