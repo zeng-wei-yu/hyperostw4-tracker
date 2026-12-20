@@ -4,7 +4,11 @@
   "summary": {
     "total": 12,
     "stable": 10,
-    "unconfirmed": 2
+    "unconfirmed": 2,
+    "scope": [
+      "phone",
+      "tablet"
+    ]
   },
   "sections": {
     "stable": {
@@ -43,7 +47,8 @@
           "url": "https://hyperosupdate.com/firmware/dada_tw_global-Stable-OS4.0.1.0.XOCTWXM"
         }
       ],
-      "verification": "已有來源索引"
+      "verification": "已有來源索引",
+      "device_type": "phone"
     },
     {
       "number": "02",
@@ -63,7 +68,8 @@
       ],
       "md5": "1815f108faad2d5985f91718c8c90256",
       "sources": [],
-      "verification": "來源待核實"
+      "verification": "來源待核實",
+      "device_type": "phone"
     },
     {
       "number": "03",
@@ -84,7 +90,8 @@
           "url": "https://hyperosupdate.com/hyperos-4.0"
         }
       ],
-      "verification": "欄位待補／待核實"
+      "verification": "欄位待補／待核實",
+      "device_type": "phone"
     },
     {
       "number": "04",
@@ -109,7 +116,8 @@
           "url": "https://hyperosupdate.com/firmware/klimt_tw_global-Stable-OS4.0.1.0.XOSTWXM"
         }
       ],
-      "verification": "已有來源索引"
+      "verification": "已有來源索引",
+      "device_type": "phone"
     },
     {
       "number": "05",
@@ -130,7 +138,8 @@
           "url": "https://xiaomifirmware.com/news/hyperos-4-global-rollout-status/"
         }
       ],
-      "verification": "使用者回報，待核實"
+      "verification": "使用者回報，待核實",
+      "device_type": "phone"
     },
     {
       "number": "06",
@@ -155,7 +164,8 @@
           "url": "https://hyperosupdate.com/firmware/zorn_tw_global-Stable-OS4.0.1.0.XOKTWXM"
         }
       ],
-      "verification": "已有來源索引"
+      "verification": "已有來源索引",
+      "device_type": "phone"
     },
     {
       "number": "07",
@@ -218,7 +228,8 @@
           "source": "使用者後續提供的更新發布消息",
           "note": "後續更新消息日期"
         }
-      ]
+      ],
+      "device_type": "phone"
     },
     {
       "number": "08",
@@ -243,7 +254,8 @@
           "url": "https://hyperosupdate.com/firmware/myron_tw_global-Stable-OS4.0.1.0.XPMTWXM"
         }
       ],
-      "verification": "已有來源索引"
+      "verification": "已有來源索引",
+      "device_type": "phone"
     },
     {
       "number": "09",
@@ -274,7 +286,8 @@
         }
       ],
       "verification": "MD5 待補／待核實",
-      "notes": "與 Redmi K90 為同一機型系列。"
+      "notes": "與 Redmi K90 為同一機型系列。",
+      "device_type": "phone"
     },
     {
       "number": "10",
@@ -307,7 +320,8 @@
       ],
       "verification": "資訊頁已收錄，套件細節待核實",
       "notes": "使用者於 2026-12-19 提供台灣版資訊：OS4.0.2.0.XPATWXM、Android 17、代號 nezha_tw_global，適用 Xiaomi 17 Ultra、Xiaomi 17 Ultra Leica、Leitzphone。提供的是 Recovery ROM 資訊頁，並非已核實的直接下載連結。更新內容摘要包含降低系統負載與記憶體使用、改善 CPU/GPU 與介面耗電，以及提升遊戲頻率穩定性。套件大小、安全性更新與實際發布日期仍待核實。",
-      "user_supplied": true
+      "user_supplied": true,
+      "device_type": "phone"
     },
     {
       "number": "11",
@@ -323,7 +337,8 @@
       "md5": null,
       "sources": [],
       "verification": "使用者回報，未獨立核實",
-      "notes": "日期、套件、大小與 MD5 待補／待核實。不將 Global 或 EEA 版本誤列為台灣版本。"
+      "notes": "日期、套件、大小與 MD5 待補／待核實。不將 Global 或 EEA 版本誤列為台灣版本。",
+      "device_type": "phone"
     },
     {
       "number": "12",
@@ -349,7 +364,18 @@
         }
       ],
       "verification": "使用者回報，待核實",
-      "notes": "發布日期、套件類型與 MD5 待補／待核實。"
+      "notes": "發布日期、套件類型與 MD5 待補／待核實。",
+      "device_type": "phone"
     }
-  ]
+  ],
+  "device_types": {
+    "phone": {
+      "label": "手機",
+      "description": "智慧型手機韌體"
+    },
+    "tablet": {
+      "label": "平板",
+      "description": "平板電腦韌體"
+    }
+  }
 }
