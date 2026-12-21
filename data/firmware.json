@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "summary": {
     "total": 14,
     "stable": 11,
@@ -26,7 +26,7 @@
     {
       "number": "01",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Stable / Public Release",
       "device": "Xiaomi 15",
       "codename": "dada_tw_global",
       "version": "OS4.0.1.0.XOCTWXM",
@@ -50,7 +50,8 @@
       "verification": "已有來源索引",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/485_item_co/11/03/2025/676b34b2bfab72c52e566ffad3f5bfde.png",
-      "image_source": "Xiaomi Colombia 官方產品頁"
+      "image_source": "Xiaomi Colombia 官方產品頁",
+      "notes": "台灣版 OS4.0.1.0.XOCTWXM，Android 17。韌體索引標示 2026-12-14；另有更新追蹤頻道於 12/17 標示 Public Release，兩者分別保留，不將消息日期直接覆蓋韌體索引日期。"
     },
     {
       "number": "02",
@@ -270,8 +271,8 @@
           "url": "https://mifirmware.com/redmi-k80-pro/"
         }
       ],
-      "verification": "Stable；Recovery 與 Fastboot 資訊已收錄",
-      "notes": "台灣版本 OS4.0.1.0.XOMTWXM 對應 miro_tw_global，資料庫原有 POCO F7 Ultra 名稱保留；部分韌體資料站亦以 Redmi K80 Pro 標示同一平台。Recovery ROM 8.2 GB，MD5 8373410ea4ed41924458c4cf220f5b2a；Fastboot ROM 約 9.5 GB，建置日期 2026-12-01。韌體索引記載 12/09，社群後續消息日期 12/19，另有套件資料頁標示 Fastboot 12/18。",
+      "verification": "Stable Full Release；12/19 已有公開發布紀錄，Recovery 與 Fastboot 資訊已收錄",
+      "notes": "台灣版 OS4.0.1.0.XOMTWXM，Android 17，安全性更新 2026-11。韌體索引日期 12/09；更新追蹤頻道於 12/19 明確標示 Full Release。Recovery、Full OTA、Fastboot 套件資訊已收錄。",
       "reported_dates": [
         {
           "date": "2026-12-09",
@@ -353,7 +354,7 @@
     {
       "number": "10",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Stable / Public Release",
       "device": "Xiaomi 17 Ultra",
       "models": [
         "Xiaomi 17 Ultra Leica",
@@ -384,8 +385,8 @@
           "url": "https://xmfirmwareupdater.com/hyperos/nezha/stable/OS4.0.2.0.XPATWXM/"
         }
       ],
-      "verification": "台灣 Stable 韌體已上架",
-      "notes": "台灣版 OS4.0.2.0.XPATWXM，Android 17，安全性更新 2026-12。韌體索引資料記載發布日期 2026-12-14；12/19 為社群更新消息日期，兩者意義不同。Recovery ROM 9.6 GB，MD5 已取得。",
+      "verification": "台灣 Stable 韌體已上架；12/19 有公開發布紀錄",
+      "notes": "台灣版 OS4.0.2.0.XPATWXM，Android 17，安全性更新 2026-12。韌體索引日期為 2026-12-14；更新追蹤頻道於 12/19 發布該版本 Recovery ROM 消息，代表公開發布資訊已出現。",
       "user_supplied": true,
       "device_type": "phone",
       "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期",
@@ -406,7 +407,7 @@
       "md5": null,
       "sources": [],
       "verification": "使用者回報，未獨立核實",
-      "notes": "日期、套件、大小與 MD5 待補／待核實。不將 Global 或 EEA 版本誤列為台灣版本。",
+      "notes": "目前僅有使用者回報台灣分支 Public Beta／Internal Beta 版本，尚未找到可獨立確認的台灣 TWXM 韌體頁或公開套件。日期、套件、大小與 MD5 待補／待核實。不將 Global 或 EEA 版本誤列為台灣版本。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/34_item_se/23/06/2025/e08d02b38e179903fda895fbddf04a7f.png?q=85&thumb=1",
       "image_source": "Xiaomi Sweden 官方產品頁"
@@ -435,7 +436,7 @@
         }
       ],
       "verification": "使用者回報，待核實",
-      "notes": "發布日期、套件類型與 MD5 待補／待核實。",
+      "notes": "目前僅有使用者回報 OS4.0.1.0.XOJTWXM，尚未找到可獨立確認的台灣 TWXM 韌體頁或公開套件；公開索引仍需與回報交叉核對。日期、套件類型與 MD5 待補／待核實。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/118_item_se/07/02/2025/286e9210d3da60a91b50a0cfbef6dd13.png?q=85&thumb=1",
       "image_source": "Xiaomi Sweden 官方產品頁"
@@ -443,7 +444,7 @@
     {
       "number": "13",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Stable / Public Release",
       "device": "Xiaomi Pad Mini",
       "models": [
         "Redmi K Pad（台灣同平台／別名）"
@@ -475,8 +476,8 @@
           "url": "https://rom.123wen.cn/en/firmware/redmi-k-pad-turner/tw/os4.0.1.0.xaotwxm/"
         }
       ],
-      "verification": "台灣 Stable 韌體已上架；下載入口為資訊頁",
-      "notes": "Xiaomi Pad Mini 與 Redmi K Pad 使用相同 TURNER 平台及台灣版韌體識別。台灣官方發行時程將 Xiaomi Pad Mini 列入 2026 年 12 月批次。尚未取得可直接寫入的 CDN 檔案網址，因此此處連至韌體資訊頁，不冒充直連。",
+      "verification": "台灣 Stable Recovery ROM 已上架；12/18 有新版本發布紀錄",
+      "notes": "Xiaomi Pad Mini 與 Redmi K Pad 使用相同 TURNER 平台及台灣版韌體識別。OS4.0.1.0.XAOTWXM，Android 17，安全性更新 2026-11。索引日期 12/14；更新追蹤頻道於 12/18 記錄 Stable Recovery ROM，版本與 MD5 相符。尚未取得可直接寫入的 CDN 檔案網址，因此連至韌體資訊頁。",
       "image_url": "https://i02.appmifile.com/70_operatorx_operatorx_opx/25/09/2025/91d1516ce6c4fcc7aad7274d0fd1ca36.png",
       "image_source": "Xiaomi Global 官方產品頁"
     },
@@ -500,7 +501,7 @@
         }
       ],
       "verification": "已找到台灣 Internal Beta 索引紀錄；尚未確認公開推送",
-      "notes": "已找到台灣分支測試版本 OS4.0.0.4.XPLTWXM，索引日期為 2026-11-12。此前亦有 OS4.0.0.1、OS4.0.0.2、OS4.0.0.3 的測試版本索引紀錄。現階段僅列為 Internal Beta／未確認，不代表已公開推送或一般使用者已收到 OTA；套件下載資訊與 MD5 尚待補充。",
+      "notes": "已找到台灣分支測試版本 OS4.0.0.4.XPLTWXM，索引日期為 2026-11-12；此前亦有 OS4.0.0.1、OS4.0.0.2、OS4.0.0.3 的測試版本索引紀錄。12/18 出現的 OS4.0.2.0.XPLMIXM 為 Global 版本，不能視為台灣 TWXM 更新。現階段僅列為 Internal Beta／未確認，不代表已公開推送或一般使用者已收到 OTA；套件下載資訊與 MD5 尚待補充。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/818_item_kr/13/03/2026/ad4506fb5fe5d3d597fe0715c4800fb0.png?q=85&thumb=1",
       "image_source": "Xiaomi Korea 官方產品頁"
