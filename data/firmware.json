@@ -59,8 +59,8 @@
       "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已公開發布；已取得 Recovery ROM Mirror 下載連結，套件大小 7.8 GB。檔名尾碼 c7a5457add 不是完整 MD5，故 MD5 欄位不填。安全性更新為 2026 年 11 月。",
       "notes": "台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM Mirror 下載連結由使用者提供，套件大小 7.8 GB。下載檔名中的 c7a5457add 為檔名尾碼，未取得完整 MD5，故不將其當作 MD5。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x7-pro/pc/1a097d170ec6940798552eee961fc641.png",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
+      "image_url": "https://www.iij.ad.jp/news/pressrelease/2025/images/fig-press0304-1.png",
+      "image_source": "POCO X7 Pro 黑色／綠色／黃色官方機身配色展示圖；圖片來源：IIJmio 新品發布資料",
       "release_date_note": "2026-12-21 台灣公開發布日期；依來源標示 Release",
       "security_patch": "2026-11"
     },
@@ -168,8 +168,8 @@
       "device_type": "phone",
       "security_patch": "2026-12",
       "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。",
-      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17/pc/cbsuibuswegr87t387t76tfsvcshvaygu.png?q=100",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17/pc/12bac776b35da26228f63b6fd2cc5424.png",
+      "image_source": "Xiaomi 官方 CDN PNG 產品素材；替換為其他配色素材"
     },
     {
       "number": "04",
@@ -238,8 +238,8 @@
       "user_supplied": true,
       "device_type": "phone",
       "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期",
-      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17-ultra/pc/green_icon_out.png",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17-ultra/pc/f7ccba248ad1fd1de33cdef8defbf288.jpg",
+      "image_source": "Xiaomi 官方 CDN 產品素材；黑色版本"
     },
     {
       "number": "02",
@@ -476,8 +476,8 @@
       "device_type": "phone",
       "security_patch": "2026-11",
       "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
-      "image_url": "https://2cent.ru/storage/photo/resized/xy_866x866/d/8fggvw1g2mon0er_6dd2138a.jpg.webp",
-      "image_source": "Xiaomi 17T Pro Deep Blue 配色；產品圖來源：2cent（白底正反面產品圖）"
+      "image_url": "https://i02.appmifile.com/925_operator_sg/03/06/2026/26a053bd0f4ab186d8f810f14d02e72d.png",
+      "image_source": "Xiaomi 官方 CDN PNG 多配色產品展示圖"
     },
     {
       "number": "14",
@@ -537,8 +537,8 @@
       "verification": "已找到台灣兩個 Internal Beta 版本索引；最新為 OS4.0.0.2.XOLTWXM，尚未找到可核實公開套件",
       "notes": "台灣 HyperOS 4 Android 17 測試版本時間線：OS4.0.0.1.XOLTWXM（2026-09-11，Internal Test）；OS4.0.0.2.XOLTWXM（2026-10-16，Internal Test）。最新可確認版本為 OS4.0.0.2.XOLTWXM，代號 onyx_tw_global。XiaomiTime 更新追蹤頻道明確標示 Taiwan／Internal Test。尚未找到可獨立核實的 Recovery／Fastboot 套件頁、檔名、大小或 MD5，因此不填入推測資料。台灣目前可查到的 HyperOS 3 正式韌體為 OS3.0.304.0.WOLTWXM；其他地區的 HyperOS 4 Stable 不代表台灣 TWXM 已推出。",
       "device_type": "phone",
-      "image_url": "https://media.s-bol.com/EoK0ZOM6xrYK/mwyyx0R/1093x1200.jpg",
-      "image_source": "POCO F7 官方銀色版本；產品圖來源：bol（白底正反面產品圖）",
+      "image_url": "https://i05.appmifile.com/549_item_uk/20/06/2025/d2eea5eb165609da0ad99b921a28def9.png",
+      "image_source": "POCO 官方 CDN PNG 多配色產品展示圖",
       "release_date_note": "最新可確認 Internal Beta 索引日期為 2026-10-16；非公開發布日期"
     },
     {
