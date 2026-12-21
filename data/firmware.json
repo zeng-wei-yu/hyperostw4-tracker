@@ -60,7 +60,7 @@
       "notes": "台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM Mirror 下載連結由使用者提供，套件大小 7.8 GB。下載檔名中的 c7a5457add 為檔名尾碼，未取得完整 MD5，故不將其當作 MD5。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x7-pro/pc/1a097d170ec6940798552eee961fc641.png",
-      "image_source": "POCO 官方 PNG 產品素材；透明通道尚未驗證",
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
       "release_date_note": "2026-12-21 台灣公開發布日期；依來源標示 Release",
       "security_patch": "2026-11"
     },
@@ -131,7 +131,7 @@
       "verification": "已有來源索引",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/939_item_th/27/02/2025/dbdc958d733f844debf44ee02a51c4fb.png",
-      "image_source": "Xiaomi 官方 PNG 產品素材；透明通道尚未驗證",
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
       "notes": "台灣版 OS4.0.1.0.XOCTWXM，Android 17。韌體索引標示 2026-12-14；另有更新追蹤頻道於 12/17 標示 Public Release，兩者分別保留，不將消息日期直接覆蓋韌體索引日期。"
     },
     {
@@ -169,7 +169,7 @@
       "security_patch": "2026-12",
       "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。",
       "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17/pc/cbsuibuswegr87t387t76tfsvcshvaygu.png?q=100",
-      "image_source": "Xiaomi 官方 PNG 產品素材；透明通道尚未驗證"
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
     },
     {
       "number": "04",
@@ -197,7 +197,7 @@
       "verification": "已有來源索引",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
-      "image_source": "Xiaomi 官方 PNG 產品素材；透明通道尚未驗證"
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
     },
     {
       "number": "10",
@@ -239,7 +239,7 @@
       "device_type": "phone",
       "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期",
       "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17-ultra/pc/green_icon_out.png",
-      "image_source": "Xiaomi 官方 green_icon_out PNG 素材；透明通道尚未驗證"
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
     },
     {
       "number": "02",
@@ -396,7 +396,7 @@
       "verification": "已有來源索引",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/869_operator_sg/17/11/2025/b0fc8559de0f1379aa5f181792a6c40a.png",
-      "image_source": "POCO 官方 PNG 產品素材；透明通道尚未驗證"
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
     },
     {
       "number": "09",
@@ -589,7 +589,7 @@
       "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-14 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-14/PC/green_out.png",
-      "image_source": "Xiaomi 官方 green_out PNG 素材；透明通道尚未驗證"
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
     }
   ],
   "device_types": {
