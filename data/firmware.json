@@ -558,7 +558,9 @@
       ],
       "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
       "notes": "台灣版 POCO X8 Pro HyperOS 4 OS4.0.2.0.XPJTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-16 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/294_item_pe/12/03/2026/55375e25e911c3556af19809127d7b12.png?q=85&thumb=1",
+      "image_source": "Xiaomi Peru 官方產品頁（正反面產品圖）"
     },
     {
       "number": "16",
@@ -581,7 +583,9 @@
       ],
       "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
       "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-14 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
-      "device_type": "phone"
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/77_item_hk/27/02/2024/1215a6d22aa831d2132b27c04d9bf051.png",
+      "image_source": "Mi.com 香港官方產品列表（白色正反面產品圖）"
     }
   ],
   "device_types": {
