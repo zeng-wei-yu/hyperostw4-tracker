@@ -56,8 +56,8 @@
           "url": "https://t.me/TECH_MUKUL/85997"
         }
       ],
-      "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已公開發布；已取得 Recovery ROM Mirror 下載連結，套件大小 7.8 GB。檔名尾碼 c7a5457add 不是完整 MD5，故 MD5 欄位不填。安全性更新為 2026 年 11 月。",
-      "notes": "台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM Mirror 下載連結由使用者提供，套件大小 7.8 GB。下載檔名中的 c7a5457add 為檔名尾碼，未取得完整 MD5，故不將其當作 MD5。",
+      "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已公開發布；2026-12-21 的補充發布消息再次標示 Release，並提供 Basic experience Changelog。已取得 Recovery ROM Mirror 下載連結，套件大小 7.8 GB。檔名尾碼 c7a5457add 不是完整 MD5，故 MD5 欄位不填。安全性更新為 2026 年 11 月。",
+      "notes": "台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM Mirror 下載連結由使用者提供，套件大小 7.8 GB。補充 Changelog（Basic experience）提及降低系統負載與記憶體使用、精準工作負載排程、改善 CPU/GPU 功耗、降低圖形渲染造成的 UI 耗電與卡頓，以及提升高負載遊戲情境的幀率穩定性。原始消息後續內容未完整提供，因此不推測其餘變更。下載檔名中的 c7a5457add 為檔名尾碼，未取得完整 MD5，故不將其當作 MD5。",
       "device_type": "phone",
       "image_url": "https://www.iij.ad.jp/news/pressrelease/2025/images/fig-press0304-1.png",
       "image_source": "POCO X7 Pro 黑色／綠色／黃色官方機身配色展示圖；圖片來源：IIJmio 新品發布資料",
