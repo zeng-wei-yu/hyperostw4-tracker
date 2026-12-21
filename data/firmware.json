@@ -3,8 +3,8 @@
   "last_updated": "2026-12-21",
   "summary": {
     "total": 14,
-    "stable": 11,
-    "unconfirmed": 3,
+    "stable": 12,
+    "unconfirmed": 2,
     "scope": [
       "phone",
       "tablet"
@@ -299,7 +299,7 @@
     {
       "number": "06",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Full Release",
       "device": "POCO F7 Pro",
       "codename": "zorn_tw_global",
       "version": "OS4.0.1.0.XOKTWXM",
@@ -315,14 +315,19 @@
       "md5": "f9117548c129f2d39ae47a68e758bb80",
       "sources": [
         {
+          "label": "台灣 HyperOS 4 Full Release 推送完成消息",
+          "url": "https://t.me/TECH_MUKUL/86001"
+        },
+        {
           "label": "韌體來源",
           "url": "https://hyperosupdate.com/firmware/zorn_tw_global-Stable-OS4.0.1.0.XOKTWXM"
         }
       ],
-      "verification": "已有來源索引",
+      "verification": "台灣 Stable Full Release；更新追蹤頻道於 2026-12-21 標示 Rollout Completed",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/435_item_se/28/03/2025/5cab0c85a5d1ef203f34a4796540fc3b.png?q=85&thumb=1",
-      "image_source": "Xiaomi Sweden 官方產品頁"
+      "image_source": "Xiaomi Sweden 官方產品頁",
+      "notes": "台灣 OS4.0.1.0.XOKTWXM 已完成 Full Release 推送（Rollout Completed）；2026-12-21 公開消息來源已收錄。"
     },
     {
       "number": "08",
@@ -497,8 +502,8 @@
     },
     {
       "number": "12",
-      "category": "unconfirmed",
-      "stage": "Stable Ready / Awaiting Rollout",
+      "category": "stable",
+      "stage": "Public Release / Rollout Started",
       "device": "POCO X7 Pro",
       "codename": "rodin_tw_global",
       "version": "OS4.0.1.0.XOJTWXM",
@@ -508,6 +513,10 @@
       "packages": [],
       "md5": null,
       "sources": [
+        {
+          "label": "台灣 HyperOS 4 Public Release 推送開始消息",
+          "url": "https://t.me/TECH_MUKUL/85997"
+        },
         {
           "label": "台灣 HyperOS 4 Stable Ready 消息",
           "url": "https://t.me/TECH_MUKUL/85268"
@@ -521,12 +530,12 @@
           "url": "https://xmfirmwareupdater.com/hyperos/rodin/"
         }
       ],
-      "verification": "已找到台灣 OS4.0.1.0.XOJTWXM Stable Ready 消息；尚未找到台灣公開推送或套件資料",
-      "notes": "台灣 HyperOS 4 版本 OS4.0.1.0.XOJTWXM（Android 17）已於 2026-12 被更新追蹤頻道標示為 Stable Ready，但同一消息明確指出尚未開始 Stable rollout。XM Firmware Updater 的台灣裝置索引目前仍列 OS3.0.303.0.WOJTWXM（Android 16）為台灣現行 Stable，Recovery ROM 為 6.5 GB、MD5 5cee4449c1570a3f39b449ffc7b9bcdb。由於未找到台灣 HyperOS 4 套件資訊，保留在待確認區，狀態標示為 Stable Ready／等待推送，不誤列為 Beta，也不當作已公開發布。",
+      "verification": "台灣 OS4.0.1.0.XOJTWXM 已開始 Public Release OTA 推送；尚未收錄可核實的公開 Recovery／Fastboot 套件",
+      "notes": "台灣版 HyperOS 4 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已開始推送（Rollout Started），使用者可透過系統更新檢查 OTA。此消息確認公開推送已啟動，但不代表所有裝置均已收到更新；目前尚未取得可核實的 Recovery／Fastboot 套件資訊，因此套件、大小與 MD5 暫不填寫。原台灣 HyperOS 3 索引保留作為舊版資料參考。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/118_item_se/07/02/2025/286e9210d3da60a91b50a0cfbef6dd13.png?q=85&thumb=1",
       "image_source": "Xiaomi Sweden 官方產品頁",
-      "release_date_note": "2026-12 Stable Ready 消息；尚非台灣公開推送日期"
+      "release_date_note": "2026-12-21 公開推送開始消息；非套件更新日期"
     }
   ],
   "device_types": {
