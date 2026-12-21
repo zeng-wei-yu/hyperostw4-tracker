@@ -82,8 +82,8 @@
         }
       ],
       "device_type": "phone",
-      "image_url": "https://i05.appmifile.com/502_item_se/28/03/2025/ab6f7b57cd16a6a373be6ef3dbded05f.png?q=85&thumb=1",
-      "image_source": "Xiaomi Sweden 官方產品頁（白底正反面產品圖）"
+      "image_url": "https://mi-shop.com/upload/iblock/187/8hdqv0qozohaetzr391k0foefa8re36e.png",
+      "image_source": "POCO F7 Ultra 官方主打黃色；產品圖來源：Mi-Shop（白底正反面產品圖）"
     },
     {
       "number": "13",
@@ -123,7 +123,7 @@
       "verification": "台灣 Stable Recovery ROM 已上架；12/18 有新版本發布紀錄",
       "notes": "Xiaomi Pad Mini 與 Redmi K Pad 使用相同 TURNER 平台及台灣版韌體識別。OS4.0.1.0.XAOTWXM，Android 17，安全性更新 2026-11。索引日期 12/14；更新追蹤頻道於 12/18 記錄 Stable Recovery ROM，版本與 MD5 相符。尚未取得可直接寫入的 CDN 檔案網址，因此連至韌體資訊頁。",
       "image_url": "https://i02.appmifile.com/70_operatorx_operatorx_opx/25/09/2025/91d1516ce6c4fcc7aad7274d0fd1ca36.png",
-      "image_source": "Xiaomi Global 官方產品頁"
+      "image_source": "Xiaomi Pad Mini 官方紫色版本；Xiaomi Global 官方產品圖"
     },
     {
       "number": "01",
@@ -151,8 +151,8 @@
       ],
       "verification": "已有來源索引",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/485_item_co/11/03/2025/676b34b2bfab72c52e566ffad3f5bfde.png",
-      "image_source": "Xiaomi Colombia 官方產品頁",
+      "image_url": "https://www.proshop.de/Images/915x900/3337932_9b9785db9c04.jpg",
+      "image_source": "Xiaomi 15 綠色版本；產品圖來源：Proshop（白底正反面產品圖）",
       "notes": "台灣版 OS4.0.1.0.XOCTWXM，Android 17。韌體索引標示 2026-12-14；另有更新追蹤頻道於 12/17 標示 Public Release，兩者分別保留，不將消息日期直接覆蓋韌體索引日期。"
     },
     {
@@ -189,8 +189,8 @@
       "device_type": "phone",
       "security_patch": "2026-12",
       "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。",
-      "image_url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1758612563.2453745.png",
-      "image_source": "小米官方商城產品圖（白底正反面）"
+      "image_url": "https://ak-asset.jarir.com/akeneo-prod/asset/2/2/b/e/22be0edcd5446d5084addea01532ca1a65f3fbd0_674171.jpg",
+      "image_source": "Xiaomi 17 冰融藍（台灣官網購買頁預設顏色）；產品圖來源：Jarir Bookstore"
     },
     {
       "number": "04",
@@ -217,8 +217,8 @@
       ],
       "verification": "已有來源索引",
       "device_type": "phone",
-      "image_url": "https://i05.appmifile.com/27_item_uk/11/09/2025/efef7e70eb5327a5103fcf6277d9ae14.png?q=85&thumb=1",
-      "image_source": "Xiaomi UK 官方產品頁"
+      "image_url": "https://www.pbtech.co.nz/imgprod/M/P/MPHMIX0115021__1.jpg?h=2733694034",
+      "image_source": "Xiaomi 15T Pro 官方摩卡金配色；產品圖來源：PB Tech（白底正反面產品圖）"
     },
     {
       "number": "10",
@@ -259,8 +259,8 @@
       "user_supplied": true,
       "device_type": "phone",
       "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期",
-      "image_url": "https://i02.appmifile.com/781_item_ma/13/02/2026/1f1cbf31e605c6de3b0771aeef9fd753.png?q=85&thumb=1",
-      "image_source": "Xiaomi Morocco 官方商城產品圖（白底正反面）"
+      "image_url": "https://www.pbtech.co.nz/imgprod/M/P/MPHMIX03117101__1.jpg?h=2733694034",
+      "image_source": "Xiaomi 17 Ultra 官方星空綠主打配色；產品圖來源：PB Tech（白底正反面產品圖）"
     },
     {
       "number": "02",
@@ -293,8 +293,8 @@
       ],
       "verification": "台灣 Stable 韌體已上架；Recovery ROM 官方 CDN 下載連結已補齊",
       "device_type": "phone",
-      "image_url": "https://i05.appmifile.com/21_item_nl/26/02/2025/dd77ae462bcf32eae578dcde87000563.png?q=85&thumb=1",
-      "image_source": "Xiaomi Netherlands 官方產品頁"
+      "image_url": "https://i05.appmifile.com/527_item_uk/28/10/2025/aa009fd5109708603d2bce6bd7faaffa.png?q=85&thumb=1",
+      "image_source": "Xiaomi 15 Ultra 經典黑銀配色；Xiaomi UK 官方產品圖"
     },
     {
       "number": "06",
@@ -325,8 +325,8 @@
       ],
       "verification": "台灣 Stable Full Release；更新追蹤頻道於 2026-12-21 標示 Rollout Completed",
       "device_type": "phone",
-      "image_url": "https://i05.appmifile.com/435_item_se/28/03/2025/5cab0c85a5d1ef203f34a4796540fc3b.png?q=85&thumb=1",
-      "image_source": "Xiaomi Sweden 官方產品頁",
+      "image_url": "https://mi-shop.com/upload/iblock/e5a/35xypv02xs2qzl8wrn5g1tt25glhuc6e.png",
+      "image_source": "POCO F7 Pro 官方主打藍色；產品圖來源：Mi-Shop（白底正反面產品圖）",
       "notes": "台灣 OS4.0.1.0.XOKTWXM 已完成 Full Release 推送（Rollout Completed）；2026-12-21 公開消息來源已收錄。"
     },
     {
@@ -354,8 +354,8 @@
       ],
       "verification": "已有來源索引",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/3_item_ph/23/04/2026/b881dd60855a9887c9753ccbde9b75a8.png?q=85&thumb=1",
-      "image_source": "Xiaomi Philippines 官方產品頁"
+      "image_url": "https://www.mascomintl.com/themes/images/mascom/Poco%20F8%20Ultra%20Demin%20Blue%20Mascom%20International.webp",
+      "image_source": "POCO F8 Ultra 官方牛仔藍配色；產品圖來源：Mascom International（白底正反面產品圖）"
     },
     {
       "number": "09",
@@ -388,8 +388,8 @@
       "verification": "MD5 待補／待核實",
       "notes": "與 Redmi K90 為同一機型系列。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/550_operator_sg/16/11/2025/2b8e8a7404eee32e1034bce875893472.png",
-      "image_source": "Xiaomi／POCO 官方產品頁"
+      "image_url": "https://external.webstorage.gr/mmimages/image/36/56/74/53/2094951-POCO-MZB0M4TEU-hero-800x800.jpg",
+      "image_source": "POCO F8 Pro 官方鈦銀色配色；產品圖來源：Public.gr（白底正反面產品圖）"
     },
     {
       "number": "14",
@@ -417,8 +417,8 @@
       "verification": "已找到多筆台灣 Internal Beta 索引，最新為 OS4.0.0.4.XPLTWXM；尚無可核實公開套件",
       "notes": "台灣 HyperOS 4 Android 17 測試序列已找到多筆 Internal Beta 紀錄：OS4.0.0.1.XPLTWXM（2026-09-04）、OS4.0.0.2.XPLTWXM（2026-09-16）、OS4.0.0.3.XPLTWXM（2026-10-10）、OS4.0.0.4.XPLTWXM（2026-11-12）；另有多筆 .PRE 內部測試版本。最新可確認版本為 OS4.0.0.4.XPLTWXM。尚未找到 Recovery／Fastboot 公開套件、檔名、大小或 MD5，因此維持 Internal Beta／未確認。台灣 HyperOS 3 最新索引為 OS3.0.304.0.WPLTWXM；Global 的 OS4.0.2.0.XPLMIXM 及其他地區 Stable 版本不可當作 TWXM 更新。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/818_item_kr/13/03/2026/ad4506fb5fe5d3d597fe0715c4800fb0.png?q=85&thumb=1",
-      "image_source": "Xiaomi Korea 官方產品頁"
+      "image_url": "https://i05.appmifile.com/968_item_it/12/03/2026/ecbfe2e5b00446fd613071d6ecabe44f.png?q=85&thumb=1",
+      "image_source": "POCO X8 Pro Max 官方淺藍色版本；Xiaomi Italia 官方產品圖"
     },
     {
       "number": "11",
@@ -449,8 +449,8 @@
       "verification": "已找到台灣兩個 Internal Beta 版本索引；最新為 OS4.0.0.2.XOLTWXM，尚未找到可核實公開套件",
       "notes": "台灣 HyperOS 4 Android 17 測試版本時間線：OS4.0.0.1.XOLTWXM（2026-09-11，Internal Test）；OS4.0.0.2.XOLTWXM（2026-10-16，Internal Test）。最新可確認版本為 OS4.0.0.2.XOLTWXM，代號 onyx_tw_global。XiaomiTime 更新追蹤頻道明確標示 Taiwan／Internal Test。尚未找到可獨立核實的 Recovery／Fastboot 套件頁、檔名、大小或 MD5，因此不填入推測資料。台灣目前可查到的 HyperOS 3 正式韌體為 OS3.0.304.0.WOLTWXM；其他地區的 HyperOS 4 Stable 不代表台灣 TWXM 已推出。",
       "device_type": "phone",
-      "image_url": "https://i05.appmifile.com/34_item_se/23/06/2025/e08d02b38e179903fda895fbddf04a7f.png?q=85&thumb=1",
-      "image_source": "Xiaomi Sweden 官方產品頁",
+      "image_url": "https://media.s-bol.com/EoK0ZOM6xrYK/mwyyx0R/1093x1200.jpg",
+      "image_source": "POCO F7 官方銀色版本；產品圖來源：bol（白底正反面產品圖）",
       "release_date_note": "最新可確認 Internal Beta 索引日期為 2026-10-16；非公開發布日期"
     },
     {
@@ -497,8 +497,8 @@
       "device_type": "phone",
       "security_patch": "2026-11",
       "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
-      "image_url": "https://cdn2.fptshop.com.vn/unsafe/xiaomi_17t_pro_xanh_5_09c714c216.png",
-      "image_source": "FPT Shop 產品圖"
+      "image_url": "https://2cent.ru/storage/photo/resized/xy_866x866/d/8fggvw1g2mon0er_6dd2138a.jpg.webp",
+      "image_source": "Xiaomi 17T Pro Deep Blue 配色；產品圖來源：2cent（白底正反面產品圖）"
     },
     {
       "number": "12",
@@ -533,8 +533,8 @@
       "verification": "台灣 OS4.0.1.0.XOJTWXM 已開始 Public Release OTA 推送；尚未收錄可核實的公開 Recovery／Fastboot 套件",
       "notes": "台灣版 HyperOS 4 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已開始推送（Rollout Started），使用者可透過系統更新檢查 OTA。此消息確認公開推送已啟動，但不代表所有裝置均已收到更新；目前尚未取得可核實的 Recovery／Fastboot 套件資訊，因此套件、大小與 MD5 暫不填寫。原台灣 HyperOS 3 索引保留作為舊版資料參考。",
       "device_type": "phone",
-      "image_url": "https://i05.appmifile.com/118_item_se/07/02/2025/286e9210d3da60a91b50a0cfbef6dd13.png?q=85&thumb=1",
-      "image_source": "Xiaomi Sweden 官方產品頁",
+      "image_url": "https://media.s-bol.com/YwYAo6EYZ3q2/qxnvNlp/550x638.jpg",
+      "image_source": "POCO X7 Pro 官方黃色雙材質主打配色；產品圖來源：bol（白底正反面產品圖）",
       "release_date_note": "2026-12-21 公開推送開始消息；非套件更新日期"
     },
     {
@@ -559,8 +559,8 @@
       "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
       "notes": "台灣版 POCO X8 Pro HyperOS 4 OS4.0.2.0.XPJTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-16 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/294_item_pe/12/03/2026/55375e25e911c3556af19809127d7b12.png?q=85&thumb=1",
-      "image_source": "Xiaomi Peru 官方產品頁（正反面產品圖）"
+      "image_url": "https://i02.appmifile.com/334_item_au/25/03/2026/5509f5f1c1f16f16f943a892b2ae22e8.png?q=85&thumb=1",
+      "image_source": "POCO X8 Pro 官方薄荷綠配色；Xiaomi Australia 官方產品圖"
     },
     {
       "number": "16",
@@ -584,8 +584,8 @@
       "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
       "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-14 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/77_item_hk/27/02/2024/1215a6d22aa831d2132b27c04d9bf051.png",
-      "image_source": "Mi.com 香港官方產品列表（白色正反面產品圖）"
+      "image_url": "https://storage.googleapis.com/landtop_prod/productimage/2591/image/4ba89536e0d5c842607b436698ca4997.png",
+      "image_source": "Xiaomi 14 青翠綠配色；產品圖來源：地標網通（白底正反面產品圖）"
     }
   ],
   "device_types": {
