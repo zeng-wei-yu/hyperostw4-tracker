@@ -54,7 +54,7 @@ function card(x) {
     .map(([k,v]) => '<div class="firmware-fact"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("");
   return '<article class="firmware-card '+(x.category==="unconfirmed"?"is-pending":"")+'"><div class="card-topline"><span class="record-number">#'+esc(x.number)+'</span><span class="pill blue">'+deviceType+'</span><span class="pill '+(x.category==="unconfirmed"?"orange":"green")+'">'+esc(x.stage)+'</span><span class="verification">'+esc(x.verification||"狀態待確認")+'</span></div>'+(x.image_url?'<div class="device-image-wrap"><img src="'+esc(x.image_url)+'" alt="'+esc(x.device)+' 官方產品圖片" loading="lazy" decoding="async" onerror="this.parentElement.remove()"><span>圖片來源：官方產品頁</span></div>':'')+'<h3>'+esc(x.device)+'</h3><div class="device-code">'+esc(x.codename)+' · '+esc(x.region||"TWXM")+'</div>'+models+'<div class="firmware-facts">'+facts+'</div>'+(packages?'<div class="package-list"><h4>套件／大小</h4>'+packages+'</div>':'<div class="package-list"><h4>套件／大小</h4><p>待補／待核實</p></div>')+(x.notes?'<p class="firmware-notes">'+esc(x.notes)+'</p>':"")+(sources?'<div class="card-links">'+sources+'</div>':"")+'</article>';
 }
-fetch("data/firmware.json?v=20261221-2", { cache: "no-store" }).then(r => { if (!r.ok) throw Error("資料讀取失敗"); return r.json(); }).then(data => {
+fetch("data/firmware.json?v=20261221-3", { cache: "no-store" }).then(r => { if (!r.ok) throw Error("資料讀取失敗"); return r.json(); }).then(data => {
   const items = data.firmware || [], stable = items.filter(x=>x.category==="stable"), pending = items.filter(x=>x.category==="unconfirmed");
   if ($("#stat-total")) $("#stat-total").textContent = items.length;
   if ($("#stat-stable")) $("#stat-stable").textContent = stable.length;
