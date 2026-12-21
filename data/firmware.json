@@ -65,6 +65,54 @@
       "security_patch": "2026-11"
     },
     {
+      "number": "17",
+      "category": "stable",
+      "stage": "Public Release",
+      "device": "POCO F9 Pro",
+      "models": [
+        "REDMI K100 Pro"
+      ],
+      "codename": "athens_tw_global",
+      "version": "OS4.0.1.0.XPITWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-21",
+      "release_date_note": "2026-12-21 台灣 Public Release 公開發布日期；依來源標示 Release",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "8.4 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPITWXM/athens_tw_global-ota_full-OS4.0.1.0.XPITWXM-user-17.0-027d02172d.zip",
+          "source": "使用者提供的韌體下載連結（Mirror）"
+        }
+      ],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 HyperOS 4 Public Release 發布消息",
+          "url": "https://t.me/TECH_MUKUL/86068"
+        },
+        {
+          "label": "Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPITWXM/athens_tw_global-ota_full-OS4.0.1.0.XPITWXM-user-17.0-027d02172d.zip"
+        },
+        {
+          "label": "先前台灣 HyperOS 4 Rollout Started 推送消息",
+          "url": "https://t.me/TECH_MUKUL/86058"
+        }
+      ],
+      "verification": "台灣版 OS4.0.1.0.XPITWXM（Android 17，TWXM）已公開發布；2026-12-21 的發布消息標示 Public Release，並提供 Recovery ROM Mirror 下載連結，套件大小 8.4 GB。安全性更新為 2026 年 11 月。檔名尾碼 027d02172d 不是完整 MD5，故 MD5 欄位不填。",
+      "notes": "POCO F9 Pro（同平台名稱 REDMI K100 Pro）台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XPITWXM，Android 17，安全性更新 2026 年 11 月。2026-12-21 為來源標示的 Public Release 日期。已取得 Recovery ROM Mirror 下載連結，套件大小 8.4 GB。檔名尾碼 027d02172d 為檔名識別尾碼，未取得完整 MD5，不將其當作 MD5。",
+      "device_type": "phone",
+      "image_url": "https://brahimgsm.com/uploads/products/20260905-e9259c426b59.webp",
+      "image_source": "POCO F9 Pro 黑色正反面產品圖；BrahimGSM 商品素材（透明背景）",
+      "security_patch": "2026-11"
+    },
+    {
       "number": "13",
       "category": "stable",
       "stage": "Stable / Public Release",
@@ -590,54 +638,6 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/725_item_pe/19/11/2024/6fd269429e97838a401872e2e34dad99.png",
       "image_source": "Xiaomi 14 白色正反面產品圖；Xiaomi 官方 CDN PNG（透明背景）"
-    },
-    {
-      "number": "17",
-      "category": "stable",
-      "stage": "Public Release",
-      "device": "POCO F9 Pro",
-      "models": [
-        "REDMI K100 Pro"
-      ],
-      "codename": "athens_tw_global",
-      "version": "OS4.0.1.0.XPITWXM",
-      "android": "Android 17",
-      "region": "TWXM",
-      "release_date": "2026-12-21",
-      "release_date_note": "2026-12-21 台灣 Public Release 公開發布日期；依來源標示 Release",
-      "packages": [
-        {
-          "type": "Recovery ROM",
-          "size": "8.4 GB",
-          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPITWXM/athens_tw_global-ota_full-OS4.0.1.0.XPITWXM-user-17.0-027d02172d.zip",
-          "source": "使用者提供的韌體下載連結（Mirror）"
-        }
-      ],
-      "md5": null,
-      "sources": [
-        {
-          "label": "台灣 HyperOS 4 Public Release 發布消息",
-          "url": "https://t.me/TECH_MUKUL/86068"
-        },
-        {
-          "label": "Changelog",
-          "url": "https://t.me/TECH_MUKUL/82565"
-        },
-        {
-          "label": "Recovery ROM 下載來源（Mirror）",
-          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPITWXM/athens_tw_global-ota_full-OS4.0.1.0.XPITWXM-user-17.0-027d02172d.zip"
-        },
-        {
-          "label": "先前台灣 HyperOS 4 Rollout Started 推送消息",
-          "url": "https://t.me/TECH_MUKUL/86058"
-        }
-      ],
-      "verification": "台灣版 OS4.0.1.0.XPITWXM（Android 17，TWXM）已公開發布；2026-12-21 的發布消息標示 Public Release，並提供 Recovery ROM Mirror 下載連結，套件大小 8.4 GB。安全性更新為 2026 年 11 月。檔名尾碼 027d02172d 不是完整 MD5，故 MD5 欄位不填。",
-      "notes": "POCO F9 Pro（同平台名稱 REDMI K100 Pro）台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XPITWXM，Android 17，安全性更新 2026 年 11 月。2026-12-21 為來源標示的 Public Release 日期。已取得 Recovery ROM Mirror 下載連結，套件大小 8.4 GB。檔名尾碼 027d02172d 為檔名識別尾碼，未取得完整 MD5，不將其當作 MD5。",
-      "device_type": "phone",
-      "image_url": "https://brahimgsm.com/uploads/products/20260905-e9259c426b59.webp",
-      "image_source": "POCO F9 Pro 黑色正反面產品圖；BrahimGSM 商品素材（透明背景）",
-      "security_patch": "2026-11"
     }
   ],
   "device_types": {
