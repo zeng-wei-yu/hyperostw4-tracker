@@ -301,24 +301,23 @@
 .hyperos-glass.hyperos-glass{
   position:relative;
   display:inline-block;
-  opacity:.55;
   white-space:nowrap;
   isolation:isolate;
   color:rgba(224,246,255,.82);
   background:linear-gradient(180deg,
     rgba(255,255,255,.90) 0%,
     rgba(222,247,255,.75) 16%,
-    rgba(151,207,236,.48) 39%,
+    rgba(151,207,236,.62) 39%,
     rgba(245,252,255,.84) 51%,
-    rgba(147,183,226,.54) 72%,
+    rgba(147,183,226,.66) 72%,
     rgba(255,255,255,.86) 100%);
   background-clip:text;
   -webkit-background-clip:text;
   -webkit-text-fill-color:transparent;
-  -webkit-text-stroke:.45px rgba(235,250,255,.46);
-  text-shadow:0 1px 0 rgba(255,255,255,.18),0 -1px 0 rgba(113,190,231,.12);
-  filter:drop-shadow(0 1px 1px rgba(225,249,255,.16))
-         drop-shadow(0 3px 7px rgba(73,163,218,.17));
+  -webkit-text-stroke:.65px rgba(235,250,255,.62);
+  text-shadow:0 1px 0 rgba(255,255,255,.30),0 -1px 0 rgba(113,190,231,.20),0 0 8px rgba(215,245,255,.16);
+  filter:drop-shadow(0 1px 2px rgba(225,249,255,.28))
+         drop-shadow(0 3px 9px rgba(73,163,218,.24));
 }
 .hyperos-glass::before,
 .hyperos-glass::after{
@@ -341,7 +340,7 @@
     transparent 57%,
     rgba(191,233,255,.30) 73%,
     transparent 100%);
-  opacity:.68;
+  opacity:.88;
   mix-blend-mode:screen;
 }
 .hyperos-glass::after{
@@ -352,7 +351,7 @@
     rgba(113,190,235,.20) 76%,
     rgba(255,255,255,.58) 100%);
   -webkit-text-stroke:.35px rgba(255,255,255,.22);
-  opacity:.38;
+  opacity:.58;
 }
 @media(prefers-reduced-motion:reduce){
   .hyperos-glass{transition:none}
