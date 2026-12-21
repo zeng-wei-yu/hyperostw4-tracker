@@ -73,7 +73,7 @@ fetch("data/firmware.json?v=20261221-1", { cache: "no-store" }).then(r => { if (
     const q = (search?.value || "").trim().toLowerCase();
     const type = deviceFilter?.value || "all";
     const match = x => [x.device,x.codename,x.version,x.stage,x.android,...(x.models||[])].join(" ").toLowerCase().includes(q) && (type === "all" || (x.device_type || "phone") === type);
-    const a = stable.filter(match), b = pending.filter(match);
+    const a = stable.filter(match).sort((x,y) => (y.release_date || "").localeCompare(x.release_date || "") || (Number(x.number) - Number(y.number))), b = pending.filter(match);
     if ($("#stable-firmware")) $("#stable-firmware").innerHTML = a.map(card).join("") || '<p class="empty-state">找不到符合的韌體紀錄</p>';
     if ($("#pending-firmware")) $("#pending-firmware").innerHTML = b.map(card).join("") || '<p class="empty-state">目前沒有符合的待核實紀錄</p>';
     if (count) count.textContent = "搜尋結果 "+(a.length+b.length)+" 筆";
