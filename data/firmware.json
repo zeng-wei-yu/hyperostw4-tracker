@@ -396,10 +396,10 @@
     {
       "number": "11",
       "category": "unconfirmed",
-      "stage": "Beta / Spotted",
+      "stage": "Internal Beta",
       "device": "POCO F7",
       "codename": "onyx_tw_global",
-      "version": "OS4.0.0.1.XOLTWXM",
+      "version": "OS4.0.0.2.XOLTWXM",
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
@@ -407,20 +407,24 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 HyperOS 4 Beta 版本消息",
-          "url": "https://t.me/s/TECH_MUKUL/78828?q=%23POCOF7"
+          "label": "台灣 OS4.0.0.2 Internal Beta 版本紀錄",
+          "url": "https://t.me/s/miui_download/19510?q=%23onyx"
+        },
+        {
+          "label": "台灣 OS4.0.0.1 Internal Beta 版本紀錄",
+          "url": "https://t.me/s/miui_download?before=30134"
         },
         {
           "label": "台灣現行 HyperOS 3 韌體索引",
           "url": "https://xmfirmwareupdater.com/hyperos/onyx/stable/OS3.0.304.0.WOLTWXM/"
         }
       ],
-      "verification": "已找到台灣 TWXM HyperOS 4 Beta 版本消息；未找到可核實的 Beta 套件",
-      "notes": "台灣 HyperOS 4 測試版本已確認有 OS4.0.0.1.XOLTWXM（Android 17），2026-09 由更新追蹤頻道標示為 Beta Spotted。現階段沒有可獨立核實的 Recovery／Fastboot 套件頁、檔名、大小或 MD5，因此只記錄版本與測試階段，不虛構下載資訊。台灣目前可查到的 HyperOS 3 正式韌體為 OS3.0.304.0.WOLTWXM（Android 16，2026-11-18）；其他地區的 HyperOS 4 Stable 不代表台灣 TWXM 已推出。",
+      "verification": "已找到台灣兩個 Internal Beta 版本索引；最新為 OS4.0.0.2.XOLTWXM，尚未找到可核實公開套件",
+      "notes": "台灣 HyperOS 4 Android 17 測試版本時間線：OS4.0.0.1.XOLTWXM（2026-09-11，Internal Test）；OS4.0.0.2.XOLTWXM（2026-10-16，Internal Test）。最新可確認版本為 OS4.0.0.2.XOLTWXM，代號 onyx_tw_global。XiaomiTime 更新追蹤頻道明確標示 Taiwan／Internal Test。尚未找到可獨立核實的 Recovery／Fastboot 套件頁、檔名、大小或 MD5，因此不填入推測資料。台灣目前可查到的 HyperOS 3 正式韌體為 OS3.0.304.0.WOLTWXM；其他地區的 HyperOS 4 Stable 不代表台灣 TWXM 已推出。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/34_item_se/23/06/2025/e08d02b38e179903fda895fbddf04a7f.png?q=85&thumb=1",
       "image_source": "Xiaomi Sweden 官方產品頁",
-      "release_date_note": "2026-09 測試版本消息日期；非公開發布日期"
+      "release_date_note": "最新可確認 Internal Beta 索引日期為 2026-10-16；非公開發布日期"
     },
     {
       "number": "12",
