@@ -22,6 +22,7 @@ function decorateHyperOS(root = document.body) {
         const span = document.createElement("span");
         span.className = "hyperos-glass";
         span.textContent = part;
+        span.dataset.text = part;
         fragment.appendChild(span);
       } else if (part) fragment.appendChild(document.createTextNode(part));
     });
