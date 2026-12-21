@@ -588,8 +588,8 @@
       "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
       "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-14 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-14/PC/green_out.png",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
+      "image_url": "https://i02.appmifile.com/725_item_pe/19/11/2024/6fd269429e97838a401872e2e34dad99.png",
+      "image_source": "Xiaomi 14 白色正反面產品圖；Xiaomi 官方 CDN PNG（透明背景）"
     },
     {
       "number": "17",
@@ -616,8 +616,8 @@
       "verification": "台灣版 OS4.0.1.0.XPITWXM 已有 Rollout Started 推送消息；尚未取得可核實的 Recovery／Fastboot 套件資訊。",
       "notes": "POCO F9 Pro（同平台名稱 REDMI K100 Pro）台灣版 HyperOS 4，版本 OS4.0.1.0.XPITWXM，Android 17。2026-12-21 來源標示 Rollout Started，代表已開始推送，不代表所有裝置均已收到更新。尚無可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不填入推測資料；消息日期不作為套件更新日期。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/252_operator_sg/16/11/2025/bd3a1d40b2aadf437e9bc4bddefae725.png",
-      "image_source": "POCO F9 Pro 官方黑色產品圖；Xiaomi 官方產品頁"
+      "image_url": "https://brahimgsm.com/uploads/products/20260905-e9259c426b59.webp",
+      "image_source": "POCO F9 Pro 黑色正反面產品圖；BrahimGSM 商品素材（透明背景）"
     }
   ],
   "device_types": {
