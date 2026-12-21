@@ -169,7 +169,7 @@
       "security_patch": "2026-12",
       "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。",
       "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17/pc/cbsuibuswegr87t387t76tfsvcshvaygu.png?q=100",
-      "image_source": "Xiaomi 官方產品頁多配色 PNG 素材（黑、綠、冰藍、粉紅）"
+      "image_source": "Xiaomi 台灣官方產品頁主視覺大圖（四款配色產品展示）"
     },
     {
       "number": "04",
@@ -238,8 +238,8 @@
       "user_supplied": true,
       "device_type": "phone",
       "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期",
-      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17-ultra/pc/new_black_img.jpg",
-      "image_source": "Xiaomi 官方產品頁黑色版本產品圖"
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17-ultra/pc/489eb45a3fd47a6c3c09a0a94fa5bace.jpg",
+      "image_source": "Xiaomi 台灣官方產品頁主視覺大圖"
     },
     {
       "number": "02",
