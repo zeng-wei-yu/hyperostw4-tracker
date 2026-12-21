@@ -59,8 +59,8 @@
       "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已公開發布；已取得 Recovery ROM Mirror 下載連結，套件大小 7.8 GB。檔名尾碼 c7a5457add 不是完整 MD5，故 MD5 欄位不填。安全性更新為 2026 年 11 月。",
       "notes": "台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM Mirror 下載連結由使用者提供，套件大小 7.8 GB。下載檔名中的 c7a5457add 為檔名尾碼，未取得完整 MD5，故不將其當作 MD5。",
       "device_type": "phone",
-      "image_url": "https://media.s-bol.com/YwYAo6EYZ3q2/qxnvNlp/550x638.jpg",
-      "image_source": "POCO X7 Pro 官方黃色雙材質主打配色；產品圖來源：bol（白底正反面產品圖）",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x7-pro/pc/1a097d170ec6940798552eee961fc641.png",
+      "image_source": "POCO 官方 PNG 產品素材；透明通道尚未驗證",
       "release_date_note": "2026-12-21 台灣公開發布日期；依來源標示 Release",
       "security_patch": "2026-11"
     },
@@ -130,8 +130,8 @@
       ],
       "verification": "已有來源索引",
       "device_type": "phone",
-      "image_url": "https://www.proshop.de/Images/915x900/3337932_9b9785db9c04.jpg",
-      "image_source": "Xiaomi 15 綠色版本；產品圖來源：Proshop（白底正反面產品圖）",
+      "image_url": "https://i02.appmifile.com/939_item_th/27/02/2025/dbdc958d733f844debf44ee02a51c4fb.png",
+      "image_source": "Xiaomi 官方 PNG 產品素材；透明通道尚未驗證",
       "notes": "台灣版 OS4.0.1.0.XOCTWXM，Android 17。韌體索引標示 2026-12-14；另有更新追蹤頻道於 12/17 標示 Public Release，兩者分別保留，不將消息日期直接覆蓋韌體索引日期。"
     },
     {
@@ -168,8 +168,8 @@
       "device_type": "phone",
       "security_patch": "2026-12",
       "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。",
-      "image_url": "https://ak-asset.jarir.com/akeneo-prod/asset/2/2/b/e/22be0edcd5446d5084addea01532ca1a65f3fbd0_674171.jpg",
-      "image_source": "Xiaomi 17 冰融藍（台灣官網購買頁預設顏色）；產品圖來源：Jarir Bookstore"
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17/pc/cbsuibuswegr87t387t76tfsvcshvaygu.png?q=100",
+      "image_source": "Xiaomi 官方 PNG 產品素材；透明通道尚未驗證"
     },
     {
       "number": "04",
@@ -196,8 +196,8 @@
       ],
       "verification": "已有來源索引",
       "device_type": "phone",
-      "image_url": "https://www.pbtech.co.nz/imgprod/M/P/MPHMIX0115021__1.jpg?h=2733694034",
-      "image_source": "Xiaomi 15T Pro 官方摩卡金配色；產品圖來源：PB Tech（白底正反面產品圖）"
+      "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
+      "image_source": "Xiaomi 官方 PNG 產品素材；透明通道尚未驗證"
     },
     {
       "number": "10",
@@ -238,8 +238,8 @@
       "user_supplied": true,
       "device_type": "phone",
       "release_date_note": "韌體索引資料記載 12/14；12/19 為社群發布／轉載消息日期",
-      "image_url": "https://www.pbtech.co.nz/imgprod/M/P/MPHMIX03117101__1.jpg?h=2733694034",
-      "image_source": "Xiaomi 17 Ultra 官方星空綠主打配色；產品圖來源：PB Tech（白底正反面產品圖）"
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17-ultra/pc/green_icon_out.png",
+      "image_source": "Xiaomi 官方 green_icon_out PNG 素材；透明通道尚未驗證"
     },
     {
       "number": "02",
@@ -395,8 +395,8 @@
       ],
       "verification": "已有來源索引",
       "device_type": "phone",
-      "image_url": "https://www.mascomintl.com/themes/images/mascom/Poco%20F8%20Ultra%20Demin%20Blue%20Mascom%20International.webp",
-      "image_source": "POCO F8 Ultra 官方牛仔藍配色；產品圖來源：Mascom International（白底正反面產品圖）"
+      "image_url": "https://i02.appmifile.com/869_operator_sg/17/11/2025/b0fc8559de0f1379aa5f181792a6c40a.png",
+      "image_source": "POCO 官方 PNG 產品素材；透明通道尚未驗證"
     },
     {
       "number": "09",
@@ -588,8 +588,8 @@
       "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
       "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-14 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
       "device_type": "phone",
-      "image_url": "https://storage.googleapis.com/landtop_prod/productimage/2591/image/4ba89536e0d5c842607b436698ca4997.png",
-      "image_source": "Xiaomi 14 青翠綠配色；產品圖來源：地標網通（白底正反面產品圖）"
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-14/PC/green_out.png",
+      "image_source": "Xiaomi 官方 green_out PNG 素材；透明通道尚未驗證"
     }
   ],
   "device_types": {
