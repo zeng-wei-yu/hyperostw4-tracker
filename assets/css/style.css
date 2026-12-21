@@ -298,7 +298,7 @@
 
 
 /* HyperOS 4 — Liquid Glass typography */
-.hyperos-glass{
+.hyperos-glass.hyperos-glass{
   position:relative;
   display:inline-block;
   white-space:nowrap;
