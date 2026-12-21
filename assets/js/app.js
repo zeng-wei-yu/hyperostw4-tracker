@@ -1,6 +1,42 @@
 (() => {
 const $ = s => document.querySelector(s);
 document.querySelectorAll("[data-year]").forEach(e => e.textContent = new Date().getFullYear());
+function decorateHyperOS(root = document.body) {
+  if (!root) return;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      if (!node.nodeValue || !node.nodeValue.includes("HyperOS 4")) return NodeFilter.FILTER_REJECT;
+      const parent = node.parentElement;
+      if (!parent || parent.closest("script,style,textarea,input,code,pre,.hyperos-glass,[contenteditable='true']")) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(node => {
+    const parts = node.nodeValue.split(/(HyperOS 4)/g);
+    if (parts.length < 2) return;
+    const fragment = document.createDocumentFragment();
+    parts.forEach(part => {
+      if (part === "HyperOS 4") {
+        const span = document.createElement("span");
+        span.className = "hyperos-glass";
+        span.textContent = part;
+        fragment.appendChild(span);
+      } else if (part) fragment.appendChild(document.createTextNode(part));
+    });
+    node.parentNode.replaceChild(fragment, node);
+  });
+}
+decorateHyperOS();
+const hyperOSObserver = new MutationObserver(records => {
+  records.forEach(record => record.addedNodes.forEach(node => {
+    if (node.nodeType === Node.TEXT_NODE) decorateHyperOS(node.parentNode);
+    else if (node.nodeType === Node.ELEMENT_NODE) decorateHyperOS(node);
+  }));
+});
+hyperOSObserver.observe(document.body, { childList: true, subtree: true });
+
 const menu = $(".menu-toggle"), nav = $("#site-nav");
 if (menu && nav) menu.addEventListener("click", () => {
   const open = nav.classList.toggle("open");
