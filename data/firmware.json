@@ -396,50 +396,64 @@
     {
       "number": "11",
       "category": "unconfirmed",
-      "stage": "未確認",
+      "stage": "Beta / Spotted",
       "device": "POCO F7",
       "codename": "onyx_tw_global",
-      "version": "OS4.0.0.1.XOLTWXM（Public Beta）／OS4.0.0.2.XOLTWXM（Internal Beta）",
+      "version": "OS4.0.0.1.XOLTWXM",
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
       "packages": [],
       "md5": null,
-      "sources": [],
-      "verification": "使用者回報，未獨立核實",
-      "notes": "目前僅有使用者回報台灣分支 Public Beta／Internal Beta 版本，尚未找到可獨立確認的台灣 TWXM 韌體頁或公開套件。日期、套件、大小與 MD5 待補／待核實。不將 Global 或 EEA 版本誤列為台灣版本。",
+      "sources": [
+        {
+          "label": "台灣 HyperOS 4 Beta 版本消息",
+          "url": "https://t.me/s/TECH_MUKUL/78828?q=%23POCOF7"
+        },
+        {
+          "label": "台灣現行 HyperOS 3 韌體索引",
+          "url": "https://xmfirmwareupdater.com/hyperos/onyx/stable/OS3.0.304.0.WOLTWXM/"
+        }
+      ],
+      "verification": "已找到台灣 TWXM HyperOS 4 Beta 版本消息；未找到可核實的 Beta 套件",
+      "notes": "台灣 HyperOS 4 測試版本已確認有 OS4.0.0.1.XOLTWXM（Android 17），2026-09 由更新追蹤頻道標示為 Beta Spotted。現階段沒有可獨立核實的 Recovery／Fastboot 套件頁、檔名、大小或 MD5，因此只記錄版本與測試階段，不虛構下載資訊。台灣目前可查到的 HyperOS 3 正式韌體為 OS3.0.304.0.WOLTWXM（Android 16，2026-11-18）；其他地區的 HyperOS 4 Stable 不代表台灣 TWXM 已推出。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/34_item_se/23/06/2025/e08d02b38e179903fda895fbddf04a7f.png?q=85&thumb=1",
-      "image_source": "Xiaomi Sweden 官方產品頁"
+      "image_source": "Xiaomi Sweden 官方產品頁",
+      "release_date_note": "2026-09 測試版本消息日期；非公開發布日期"
     },
     {
       "number": "12",
       "category": "unconfirmed",
-      "stage": "未確認",
+      "stage": "Stable Ready / Awaiting Rollout",
       "device": "POCO X7 Pro",
       "codename": "rodin_tw_global",
       "version": "OS4.0.1.0.XOJTWXM",
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
-      "packages": [
-        {
-          "type": "套件類型待確認",
-          "size": "7.1 GB"
-        }
-      ],
+      "packages": [],
       "md5": null,
       "sources": [
         {
-          "label": "Threads 回報",
-          "url": "https://www.threads.com/share/GFLLCtpDQ"
+          "label": "台灣 HyperOS 4 Stable Ready 消息",
+          "url": "https://telegram.me/s/TECH_MUKUL?before=85819&q=%23POCOX7Pro"
+        },
+        {
+          "label": "台灣現行 HyperOS 3 韌體索引",
+          "url": "https://xmfirmwareupdater.com/hyperos/rodin/stable/OS3.0.303.0.WOJTWXM/"
+        },
+        {
+          "label": "各地區版本與台灣分支交叉核對",
+          "url": "https://xmfirmwareupdater.com/hyperos/rodin/"
         }
       ],
-      "verification": "使用者回報，待核實",
-      "notes": "目前僅有使用者回報 OS4.0.1.0.XOJTWXM，尚未找到可獨立確認的台灣 TWXM 韌體頁或公開套件；公開索引仍需與回報交叉核對。日期、套件類型與 MD5 待補／待核實。",
+      "verification": "已找到台灣 OS4.0.1.0.XOJTWXM Stable Ready 消息；尚未找到台灣公開推送或套件資料",
+      "notes": "台灣 HyperOS 4 版本 OS4.0.1.0.XOJTWXM（Android 17）已於 2026-12 被更新追蹤頻道標示為 Stable Ready，但同一消息明確指出尚未開始 Stable rollout。XM Firmware Updater 的台灣裝置索引目前仍列 OS3.0.303.0.WOJTWXM（Android 16）為台灣現行 Stable，Recovery ROM 為 6.5 GB、MD5 5cee4449c1570a3f39b449ffc7b9bcdb。由於未找到台灣 HyperOS 4 套件資訊，保留在待確認區，狀態標示為 Stable Ready／等待推送，不誤列為 Beta，也不當作已公開發布。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/118_item_se/07/02/2025/286e9210d3da60a91b50a0cfbef6dd13.png?q=85&thumb=1",
-      "image_source": "Xiaomi Sweden 官方產品頁"
+      "image_source": "Xiaomi Sweden 官方產品頁",
+      "release_date_note": "2026-12 Stable Ready 消息；尚非台灣公開推送日期"
     },
     {
       "number": "13",
@@ -491,17 +505,21 @@
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
-      "release_date_note": "韌體索引紀錄日期為 2026-11-12；此日期不代表公開推送日期",
+      "release_date_note": "最新可查 Internal Beta 索引日期為 2026-11-12；不是公開發布日期",
       "packages": [],
       "md5": null,
       "sources": [
         {
-          "label": "台灣測試韌體索引",
+          "label": "台灣 HyperOS 4 Internal Beta 版本紀錄",
           "url": "https://t.me/s/miui_download?q=%23dash_tw_global"
+        },
+        {
+          "label": "台灣現行 HyperOS 3 韌體索引",
+          "url": "https://xmfirmwareupdater.com/hyperos/dash/stable/OS3.0.304.0.WPLTWXM/"
         }
       ],
-      "verification": "已找到台灣 Internal Beta 索引紀錄；尚未確認公開推送",
-      "notes": "已找到台灣分支測試版本 OS4.0.0.4.XPLTWXM，索引日期為 2026-11-12；此前亦有 OS4.0.0.1、OS4.0.0.2、OS4.0.0.3 的測試版本索引紀錄。12/18 出現的 OS4.0.2.0.XPLMIXM 為 Global 版本，不能視為台灣 TWXM 更新。現階段僅列為 Internal Beta／未確認，不代表已公開推送或一般使用者已收到 OTA；套件下載資訊與 MD5 尚待補充。",
+      "verification": "已找到多筆台灣 Internal Beta 索引，最新為 OS4.0.0.4.XPLTWXM；尚無可核實公開套件",
+      "notes": "台灣 HyperOS 4 Android 17 測試序列已找到多筆 Internal Beta 紀錄：OS4.0.0.1.XPLTWXM（2026-09-04）、OS4.0.0.2.XPLTWXM（2026-09-16）、OS4.0.0.3.XPLTWXM（2026-10-10）、OS4.0.0.4.XPLTWXM（2026-11-12）；另有多筆 .PRE 內部測試版本。最新可確認版本為 OS4.0.0.4.XPLTWXM。尚未找到 Recovery／Fastboot 公開套件、檔名、大小或 MD5，因此維持 Internal Beta／未確認。台灣 HyperOS 3 最新索引為 OS3.0.304.0.WPLTWXM；Global 的 OS4.0.2.0.XPLMIXM 及其他地區 Stable 版本不可當作 TWXM 更新。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/818_item_kr/13/03/2026/ad4506fb5fe5d3d597fe0715c4800fb0.png?q=85&thumb=1",
       "image_source": "Xiaomi Korea 官方產品頁"
