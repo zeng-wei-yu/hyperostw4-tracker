@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-21",
   "summary": {
-    "total": 14,
+    "total": 16,
     "stable": 12,
-    "unconfirmed": 2,
+    "unconfirmed": 4,
     "scope": [
       "phone",
       "tablet"
@@ -536,6 +536,52 @@
       "image_url": "https://i05.appmifile.com/118_item_se/07/02/2025/286e9210d3da60a91b50a0cfbef6dd13.png?q=85&thumb=1",
       "image_source": "Xiaomi Sweden 官方產品頁",
       "release_date_note": "2026-12-21 公開推送開始消息；非套件更新日期"
+    },
+    {
+      "number": "15",
+      "category": "unconfirmed",
+      "stage": "Stable Ready",
+      "device": "POCO X8 Pro",
+      "codename": "klee_tw_global",
+      "version": "OS4.0.2.0.XPJTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-12-16 為 Stable Ready 消息日期，非套件更新日期；台灣 Stable rollout 尚未開始",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 HyperOS 4 Stable Ready 消息",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23POCOX8Pro"
+        }
+      ],
+      "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
+      "notes": "台灣版 POCO X8 Pro HyperOS 4 OS4.0.2.0.XPJTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-16 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
+      "device_type": "phone"
+    },
+    {
+      "number": "16",
+      "category": "unconfirmed",
+      "stage": "Stable Ready",
+      "device": "Xiaomi 14",
+      "codename": "houji_tw_global",
+      "version": "OS4.0.1.0.XNCTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-12-14 為 Stable Ready 消息日期，非套件更新日期；台灣 Stable rollout 尚未開始",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 HyperOS 4 Stable Ready 消息",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi14"
+        }
+      ],
+      "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
+      "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-14 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
+      "device_type": "phone"
     }
   ],
   "device_types": {
