@@ -297,25 +297,62 @@
 @media(max-width:760px){.firmware-notes{overflow-wrap:anywhere;word-break:break-word}}
 
 
-/* HyperOS 4 soft-glass wordmark */
+/* HyperOS 4 — Liquid Glass typography */
 .hyperos-glass{
+  position:relative;
   display:inline-block;
   white-space:nowrap;
-  color:#bceeff;
-  background:linear-gradient(112deg,#f0fcff 0%,#8ce4f5 28%,#9bb8ff 62%,#eadfff 84%,#ffffff 100%);
+  isolation:isolate;
+  color:rgba(224,246,255,.82);
+  background:linear-gradient(180deg,
+    rgba(255,255,255,.98) 0%,
+    rgba(222,247,255,.86) 16%,
+    rgba(151,207,236,.58) 39%,
+    rgba(245,252,255,.96) 51%,
+    rgba(147,183,226,.66) 72%,
+    rgba(255,255,255,.94) 100%);
   background-clip:text;
   -webkit-background-clip:text;
   -webkit-text-fill-color:transparent;
-  filter:drop-shadow(0 0 5px rgba(105,211,255,.24)) drop-shadow(0 0 11px rgba(157,169,255,.13));
-  text-shadow:0 0 1px rgba(232,250,255,.18);
-  position:relative;
+  -webkit-text-stroke:.55px rgba(235,250,255,.58);
+  text-shadow:0 1px 0 rgba(255,255,255,.18),0 -1px 0 rgba(113,190,231,.12);
+  filter:drop-shadow(0 1px 1px rgba(225,249,255,.16))
+         drop-shadow(0 3px 7px rgba(73,163,218,.17));
+}
+.hyperos-glass::before,
+.hyperos-glass::after{
+  content:attr(data-text);
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  white-space:nowrap;
+  color:transparent;
+  background-clip:text;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hyperos-glass::before{
+  background-image:linear-gradient(106deg,
+    transparent 0%,
+    rgba(255,255,255,.12) 24%,
+    rgba(255,255,255,.88) 33%,
+    rgba(255,255,255,.18) 41%,
+    transparent 57%,
+    rgba(191,233,255,.30) 73%,
+    transparent 100%);
+  opacity:.78;
+  mix-blend-mode:screen;
 }
 .hyperos-glass::after{
-  content:"";
-  position:absolute;
-  inset:5% 0 48%;
-  border-radius:999px;
-  background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);
-  opacity:.42;
-  pointer-events:none;
+  background-image:linear-gradient(180deg,
+    rgba(255,255,255,.82) 0%,
+    rgba(255,255,255,.12) 25%,
+    transparent 48%,
+    rgba(113,190,235,.20) 76%,
+    rgba(255,255,255,.58) 100%);
+  -webkit-text-stroke:.35px rgba(255,255,255,.22);
+  opacity:.48;
+}
+@media(prefers-reduced-motion:reduce){
+  .hyperos-glass{transition:none}
 }
