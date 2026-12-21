@@ -295,3 +295,27 @@
 @media(max-width:760px){.device-image-wrap{height:142px!important;margin:10px 0!important;padding:7px!important}.device-image-wrap img{height:110px!important;max-height:110px!important}}
 
 @media(max-width:760px){.firmware-notes{overflow-wrap:anywhere;word-break:break-word}}
+
+
+/* HyperOS 4 soft-glass wordmark */
+.hyperos-glass{
+  display:inline-block;
+  white-space:nowrap;
+  color:#bceeff;
+  background:linear-gradient(112deg,#f0fcff 0%,#8ce4f5 28%,#9bb8ff 62%,#eadfff 84%,#ffffff 100%);
+  background-clip:text;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 5px rgba(105,211,255,.24)) drop-shadow(0 0 11px rgba(157,169,255,.13));
+  text-shadow:0 0 1px rgba(232,250,255,.18);
+  position:relative;
+}
+.hyperos-glass::after{
+  content:"";
+  position:absolute;
+  inset:5% 0 48%;
+  border-radius:999px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);
+  opacity:.42;
+  pointer-events:none;
+}
