@@ -24,66 +24,45 @@
   },
   "firmware": [
     {
-      "number": "07",
+      "number": "12",
       "category": "stable",
-      "stage": "Full Release",
-      "device": "POCO F7 Ultra",
-      "codename": "miro_tw_global",
-      "version": "OS4.0.1.0.XOMTWXM",
+      "stage": "Public Release",
+      "device": "POCO X7 Pro",
+      "codename": "rodin_tw_global",
+      "version": "OS4.0.1.0.XOJTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-09",
-      "release_date_note": "韌體索引資料記載 12/09；12/19 為後續社群發布消息日期，Fastboot 套件另有資料源標示 12/18",
-      "build_date": "2026-12-01",
+      "release_date": "2026-12-21",
       "packages": [
         {
           "type": "Recovery ROM",
-          "size": "8.2 GB",
-          "source": "韌體資訊頁",
-          "url": "https://hyperosupdate.com/firmware/miro_tw_global-Stable-OS4.0.1.0.XOMTWXM"
-        },
-        {
-          "type": "Full OTA",
-          "size": "8.2 GB",
-          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global-ota_full-OS4.0.1.0.XOMTWXM-user-17.0-8373410ea4.zip",
-          "source": "使用者後續提供的下載連結"
-        },
-        {
-          "type": "Fastboot ROM",
-          "size": "9.5 GB",
-          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global_images_OS4.0.1.0.XOMTWXM_20261201.0000.00_17.0_tw_3cbb9c1b03.tgz",
-          "source": "使用者後續提供的下載連結"
+          "size": "7.8 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOJTWXM/rodin_tw_global-ota_full-OS4.0.1.0.XOJTWXM-user-17.0-c7a5457add.zip",
+          "source": "使用者提供的韌體下載連結（Mirror）"
         }
       ],
-      "md5": "8373410ea4ed41924458c4cf220f5b2a",
-      "security_patch": "2026-11",
+      "md5": null,
       "sources": [
         {
-          "label": "韌體與下載資訊",
-          "url": "https://hyperosupdate.com/firmware/miro_tw_global-Stable-OS4.0.1.0.XOMTWXM"
+          "label": "台灣 HyperOS 4 Public Release 發布消息",
+          "url": "https://t.me/TECH_MUKUL/86010"
         },
         {
-          "label": "套件日期與大小交叉核對",
-          "url": "https://mifirmware.com/redmi-k80-pro/"
-        }
-      ],
-      "verification": "Stable Full Release；12/19 已有公開發布紀錄，Recovery 與 Fastboot 資訊已收錄",
-      "notes": "台灣版 OS4.0.1.0.XOMTWXM，Android 17，安全性更新 2026-11。韌體索引日期 12/09；更新追蹤頻道於 12/19 明確標示 Full Release。Recovery、Full OTA、Fastboot 套件資訊已收錄。",
-      "reported_dates": [
-        {
-          "date": "2026-12-09",
-          "source": "Canva v2.0 第二頁原始紀錄",
-          "note": "原頁標示日期"
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOJTWXM/rodin_tw_global-ota_full-OS4.0.1.0.XOJTWXM-user-17.0-c7a5457add.zip"
         },
         {
-          "date": "2026-12-19",
-          "source": "使用者後續提供的更新發布消息",
-          "note": "後續更新消息日期"
+          "label": "先前台灣 Public Release 推送開始消息",
+          "url": "https://t.me/TECH_MUKUL/85997"
         }
       ],
+      "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已公開發布；已取得 Recovery ROM Mirror 下載連結，套件大小 7.8 GB。檔名尾碼 c7a5457add 不是完整 MD5，故 MD5 欄位不填。安全性更新為 2026 年 11 月。",
+      "notes": "台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM Mirror 下載連結由使用者提供，套件大小 7.8 GB。下載檔名中的 c7a5457add 為檔名尾碼，未取得完整 MD5，故不將其當作 MD5。",
       "device_type": "phone",
-      "image_url": "https://mi-shop.com/upload/iblock/187/8hdqv0qozohaetzr391k0foefa8re36e.png",
-      "image_source": "POCO F7 Ultra 官方主打黃色；產品圖來源：Mi-Shop（白底正反面產品圖）"
+      "image_url": "https://media.s-bol.com/YwYAo6EYZ3q2/qxnvNlp/550x638.jpg",
+      "image_source": "POCO X7 Pro 官方黃色雙材質主打配色；產品圖來源：bol（白底正反面產品圖）",
+      "release_date_note": "2026-12-21 台灣公開發布日期；依來源標示 Release",
+      "security_patch": "2026-11"
     },
     {
       "number": "13",
@@ -330,6 +309,68 @@
       "notes": "台灣 OS4.0.1.0.XOKTWXM 已完成 Full Release 推送（Rollout Completed）；2026-12-21 公開消息來源已收錄。"
     },
     {
+      "number": "07",
+      "category": "stable",
+      "stage": "Full Release",
+      "device": "POCO F7 Ultra",
+      "codename": "miro_tw_global",
+      "version": "OS4.0.1.0.XOMTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-09",
+      "release_date_note": "韌體索引資料記載 12/09；12/19 為後續社群發布消息日期，Fastboot 套件另有資料源標示 12/18",
+      "build_date": "2026-12-01",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "8.2 GB",
+          "source": "韌體資訊頁",
+          "url": "https://hyperosupdate.com/firmware/miro_tw_global-Stable-OS4.0.1.0.XOMTWXM"
+        },
+        {
+          "type": "Full OTA",
+          "size": "8.2 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global-ota_full-OS4.0.1.0.XOMTWXM-user-17.0-8373410ea4.zip",
+          "source": "使用者後續提供的下載連結"
+        },
+        {
+          "type": "Fastboot ROM",
+          "size": "9.5 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOMTWXM/miro_tw_global_images_OS4.0.1.0.XOMTWXM_20261201.0000.00_17.0_tw_3cbb9c1b03.tgz",
+          "source": "使用者後續提供的下載連結"
+        }
+      ],
+      "md5": "8373410ea4ed41924458c4cf220f5b2a",
+      "security_patch": "2026-11",
+      "sources": [
+        {
+          "label": "韌體與下載資訊",
+          "url": "https://hyperosupdate.com/firmware/miro_tw_global-Stable-OS4.0.1.0.XOMTWXM"
+        },
+        {
+          "label": "套件日期與大小交叉核對",
+          "url": "https://mifirmware.com/redmi-k80-pro/"
+        }
+      ],
+      "verification": "Stable Full Release；12/19 已有公開發布紀錄，Recovery 與 Fastboot 資訊已收錄",
+      "notes": "台灣版 OS4.0.1.0.XOMTWXM，Android 17，安全性更新 2026-11。韌體索引日期 12/09；更新追蹤頻道於 12/19 明確標示 Full Release。Recovery、Full OTA、Fastboot 套件資訊已收錄。",
+      "reported_dates": [
+        {
+          "date": "2026-12-09",
+          "source": "Canva v2.0 第二頁原始紀錄",
+          "note": "原頁標示日期"
+        },
+        {
+          "date": "2026-12-19",
+          "source": "使用者後續提供的更新發布消息",
+          "note": "後續更新消息日期"
+        }
+      ],
+      "device_type": "phone",
+      "image_url": "https://mi-shop.com/upload/iblock/187/8hdqv0qozohaetzr391k0foefa8re36e.png",
+      "image_source": "POCO F7 Ultra 官方主打黃色；產品圖來源：Mi-Shop（白底正反面產品圖）"
+    },
+    {
       "number": "08",
       "category": "stable",
       "stage": "Stable",
@@ -392,6 +433,53 @@
       "image_source": "POCO F8 Pro 官方鈦銀色配色；產品圖來源：Public.gr（白底正反面產品圖）"
     },
     {
+      "number": "05",
+      "category": "stable",
+      "stage": "Stable / Public",
+      "device": "Xiaomi 17T Pro",
+      "codename": "warhol_tw_global",
+      "version": "OS4.0.1.0.XPSTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "Recovery ROM 資料頁標示 2026-12-08；Fastboot 資料頁標示 2026-12-14；另有索引標示 12-02，日期依套件／資料源而異",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "7.5 GB",
+          "url": "https://cpidmi.com/xiaomi-17t-pro-warhol-os4-0-1-0-xpstwxm-49780",
+          "source": "Recovery 資訊頁"
+        },
+        {
+          "type": "Fastboot ROM",
+          "size": "8.5 GB",
+          "url": "https://mifirmware.com/xiaomi-17t-pro-firmware/",
+          "source": "Fastboot 資訊頁"
+        }
+      ],
+      "md5": "3701da017491cf543631ad9d0018c287",
+      "sources": [
+        {
+          "label": "Recovery ROM 資訊",
+          "url": "https://cpidmi.com/xiaomi-17t-pro-warhol-os4-0-1-0-xpstwxm-49780"
+        },
+        {
+          "label": "Fastboot ROM 資訊",
+          "url": "https://mifirmware.com/xiaomi-17t-pro-firmware/"
+        },
+        {
+          "label": "版本資料交叉核對",
+          "url": "https://rom.123wen.cn/en/firmware/xiaomi-17t-pro-warhol/tw/os4.0.1.0.xpstwxm/"
+        }
+      ],
+      "verification": "Stable；Recovery 與 Fastboot 已有下載資訊",
+      "device_type": "phone",
+      "security_patch": "2026-11",
+      "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
+      "image_url": "https://2cent.ru/storage/photo/resized/xy_866x866/d/8fggvw1g2mon0er_6dd2138a.jpg.webp",
+      "image_source": "Xiaomi 17T Pro Deep Blue 配色；產品圖來源：2cent（白底正反面產品圖）"
+    },
+    {
       "number": "14",
       "category": "unconfirmed",
       "stage": "Internal Beta",
@@ -452,90 +540,6 @@
       "image_url": "https://media.s-bol.com/EoK0ZOM6xrYK/mwyyx0R/1093x1200.jpg",
       "image_source": "POCO F7 官方銀色版本；產品圖來源：bol（白底正反面產品圖）",
       "release_date_note": "最新可確認 Internal Beta 索引日期為 2026-10-16；非公開發布日期"
-    },
-    {
-      "number": "05",
-      "category": "stable",
-      "stage": "Stable / Public",
-      "device": "Xiaomi 17T Pro",
-      "codename": "warhol_tw_global",
-      "version": "OS4.0.1.0.XPSTWXM",
-      "android": "Android 17",
-      "region": "TWXM",
-      "release_date": null,
-      "release_date_note": "Recovery ROM 資料頁標示 2026-12-08；Fastboot 資料頁標示 2026-12-14；另有索引標示 12-02，日期依套件／資料源而異",
-      "packages": [
-        {
-          "type": "Recovery ROM",
-          "size": "7.5 GB",
-          "url": "https://cpidmi.com/xiaomi-17t-pro-warhol-os4-0-1-0-xpstwxm-49780",
-          "source": "Recovery 資訊頁"
-        },
-        {
-          "type": "Fastboot ROM",
-          "size": "8.5 GB",
-          "url": "https://mifirmware.com/xiaomi-17t-pro-firmware/",
-          "source": "Fastboot 資訊頁"
-        }
-      ],
-      "md5": "3701da017491cf543631ad9d0018c287",
-      "sources": [
-        {
-          "label": "Recovery ROM 資訊",
-          "url": "https://cpidmi.com/xiaomi-17t-pro-warhol-os4-0-1-0-xpstwxm-49780"
-        },
-        {
-          "label": "Fastboot ROM 資訊",
-          "url": "https://mifirmware.com/xiaomi-17t-pro-firmware/"
-        },
-        {
-          "label": "版本資料交叉核對",
-          "url": "https://rom.123wen.cn/en/firmware/xiaomi-17t-pro-warhol/tw/os4.0.1.0.xpstwxm/"
-        }
-      ],
-      "verification": "Stable；Recovery 與 Fastboot 已有下載資訊",
-      "device_type": "phone",
-      "security_patch": "2026-11",
-      "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
-      "image_url": "https://2cent.ru/storage/photo/resized/xy_866x866/d/8fggvw1g2mon0er_6dd2138a.jpg.webp",
-      "image_source": "Xiaomi 17T Pro Deep Blue 配色；產品圖來源：2cent（白底正反面產品圖）"
-    },
-    {
-      "number": "12",
-      "category": "stable",
-      "stage": "Public Release / Rollout Started",
-      "device": "POCO X7 Pro",
-      "codename": "rodin_tw_global",
-      "version": "OS4.0.1.0.XOJTWXM",
-      "android": "Android 17",
-      "region": "TWXM",
-      "release_date": null,
-      "packages": [],
-      "md5": null,
-      "sources": [
-        {
-          "label": "台灣 HyperOS 4 Public Release 推送開始消息",
-          "url": "https://t.me/TECH_MUKUL/85997"
-        },
-        {
-          "label": "台灣 HyperOS 4 Stable Ready 消息",
-          "url": "https://t.me/TECH_MUKUL/85268"
-        },
-        {
-          "label": "台灣現行 HyperOS 3 韌體索引",
-          "url": "https://xmfirmwareupdater.com/hyperos/rodin/stable/OS3.0.303.0.WOJTWXM/"
-        },
-        {
-          "label": "各地區版本與台灣分支交叉核對",
-          "url": "https://xmfirmwareupdater.com/hyperos/rodin/"
-        }
-      ],
-      "verification": "台灣 OS4.0.1.0.XOJTWXM 已開始 Public Release OTA 推送；尚未收錄可核實的公開 Recovery／Fastboot 套件",
-      "notes": "台灣版 HyperOS 4 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已開始推送（Rollout Started），使用者可透過系統更新檢查 OTA。此消息確認公開推送已啟動，但不代表所有裝置均已收到更新；目前尚未取得可核實的 Recovery／Fastboot 套件資訊，因此套件、大小與 MD5 暫不填寫。原台灣 HyperOS 3 索引保留作為舊版資料參考。",
-      "device_type": "phone",
-      "image_url": "https://media.s-bol.com/YwYAo6EYZ3q2/qxnvNlp/550x638.jpg",
-      "image_source": "POCO X7 Pro 官方黃色雙材質主打配色；產品圖來源：bol（白底正反面產品圖）",
-      "release_date_note": "2026-12-21 公開推送開始消息；非套件更新日期"
     },
     {
       "number": "15",
