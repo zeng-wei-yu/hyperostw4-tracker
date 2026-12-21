@@ -333,3 +333,12 @@
 @media(prefers-reduced-motion:reduce){
   .hyperos-glass{transition:none}
 }
+
+
+/* Slightly larger site identity in header and footer */
+.brand>span:not(.brand-mark){font-size:16px}
+.foot>b small{font-size:11px;letter-spacing:.06em}
+@media(max-width:760px){
+  .brand>span:not(.brand-mark){font-size:15px}
+  .foot>b small{font-size:10.5px}
+}
