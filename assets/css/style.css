@@ -301,6 +301,7 @@
 .hyperos-glass.hyperos-glass{
   position:relative;
   display:inline-block;
+  opacity:.55;
   white-space:nowrap;
   isolation:isolate;
   color:rgba(224,246,255,.82);
