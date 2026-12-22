@@ -695,17 +695,21 @@
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
-      "release_date_note": "2026-12-14 為 Stable Ready 消息日期，非套件更新日期；台灣 Stable rollout 尚未開始",
+      "release_date_note": "2026-12-22 為 Stable Ready 再次確認消息日期，非套件更新日期；台灣 Stable rollout 尚未開始",
       "packages": [],
       "md5": null,
       "sources": [
+        {
+          "label": "台灣 Xiaomi 14 HyperOS 4 Stable Ready 再次確認（2026-12-22）",
+          "url": "https://t.me/TECH_MUKUL/85601"
+        },
         {
           "label": "台灣 HyperOS 4 Stable Ready 消息",
           "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi14"
         }
       ],
-      "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
-      "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-14 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
+      "verification": "台灣版 OS4.0.1.0.XNCTWXM 已再次確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
+      "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready。2026-12-22 的來源再次確認該版本仍處於 Stable Ready，台灣 Stable rollout 尚未開始；此日期為消息日期，非套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不視為公開推送。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/725_item_pe/19/11/2024/6fd269429e97838a401872e2e34dad99.png",
       "image_source": "Xiaomi 14 白色正反面產品圖；Xiaomi 官方 CDN PNG（透明背景）"
