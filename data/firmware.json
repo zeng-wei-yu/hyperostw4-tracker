@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-22",
   "summary": {
-    "total": 28,
+    "total": 29,
     "stable": 13,
-    "unconfirmed": 15,
+    "unconfirmed": 16,
     "scope": [
       "phone",
       "tablet"
@@ -985,6 +985,31 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/608_item_my/02/04/2024/8a79b6fc3889b267870fe7224b725630.png",
       "image_source": "沿用 Xiaomi 14 Ultra Internal Beta 卡片官方產品圖"
+    },
+    {
+      "number": "29",
+      "category": "unconfirmed",
+      "stage": "Mi Pilot",
+      "device": "POCO X8 Pro Max",
+      "codename": "dash_tw_global",
+      "version": "OS4.0.1.0.XPLTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-12-22 為 Mi Pilot Rollout Started 消息日期，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "POCO X8 Pro Max HyperOS 4 Mi Pilot Rollout Started",
+          "url": "https://t.me/TECH_MUKUL/85502"
+        }
+      ],
+      "verification": "來源明確標示 Mi Pilot Release Alert 及 Rollout Started。此紀錄代表 Mi Pilot 測試推送已開始，不代表 Public Release 或所有使用者均可取得更新。尚未取得可核實的 Recovery／Fastboot 套件資料。",
+      "notes": "台灣版 POCO X8 Pro Max HyperOS 4 OS4.0.1.0.XPLTWXM 已開始 Mi Pilot 推送。2026-12-22 為消息日期，非套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i05.appmifile.com/968_item_it/12/03/2026/ecbfe2e5b00446fd613071d6ecabe44f.png?q=85&thumb=1",
+      "image_source": "POCO X8 Pro Max 官方淺藍色版本；Xiaomi Italia 官方產品圖"
     }
   ],
   "device_types": {
