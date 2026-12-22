@@ -180,9 +180,6 @@
       "category": "stable",
       "stage": "Public Release",
       "device": "Xiaomi Pad Mini",
-      "models": [
-        "Redmi K Pad"
-      ],
       "device_type": "tablet",
       "codename": "turner_tw_global",
       "version": "OS4.0.1.0.XAOTWXM",
@@ -211,7 +208,7 @@
         }
       ],
       "verification": "台灣 Stable Recovery ROM 已上架；12/18 有新版本發布紀錄",
-      "notes": "Xiaomi Pad Mini 與 Redmi K Pad 使用相同 TURNER 平台及台灣版韌體識別。OS4.0.1.0.XAOTWXM，Android 17，安全性更新 2026-11。索引日期 12/14；更新追蹤頻道於 12/18 記錄 Stable Recovery ROM，版本與 MD5 相符。尚未取得可直接寫入的 CDN 檔案網址，因此連至韌體資訊頁。",
+      "notes": "台灣市場正式名稱為 Xiaomi Pad Mini，平台代號 TURNER。OS4.0.1.0.XAOTWXM，Android 17，安全性更新 2026-11。索引日期 12/14；更新追蹤頻道於 12/18 記錄 Stable Recovery ROM，版本與 MD5 相符。尚未取得可直接寫入的 CDN 檔案網址，因此連至韌體資訊頁。",
       "image_url": "https://i02.appmifile.com/70_operatorx_operatorx_opx/25/09/2025/91d1516ce6c4fcc7aad7274d0fd1ca36.png",
       "image_source": "Xiaomi Pad Mini 官方紫色版本；Xiaomi Global 官方產品圖"
     },
