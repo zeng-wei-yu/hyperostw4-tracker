@@ -88,10 +88,10 @@ fetch("data/firmware.json?v=20261222-03", { cache: "no-store" }).then(r => { if 
   const render = () => {
     const q = (search?.value || "").trim().toLowerCase();
     const match = x => {
-      const brand = /^(Xiaomi|REDMI|POCO)\b/i.exec(x.device || "")?.[1]?.toLowerCase() || "other";
+      const brands = [x.device,...(x.models||[])].map(name => /^(Xiaomi|Redmi|POCO)\b/i.exec(name || "")?.[1]?.toLowerCase()).filter(Boolean);
       return [x.device,x.codename,x.version,x.stage,x.android,...(x.models||[])].join(" ").toLowerCase().includes(q)
         && (selectedType === "all" || (x.device_type || "phone") === selectedType)
-        && (selectedBrand === "all" || brand === selectedBrand);
+        && (selectedBrand === "all" || brands.includes(selectedBrand));
     };
     const a = stable.filter(match), b = pending.filter(match);
     if ($("#stable-firmware")) $("#stable-firmware").innerHTML = a.map((x,i)=>card(x,i+1)).join("") || '<p class="empty-state">找不到符合的韌體紀錄</p>';
