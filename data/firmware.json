@@ -341,22 +341,28 @@
       "md5": "1815f108faad2d5985f91718c8c90256",
       "sources": [
         {
+          "label": "台灣 Xiaomi 15 Ultra HyperOS 4 Public Release 公告（2026-12-15）",
+          "url": "https://t.me/miui_download/38746"
+        },
+        {
+          "label": "Recovery ROM 下載資訊頁（MemeOS Updates）",
+          "url": "https://memeosupdates.com/hyperos/xuanyuan/version/OS4.0.1.0.XOATWXM"
+        },
+        {
           "label": "韌體與下載資訊",
           "url": "https://hyperosupdate.com/firmware/xuanyuan_tw_global-Stable-OS4.0.1.0.XOATWXM"
         },
         {
           "label": "版本資料與官方下載連結核對",
           "url": "https://xmfirmwareupdater.com/hyperos/xuanyuan/stable/OS4.0.1.0.XOATWXM/"
-        },
-        {
-          "label": "台灣 Public Release 公告",
-          "url": "https://telegram.me/s/miui_download?before=38748&q=%23release"
         }
       ],
-      "verification": "台灣 Stable Recovery ROM 已公開索引，並有 2026-12-15 的 release 公告紀錄。",
+      "verification": "台灣版 OS4.0.1.0.XOATWXM（Android 17，TWXM）Recovery ROM 已有韌體索引，並於 2026-12-15 出現台灣 Public Release 公告。套件索引日期維持 2026-12-11；公告日期不覆蓋套件日期。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/527_item_uk/28/10/2025/aa009fd5109708603d2bce6bd7faaffa.png?q=85&thumb=1",
-      "image_source": "Xiaomi 15 Ultra 經典黑銀配色；Xiaomi UK 官方產品圖"
+      "image_source": "Xiaomi 15 Ultra 經典黑銀配色；Xiaomi UK 官方產品圖",
+      "release_date_note": "Recovery ROM 韌體索引日期為 2026-12-11；2026-12-15 為台灣 Public Release 公告日期，兩者分開記錄",
+      "notes": "台灣版 Xiaomi 15 Ultra HyperOS 4 OS4.0.1.0.XOATWXM（Android 17，TWXM）已進入 Public Release。Recovery ROM 約 9.4 GB，MD5：1815f108faad2d5985f91718c8c90256；保留小米官方 CDN 直連，並補充 MemeOS Updates 下載資訊頁。Recovery ROM 韌體索引日期為 2026-12-11，2026-12-15 為台灣 Public Release 公告日期。Changelog（Basic experience）包含降低系統負載與記憶體使用、精準工作負載排程、CPU／GPU 功耗最佳化、圖形渲染與遊戲幀率穩定性改善。"
     },
     {
       "number": "06",
