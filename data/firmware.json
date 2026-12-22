@@ -609,12 +609,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 HyperOS 4 Internal Beta 版本紀錄",
-          "url": "https://t.me/s/miui_download?q=%23dash_tw_global"
-        },
-        {
-          "label": "台灣現行 HyperOS 3 韌體索引",
-          "url": "https://xmfirmwareupdater.com/hyperos/dash/stable/OS3.0.304.0.WPLTWXM/"
+          "label": "台灣 Internal Beta 公告（2026-11-12）",
+          "url": "https://t.me/miui_download/38124"
         }
       ],
       "verification": "已找到多筆台灣 Internal Beta 索引，最新為 OS4.0.0.4.XPLTWXM；尚無可核實公開套件",
@@ -637,16 +633,12 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 OS4.0.0.2 Internal Beta 版本紀錄",
+          "label": "台灣 Internal Beta 公告（2026-10-16）",
           "url": "https://t.me/miui_download/34760"
         },
         {
-          "label": "台灣 OS4.0.0.1 Internal Beta 版本紀錄",
+          "label": "較早台灣 Internal Test 紀錄",
           "url": "https://t.me/miui_download/30128"
-        },
-        {
-          "label": "台灣現行 HyperOS 3 韌體索引",
-          "url": "https://xmfirmwareupdater.com/hyperos/onyx/stable/OS3.0.304.0.WOLTWXM/"
         }
       ],
       "verification": "已找到台灣兩個 Internal Beta 版本索引；最新為 OS4.0.0.2.XOLTWXM，尚未找到可核實公開套件",
@@ -671,12 +663,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 POCO X8 Pro HyperOS 4 Stable Ready 消息（2026-12-22）",
+          "label": "台灣 Stable Ready 公告（2026-12-16）",
           "url": "https://t.me/TECH_MUKUL/85740"
-        },
-        {
-          "label": "台灣 HyperOS 4 Stable Ready 消息",
-          "url": "https://t.me/s/TECH_MUKUL?q=%23POCOX8Pro"
         }
       ],
       "verification": "台灣版 OS4.0.2.0.XPJTWXM（Android 17，TWXM）已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。2026-12-16 為首次 Ready 消息；2026-12-22 再次確認仍處於 Ready 階段。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
@@ -700,12 +688,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 14 HyperOS 4 Stable Ready 再次確認（2026-12-22）",
+          "label": "台灣 Stable Ready 公告（2026-12-22）",
           "url": "https://t.me/TECH_MUKUL/85601"
-        },
-        {
-          "label": "台灣 HyperOS 4 Stable Ready 消息",
-          "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi14"
         }
       ],
       "verification": "台灣版 OS4.0.1.0.XNCTWXM 已再次確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
@@ -736,12 +720,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 15 Beta testers 推送消息（2026-12-15）",
+          "label": "台灣 Public Beta 測試者推送公告（2026-12-15）",
           "url": "https://t.me/TECH_MUKUL/85611"
-        },
-        {
-          "label": "後續台灣 Public Release 紀錄",
-          "url": "https://hyperosupdate.com/firmware/dada_tw_global-Stable-OS4.0.1.0.XOCTWXM"
         }
       ],
       "verification": "已確認台灣版 OS4.0.1.0.XOCTWXM 曾於 2026-12-15 提供 Beta testers；同版本後續於 12/17 進入 Public Release。此卡保留 Beta 階段歷史。",
@@ -765,12 +745,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 14 Ultra HyperOS 4 Beta 版本紀錄",
-          "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi14Ultra"
-        },
-        {
-          "label": "Xiaomi 14 Ultra 台灣官方產品資料",
-          "url": "https://www.mi.com/tw/product/xiaomi-14-ultra/"
+          "label": "台灣 Internal Beta 公告（2026-11-16）",
+          "url": "https://t.me/miui_download/38371"
         }
       ],
       "verification": "已找到台灣 TWXM Beta 版本 OS4.0.0.1.XNATWXM；來源未提供可核實公開套件資訊。",
@@ -794,12 +770,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi MIX Flip HyperOS 4 Beta 版本紀錄",
-          "url": "https://t.me/s/TECH_MUKUL?q=%23XiaomiMIXFLIP"
-        },
-        {
-          "label": "Xiaomi MIX Flip 台灣官方產品資料",
-          "url": "https://www.mi.com/tw/product/xiaomi-mix-flip/"
+          "label": "台灣 Internal Beta 公告（2026-09-29）",
+          "url": "https://t.me/miui_download/32781"
         }
       ],
       "verification": "已找到台灣 TWXM Beta 版本 OS4.0.0.1.XNITWXM；來源未提供可核實公開套件資訊。",
@@ -823,12 +795,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 POCO X7 Pro OS4.0.0.2 Internal Test 紀錄",
-          "url": "https://t.me/s/miui_download/30420"
-        },
-        {
-          "label": "同一台灣版本紀錄（搜尋索引）",
-          "url": "https://t.me/s/miui_download/19971?q=%23rodin_tw_global"
+          "label": "台灣 Internal Beta 公告（2026-09-13）",
+          "url": "https://t.me/miui_download/30420"
         }
       ],
       "verification": "已確認台灣 TWXM Internal Test 版本；尚無公開套件資訊。",
@@ -852,12 +820,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 13 OS4.0.0.1 Internal Test 紀錄",
-          "url": "https://t.me/s/miui_download?after=35153"
-        },
-        {
-          "label": "台灣 Xiaomi 13 版本搜尋紀錄",
-          "url": "https://telegram.me/s/miui_download?q=%23fuxi_tw_global"
+          "label": "台灣 Internal Beta 公告（2026-10-22）",
+          "url": "https://t.me/miui_download/35161"
         }
       ],
       "verification": "已確認台灣 TWXM Internal Test 版本；未找到公開套件。",
@@ -881,12 +845,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 15 Ultra Internal Test 版本時間線",
-          "url": "https://t.me/s/miui_download/24156?q=%23xuanyuan_tw_global"
-        },
-        {
-          "label": "台灣 Xiaomi 15 Ultra 10 月測試紀錄",
-          "url": "https://t.me/s/miui_download?before=32948"
+          "label": "台灣 Internal Beta 版本紀錄（2026-10-22）",
+          "url": "https://t.me/s/miui_download?after=26186&q=%23xuanyuan"
         }
       ],
       "verification": "已確認多個台灣 TWXM Internal Test build；尚未找到公開套件。",
@@ -910,12 +870,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 17 OS4.0.0.2 Internal Test 紀錄",
-          "url": "https://t.me/s/miui_download?before=32063"
-        },
-        {
-          "label": "台灣 Xiaomi 17 Internal Test 索引",
-          "url": "https://t.me/s/miui_download?before=32067"
+          "label": "台灣 Internal Beta 公告（2026-09-24）",
+          "url": "https://t.me/miui_download/32052"
         }
       ],
       "verification": "已確認台灣 TWXM Internal Test 版本；後續已進入 Stable，保留測試歷史。",
@@ -939,12 +895,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 POCO F9 Pro OS4.0.0.1 Internal Test 紀錄",
-          "url": "https://t.me/s/miui_download?before=32949"
-        },
-        {
-          "label": "台灣 POCO F9 Pro 測試版本索引",
-          "url": "https://t.me/s/miui_download?before=32948"
+          "label": "台灣 Internal Beta 公告（2026-10-01）",
+          "url": "https://t.me/miui_download/32937"
         }
       ],
       "verification": "已確認台灣 TWXM Internal Test 版本；後續已進入 Stable，保留測試歷史。",
@@ -968,8 +920,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 15T Pro HyperOS 4 Beta spotted 公告",
-          "url": "https://telegram.me/s/TECH_MUKUL?before=82027"
+          "label": "台灣 Beta spotted 公告／版本紀錄",
+          "url": "https://t.me/s/TECH_MUKUL?before=82027"
         }
       ],
       "verification": "已確認台灣 HyperOS 4 Beta build spotted；來源未證實屬 Internal Beta 或 Public Beta，因此不強行歸類。",
@@ -993,12 +945,8 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 17T Pro OS4.0.260905.1 PRE Internal Test 紀錄",
-          "url": "https://t.me/s/miui_download/29093"
-        },
-        {
-          "label": "台灣 Xiaomi 17T Pro Stable 韌體資料（區分測試與正式分支）",
-          "url": "https://rom.123wen.cn/en/firmware/xiaomi-17t-pro-warhol/tw/os4.0.1.0.xpstwxm/"
+          "label": "台灣 Internal Test PRE build 公告（2026-09-05）",
+          "url": "https://t.me/miui_download/29093"
         }
       ],
       "verification": "已確認台灣 TWXM Internal Test PRE build；未找到可核實公開測試套件。",
@@ -1022,7 +970,7 @@
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Xiaomi 14 Ultra HyperOS 4 Stable Ready 消息",
+          "label": "台灣 Stable Ready 公告（2026-12-12）",
           "url": "https://t.me/TECH_MUKUL/85471"
         }
       ],
@@ -1047,7 +995,7 @@
       "md5": null,
       "sources": [
         {
-          "label": "POCO X8 Pro Max HyperOS 4 Mi Pilot Rollout Started",
+          "label": "台灣 Mi Pilot Rollout Started 公告（2026-12-22）",
           "url": "https://t.me/TECH_MUKUL/85502"
         }
       ],
