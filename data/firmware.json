@@ -123,7 +123,7 @@
     {
       "number": "13",
       "category": "stable",
-      "stage": "Stable / Public Release",
+      "stage": "Public Release",
       "device": "Xiaomi Pad Mini",
       "models": [
         "Redmi K Pad（台灣同平台／別名）"
@@ -163,7 +163,7 @@
     {
       "number": "01",
       "category": "stable",
-      "stage": "Stable / Public Release",
+      "stage": "Public Release",
       "device": "Xiaomi 15",
       "codename": "dada_tw_global",
       "version": "OS4.0.1.0.XOCTWXM",
@@ -193,7 +193,7 @@
     {
       "number": "03",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Mi Pilot",
       "device": "Xiaomi 17",
       "codename": "pudding_tw_global",
       "version": "OS4.0.2.0.XPCTWXM",
@@ -220,7 +220,7 @@
           "url": "https://rom.123wen.cn/en/firmware/xiaomi-17-pudding/tw/os4.0.2.0.xpctwxm/"
         }
       ],
-      "verification": "Stable／Pilot 分批推送；以裝置 OTA 為準",
+      "verification": "台灣版 OS4.0.2.0.XPCTWXM 為 Mi Pilot 分批推送，並非全面公開推送；以裝置 OTA 為準。",
       "device_type": "phone",
       "security_patch": "2026-12",
       "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。",
@@ -263,7 +263,7 @@
     {
       "number": "10",
       "category": "stable",
-      "stage": "Stable / Public Release",
+      "stage": "Public Release",
       "device": "Xiaomi 17 Ultra",
       "models": [
         "Xiaomi 17 Ultra Leica",
@@ -305,7 +305,7 @@
     {
       "number": "02",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Public Release",
       "device": "Xiaomi 15 Ultra",
       "codename": "xuanyuan_tw_global",
       "version": "OS4.0.1.0.XOATWXM",
@@ -329,9 +329,13 @@
         {
           "label": "版本資料與官方下載連結核對",
           "url": "https://xmfirmwareupdater.com/hyperos/xuanyuan/stable/OS4.0.1.0.XOATWXM/"
+        },
+        {
+          "label": "台灣 Public Release 公告",
+          "url": "https://telegram.me/s/miui_download?before=38748&q=%23release"
         }
       ],
-      "verification": "台灣 Stable 韌體已上架；Recovery ROM 官方 CDN 下載連結已補齊",
+      "verification": "台灣 Stable Recovery ROM 已公開索引，並有 2026-12-15 的 release 公告紀錄。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/527_item_uk/28/10/2025/aa009fd5109708603d2bce6bd7faaffa.png?q=85&thumb=1",
       "image_source": "Xiaomi 15 Ultra 經典黑銀配色；Xiaomi UK 官方產品圖"
@@ -434,7 +438,7 @@
     {
       "number": "08",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Ready Release",
       "device": "POCO F8 Ultra",
       "codename": "myron_tw_global",
       "version": "OS4.0.1.0.XPMTWXM",
@@ -454,15 +458,16 @@
           "url": "https://hyperosupdate.com/firmware/myron_tw_global-Stable-OS4.0.1.0.XPMTWXM"
         }
       ],
-      "verification": "已有來源索引",
+      "verification": "台灣 Stable 韌體已建立並列為 Ready；來源明確表示 Stable rollout 尚未開始。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/869_operator_sg/17/11/2025/b0fc8559de0f1379aa5f181792a6c40a.png",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
+      "notes": " 台灣版雖已有 Stable 韌體索引，但追蹤來源標示為 Ready、Stable rollout 尚未開始，因此統一歸類為 Ready Release。"
     },
     {
       "number": "09",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Public Release",
       "device": "POCO F8 Pro",
       "codename": "annibale_tw_global",
       "version": "OS4.0.2.0.XPKTWXM",
@@ -487,7 +492,7 @@
           "url": "https://hyperosupdate.com/firmware/annibale_tw_global-Stable-OS4.0.2.0.XPKTWXM"
         }
       ],
-      "verification": "MD5 待補／待核實",
+      "verification": "台灣 Stable Recovery／Fastboot ROM 已公開索引，版本 OS4.0.2.0.XPKTWXM。",
       "notes": "與 Redmi K90 為同一機型系列。",
       "device_type": "phone",
       "image_url": "https://external.webstorage.gr/mmimages/image/36/56/74/53/2094951-POCO-MZB0M4TEU-hero-800x800.jpg",
@@ -496,7 +501,7 @@
     {
       "number": "05",
       "category": "stable",
-      "stage": "Stable / Public",
+      "stage": "Public Release",
       "device": "Xiaomi 17T Pro",
       "codename": "warhol_tw_global",
       "version": "OS4.0.1.0.XPSTWXM",
@@ -533,7 +538,7 @@
           "url": "https://rom.123wen.cn/en/firmware/xiaomi-17t-pro-warhol/tw/os4.0.1.0.xpstwxm/"
         }
       ],
-      "verification": "Stable；Recovery 與 Fastboot 已有下載資訊",
+      "verification": "台灣 Stable Recovery ROM 已公開索引，版本 OS4.0.1.0.XPSTWXM。",
       "device_type": "phone",
       "security_patch": "2026-11",
       "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
