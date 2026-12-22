@@ -462,7 +462,7 @@
     {
       "number": "08",
       "category": "stable",
-      "stage": "Ready Release",
+      "stage": "Full Release",
       "device": "POCO F8 Ultra",
       "codename": "myron_tw_global",
       "version": "OS4.0.1.0.XPMTWXM",
@@ -472,25 +472,46 @@
       "packages": [
         {
           "type": "Recovery ROM",
-          "size": "8.7 GB"
+          "size": "8.4 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPMTWXM/myron_tw_global-ota_full-OS4.0.1.0.XPMTWXM-user-17.0-05b5dcf568.zip",
+          "source": "使用者提供的 Recovery ROM 下載連結（Mirror）"
+        },
+        {
+          "type": "Fastboot ROM",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPMTWXM/myron_tw_global_images_OS4.0.1.0.XPMTWXM_20261118.0000.00_17.0_tw_1f14a1e6d1.tgz",
+          "source": "使用者提供的 Fastboot ROM 下載連結（Mirror）"
         }
       ],
       "md5": "05b5dcf568c8c3bfe6ce5e75a5222389",
       "sources": [
         {
-          "label": "韌體來源",
-          "url": "https://hyperosupdate.com/firmware/myron_tw_global-Stable-OS4.0.1.0.XPMTWXM"
+          "label": "台灣 POCO F8 Ultra HyperOS 4 Full Release 公告（2026-12-14）",
+          "url": "https://t.me/TECH_MUKUL/85538"
         },
         {
-          "label": "台灣 Stable Ready／尚未開始 rollout 消息",
-          "url": "https://t.me/s/TECH_MUKUL?q=%23POCOF8Ultra"
+          "label": "Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPMTWXM/myron_tw_global-ota_full-OS4.0.1.0.XPMTWXM-user-17.0-05b5dcf568.zip"
+        },
+        {
+          "label": "Fastboot ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPMTWXM/myron_tw_global_images_OS4.0.1.0.XPMTWXM_20261118.0000.00_17.0_tw_1f14a1e6d1.tgz"
+        },
+        {
+          "label": "台灣 Stable 韌體索引",
+          "url": "https://hyperosupdate.com/firmware/myron_tw_global-Stable-OS4.0.1.0.XPMTWXM"
         }
       ],
-      "verification": "台灣 Stable 韌體已建立並列為 Ready；來源明確表示 Stable rollout 尚未開始。",
+      "verification": "台灣版 OS4.0.1.0.XPMTWXM（Android 17，TWXM）已於 2026-12-14 出現 Full Release 公告。Recovery ROM 與 Fastboot ROM 下載連結均已提供；韌體索引日期維持 2026-12-02，與公告日期分開記錄。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/869_operator_sg/17/11/2025/b0fc8559de0f1379aa5f181792a6c40a.png",
       "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
-      "notes": " 台灣版雖已有 Stable 韌體索引，但追蹤來源標示為 Ready、Stable rollout 尚未開始，因此統一歸類為 Ready Release。"
+      "notes": "台灣版 POCO F8 Ultra HyperOS 4 OS4.0.1.0.XPMTWXM（Android 17，TWXM）已於 2026-12-14 進入 Full Release。安全性更新為 2026 年 11 月。Recovery ROM 約 8.4 GB，並提供 Fastboot ROM 下載連結；Recovery ROM MD5：05b5dcf568c8c3bfe6ce5e75a5222389。韌體索引日期為 2026-12-02，2026-12-14 為 Full Release 公告日期，兩者分開記錄。",
+      "release_date_note": "2026-12-02 為台灣版 Recovery ROM 韌體索引日期；2026-12-14 為 Full Release 公告日期，兩者分開記錄",
+      "security_patch": "2026-11"
     },
     {
       "number": "09",
