@@ -2,8 +2,8 @@
   "schema_version": 2,
   "last_updated": "2026-12-22",
   "summary": {
-    "total": 29,
-    "stable": 13,
+    "total": 30,
+    "stable": 14,
     "unconfirmed": 16,
     "scope": [
       "phone",
@@ -593,6 +593,30 @@
       "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
       "image_url": "https://i02.appmifile.com/925_operator_sg/03/06/2026/26a053bd0f4ab186d8f810f14d02e72d.png",
       "image_source": "Xiaomi 官方 CDN PNG 多配色產品展示圖"
+    },
+    {
+      "number": "30",
+      "category": "stable",
+      "stage": "Rollout Started",
+      "device": "Xiaomi 17T",
+      "codename": "chagall_tw_global",
+      "version": "OS4.0.1.0.XPTTWXM",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-12-22 為台灣 Public Release／Rollout Started 公告日期，非韌體套件更新日期；目前尚未取得可核實的 Recovery／Fastboot 套件日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 17T HyperOS 4 Public Release／Rollout Started 公告（2026-12-22）",
+          "url": "https://t.me/TECH_MUKUL/86090"
+        }
+      ],
+      "verification": "使用者提供的公告明確標示 Xiaomi 17T、OS4.0.1.0.XPTTWXM，並指出 Rollout Started。此紀錄代表台灣版正式推送已開始，不代表所有裝置已收到 OTA；尚未取得可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 Xiaomi 17T HyperOS 4 版本 OS4.0.1.0.XPTTWXM（TWXM）已於 2026-12-22 出現 Public Release Alert，並標示 Rollout Started。公告日期與韌體套件更新日期分開記錄；目前未取得可核實的 Recovery／Fastboot ROM 下載連結、套件大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17t/pc/abee331d4239f7408165d0493a0126b8.png",
+      "image_source": "Xiaomi 17T 官方產品頁產品展示圖；Xiaomi 台灣官方 CDN"
     },
     {
       "number": "14",
