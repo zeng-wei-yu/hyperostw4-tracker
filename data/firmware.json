@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-22",
   "summary": {
-    "total": 26,
+    "total": 27,
     "stable": 13,
-    "unconfirmed": 13,
+    "unconfirmed": 14,
     "scope": [
       "phone",
       "tablet"
@@ -931,6 +931,35 @@
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
       "image_source": "沿用 Xiaomi 15T Pro Stable 卡片產品圖"
+    },
+    {
+      "number": "27",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi 17T Pro",
+      "codename": "warhol_tw_global",
+      "version": "OS4.0.260905.1.XPSTWXM.PRE",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-09-05 Internal Test PRE build 索引日期；非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 17T Pro OS4.0.260905.1 PRE Internal Test 紀錄",
+          "url": "https://t.me/s/miui_download/29093"
+        },
+        {
+          "label": "台灣 Xiaomi 17T Pro Stable 韌體資料（區分測試與正式分支）",
+          "url": "https://rom.123wen.cn/en/firmware/xiaomi-17t-pro-warhol/tw/os4.0.1.0.xpstwxm/"
+        }
+      ],
+      "verification": "已確認台灣 TWXM Internal Test PRE build；未找到可核實公開測試套件。",
+      "notes": "台灣 Xiaomi 17T Pro（warhol_tw_global）HyperOS 4 早期 Internal Test build：OS4.0.260905.1.XPSTWXM.PRE，Android 17，日期 2026-09-05。PRE 為早期開發分支，與後續 OS4.0.1.0.XPSTWXM Stable 版本分開記錄；此筆不代表已公開提供 Beta OTA。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/925_operator_sg/03/06/2026/26a053bd0f4ab186d8f810f14d02e72d.png",
+      "image_source": "沿用 Xiaomi 17T Pro Stable 卡片產品圖"
     }
   ],
   "device_types": {
