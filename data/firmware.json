@@ -1062,8 +1062,13 @@
       "release_date": null,
       "packages": [],
       "md5": null,
-      "sources": [],
-      "verification": "台灣版 OS4.0.1.0.XOLTWXM（Android 17，TWXM）已確認為 Stable build，消息明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。此紀錄依使用者提供的 2026-12-22 台灣版公告建立；其他地區的 RUXM、IDXM、INXM 版本不納入台灣追蹤。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
+      "sources": [
+        {
+          "label": "台灣 Stable Ready 公告（2026-12-22）",
+          "url": "https://t.me/TECH_MUKUL/86100"
+        }
+      ],
+      "verification": "台灣版 OS4.0.1.0.XOLTWXM（Android 17，TWXM）已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。公告來源為 TECH_MUKUL（2026-12-22）；其他地區的 RUXM、IDXM、INXM 版本不納入台灣追蹤。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
       "notes": "台灣 POCO F7 Stable Ready 階段，與 Internal Beta 分開保留。Ready Release 僅代表穩定版建置已就緒，尚未開始正式 Stable rollout。尚無可核實的公開套件資訊。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/539_item_tw/24/06/2025/8a020212bd8971bee9f00f3d16bbe177.png?thumb=1&w=840&h=840&f=webp&q=85",
