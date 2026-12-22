@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-23",
   "summary": {
-    "total": 40,
+    "total": 43,
     "stable": 14,
-    "unconfirmed": 26,
+    "unconfirmed": 29,
     "scope": [
       "phone",
       "tablet"
@@ -542,14 +542,14 @@
     {
       "number": "09",
       "category": "stable",
-      "stage": "Public Release",
+      "stage": "Full Release",
       "device": "POCO F8 Pro",
       "codename": "annibale_tw_global",
       "version": "OS4.0.2.0.XPKTWXM",
       "android": "Android 17",
       "region": "TWXM",
       "release_date": "2026-11-26",
-      "release_date_note": "Recovery 發布日期；Fastboot 索引日期 2026-11-15",
+      "release_date_note": "2026-11-26 為 Recovery ROM 韌體索引日期；Full Release／Rollout Completed 公告於 2026-11-30，兩者分開記錄",
       "packages": [
         {
           "type": "Fastboot ROM",
@@ -565,12 +565,17 @@
         {
           "label": "韌體來源",
           "url": "https://hyperosupdate.com/firmware/annibale_tw_global-Stable-OS4.0.2.0.XPKTWXM"
+        },
+        {
+          "label": "台灣 POCO F8 Pro HyperOS 4 Full Release／Rollout Completed 公告",
+          "url": "https://t.me/s/TECH_MUKUL?before=84904"
         }
       ],
-      "verification": "台灣 Stable Recovery／Fastboot ROM 已公開索引，版本 OS4.0.2.0.XPKTWXM。",
+      "verification": "台灣版 OS4.0.2.0.XPKTWXM（Android 17，TWXM）已確認為 Full Release。TECH_MUKUL 台灣公告明確標示 Rollout Completed，更新資訊列出 Full Release；Recovery ROM 韌體索引日期為 2026-11-26，發布階段完成消息約於 2026-11-30。",
       "device_type": "phone",
       "image_url": "https://external.webstorage.gr/mmimages/image/36/56/74/53/2094951-POCO-MZB0M4TEU-hero-800x800.jpg",
-      "image_source": "POCO F8 Pro 官方鈦銀色配色；產品圖來源：Public.gr（白底正反面產品圖）"
+      "image_source": "POCO F8 Pro 官方鈦銀色配色；產品圖來源：Public.gr（白底正反面產品圖）",
+      "notes": "台灣 POCO F8 Pro（annibale_tw_global）HyperOS 4 OS4.0.2.0.XPKTWXM，Android 17，已進入 Full Release，台灣 Rollout Completed。Recovery ROM 韌體索引日期為 2026-11-26，Fastboot 索引日期為 2026-11-15；Full Release 完成公告日期約為 2026-11-30。版本與地區均為 TWXM。"
     },
     {
       "number": "05",
@@ -1328,6 +1333,85 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/770_item_tw/21/05/2024/b4e9ab015543cce4cc8bdf9c05171e31.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "POCO F6 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
+    },
+    {
+      "number": "41",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi Pad Mini",
+      "codename": "turner_tw_global",
+      "version": "OS4.0.0.2.XAOTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-11-03 為台灣 Internal Test 偵測日期，非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Internal Test 偵測紀錄（XiaomiTime）",
+          "url": "https://t.me/s/miui_download?before=37063"
+        }
+      ],
+      "verification": "已確認台灣 TWXM OS4.0.0.2.XAOTWXM Internal Test build，來源標示 New internal test version detected；未找到可核實公開測試套件。此紀錄不代表已公開提供 Beta OTA。",
+      "notes": "台灣 Xiaomi Pad Mini（turner_tw_global）HyperOS 4 Internal Beta：OS4.0.0.2.XAOTWXM，Android 17，2026-11-03 偵測。此筆為測試階段歷史紀錄，與後續 OS4.0.1.0.XAOTWXM Stable Public Release 分開保留；尚無可核實公開套件。",
+      "device_type": "tablet",
+      "image_url": "https://i02.appmifile.com/70_operatorx_operatorx_opx/25/09/2025/91d1516ce6c4fcc7aad7274d0fd1ca36.png",
+      "image_source": "Xiaomi Pad Mini 官方產品圖；Xiaomi Global 官方 CDN"
+    },
+    {
+      "number": "42",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi 14T Pro",
+      "codename": "rothko_tw_global",
+      "version": "OS4.0.0.3.XNNTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-11-03 為台灣 Internal Test 偵測日期，非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Internal Test 偵測紀錄（XiaomiTime）",
+          "url": "https://t.me/s/miui_download?before=37063"
+        }
+      ],
+      "verification": "已確認台灣 TWXM OS4.0.0.3.XNNTWXM Internal Test build，來源標示 New internal test version detected；未找到可核實公開測試套件。此紀錄不代表已公開提供 Beta OTA。",
+      "notes": "台灣 Xiaomi 14T Pro（rothko_tw_global）HyperOS 4 Internal Beta：OS4.0.0.3.XNNTWXM，Android 17，2026-11-03 偵測。與後續 OS4.0.1.0.XNNTWXM Stable Ready 紀錄分開保留；尚無可核實公開套件。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/31_item_tw/24/09/2024/92a6262336082865e92821f03f680f8c.png",
+      "image_source": "Xiaomi 14T Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
+    },
+    {
+      "number": "43",
+      "category": "unconfirmed",
+      "stage": "Ready Release",
+      "device": "Xiaomi 14T Pro",
+      "codename": "rothko_tw_global",
+      "version": "OS4.0.1.0.XNNTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-12-22 為台灣 Stable Ready 消息日期，非套件更新日期；台灣 Stable rollout 尚未開始",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 14T Pro Stable Ready 公告（2026-12-22）",
+          "url": "https://t.me/s/TECH_MUKUL?before=85427"
+        },
+        {
+          "label": "Xiaomi 14T Pro 台灣官方產品頁",
+          "url": "https://www.mi.com/tw/product/xiaomi-14t-pro/"
+        }
+      ],
+      "verification": "台灣版 OS4.0.1.0.XNNTWXM（Android 17，TWXM）已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。此紀錄代表穩定版建置已就緒，不代表已開始正式推送。尚未取得可核實的 Recovery／Fastboot 套件，因此不填入套件大小或 MD5。",
+      "notes": "台灣 Xiaomi 14T Pro（rothko_tw_global）HyperOS 4 OS4.0.1.0.XNNTWXM，Android 17。2026-12-22 確認為 Stable Ready，台灣 Stable rollout 尚未開始。此日期為消息日期，非套件更新日期；目前沒有可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/31_item_tw/24/09/2024/92a6262336082865e92821f03f680f8c.png",
+      "image_source": "Xiaomi 14T Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     }
   ],
   "device_types": {
