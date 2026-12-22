@@ -44,7 +44,7 @@ if (menu && nav) menu.addEventListener("click", () => {
   menu.setAttribute("aria-expanded", String(open));
 });
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const stageLabel = stage => ({"Full Release":"全面推送","Public Release":"正式推送","Ready Release":"正式版就緒","Mi Pilot":"小規模測試推送","Public Beta":"公開測試","Internal Beta":"內部測試","Beta Spotted":"偵測到測試版本"}[stage] || stage || "狀態待確認");
+const stageLabel = stage => { const zh = {"Full Release":"全面推送","Public Release":"正式推送","Ready Release":"正式版就緒","Mi Pilot":"小規模測試推送","Public Beta":"公開測試","Internal Beta":"內部測試","Beta Spotted":"偵測到測試版本"}[stage]; return zh ? stage+" · "+zh : (stage || "狀態待確認"); };
 const link = (url,label) => url ? '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>' : "";
 function card(x, displayNumber) {
   const packages = (x.packages || []).map(p => '<div class="package-row"><span>'+esc(p.type)+'</span><strong>'+esc(p.size || "大小待補")+'</strong>'+(p.url?link(p.url,"下載／查看"):"")+'</div>').join("");
