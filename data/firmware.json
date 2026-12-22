@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-22",
   "summary": {
-    "total": 17,
+    "total": 20,
     "stable": 13,
-    "unconfirmed": 4,
+    "unconfirmed": 7,
     "scope": [
       "phone",
       "tablet"
@@ -20,6 +20,16 @@
       "label": "UNCONFIRMED · 待核實",
       "title": "未確認機型／使用者回報",
       "description": "尚未獨立確認，不視為官方發布。"
+    },
+    "public_beta": {
+      "label": "PUBLIC BETA · 公開測試",
+      "title": "Public Beta 測試紀錄",
+      "description": "已公開提供 Beta testers 的台灣 TWXM 測試版本；若後續轉為正式發布，仍保留測試階段歷史。"
+    },
+    "internal_beta": {
+      "label": "INTERNAL BETA · 內部測試",
+      "title": "Internal Beta 測試紀錄",
+      "description": "台灣 TWXM 內部測試版本；未公開的套件資訊不推測、不代填。"
     }
   },
   "firmware": [
@@ -657,6 +667,100 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/725_item_pe/19/11/2024/6fd269429e97838a401872e2e34dad99.png",
       "image_source": "Xiaomi 14 白色正反面產品圖；Xiaomi 官方 CDN PNG（透明背景）"
+    },
+    {
+      "number": "18",
+      "category": "unconfirmed",
+      "stage": "Public Beta",
+      "device": "Xiaomi 15",
+      "codename": "dada_tw_global",
+      "version": "OS4.0.1.0.XOCTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-15",
+      "release_date_note": "2026-12-15 為台灣 Beta testers 推送消息日期；後續同版本於 12/17 進入 Public Release",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "8.6 GB",
+          "url": "https://t.me/TECH_MUKUL/85611",
+          "source": "Beta testers 推送消息及下載入口"
+        }
+      ],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 15 Beta testers 推送消息（2026-12-15）",
+          "url": "https://t.me/TECH_MUKUL/85611"
+        },
+        {
+          "label": "後續台灣 Public Release 紀錄",
+          "url": "https://hyperosupdate.com/firmware/dada_tw_global-Stable-OS4.0.1.0.XOCTWXM"
+        }
+      ],
+      "verification": "已確認台灣版 OS4.0.1.0.XOCTWXM 曾於 2026-12-15 提供 Beta testers；同版本後續於 12/17 進入 Public Release。此卡保留 Beta 階段歷史。",
+      "notes": "台灣 Xiaomi 15 HyperOS 4 Beta testers 推送紀錄。OS4.0.1.0.XOCTWXM，Android 17，Recovery 套件約 8.6 GB。2026-12-15 為 Beta testers 推送消息；同一版本後續已列入 Stable／Public Release，因此本筆作為測試階段歷史紀錄，不代表目前仍停留在 Beta。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/939_item_th/27/02/2025/dbdc958d733f844debf44ee02a51c4fb.png",
+      "image_source": "Xiaomi 15 官方產品圖；Xiaomi 官方 CDN"
+    },
+    {
+      "number": "19",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi 14 Ultra",
+      "codename": "aurora_tw_global",
+      "version": "OS4.0.0.1.XNATWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "來源於 2026 年 9 月標示 Taiwan Beta；未取得可確認的精確套件日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 14 Ultra HyperOS 4 Beta 版本紀錄",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi14Ultra"
+        },
+        {
+          "label": "Xiaomi 14 Ultra 台灣官方產品資料",
+          "url": "https://www.mi.com/tw/product/xiaomi-14-ultra/"
+        }
+      ],
+      "verification": "已找到台灣 TWXM Beta 版本 OS4.0.0.1.XNATWXM；來源未提供可核實公開套件資訊。",
+      "notes": "台灣版 Xiaomi 14 Ultra HyperOS 4 測試版本 OS4.0.0.1.XNATWXM（Android 17）。更新追蹤來源於 2026 年 9 月標示 Taiwan／Beta。未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不填入推測資料。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/608_item_my/02/04/2024/8a79b6fc3889b267870fe7224b725630.png",
+      "image_source": "Xiaomi 14 Ultra 白色正反面官方產品圖；Xiaomi Malaysia 官方產品頁"
+    },
+    {
+      "number": "20",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi MIX Flip",
+      "codename": "ruyi_tw_global",
+      "version": "OS4.0.0.1.XNITWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "來源於 2026 年 9 月標示 Taiwan Beta；未取得可確認的精確套件日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi MIX Flip HyperOS 4 Beta 版本紀錄",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23XiaomiMIXFLIP"
+        },
+        {
+          "label": "Xiaomi MIX Flip 台灣官方產品資料",
+          "url": "https://www.mi.com/tw/product/xiaomi-mix-flip/"
+        }
+      ],
+      "verification": "已找到台灣 TWXM Beta 版本 OS4.0.0.1.XNITWXM；來源未提供可核實公開套件資訊。",
+      "notes": "台灣版 Xiaomi MIX Flip HyperOS 4 測試版本 OS4.0.0.1.XNITWXM（Android 17）。更新追蹤來源於 2026 年 9 月標示 Taiwan／Beta。未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不填入推測資料。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/562_operatorx_operatorx_opx/26/09/2024/dbd8ab2e47beb33c1e0b9aa96287b35c.png?q=85&thumb=1&w=500",
+      "image_source": "Xiaomi MIX Flip 官方產品圖；Xiaomi 官方 CDN"
     }
   ],
   "device_types": {
