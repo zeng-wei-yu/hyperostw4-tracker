@@ -117,8 +117,8 @@
       "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）Recovery ROM 韌體索引日期為 2026-12-17；2026-12-21 另有台灣 Public Release 消息。Recovery ROM 7.1 GB，MD5 已由韌體索引確認。",
       "notes": "台灣版 HyperOS 4 版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM 套件日期為 2026-12-17，套件大小 7.1 GB，MD5：c7a5457adda216a3aa4d02e9c7965578。2026-12-21 為 Public Release 消息日期，不覆蓋套件日期。Changelog（Basic experience）包含系統負載與記憶體使用最佳化、工作負載排程、CPU/GPU 功耗改善及遊戲幀率穩定性調整。",
       "device_type": "phone",
-      "image_url": "https://www.iij.ad.jp/news/pressrelease/2025/images/fig-press0304-1.png",
-      "image_source": "POCO X7 Pro 黑色／綠色／黃色官方機身配色展示圖；圖片來源：IIJmio 新品發布資料",
+      "image_url": "https://i02.appmifile.com/51_item_tw/14/01/2025/f0de10178a6402fcc046252635d48668.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "POCO X7 Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN",
       "release_date_note": "Recovery ROM 韌體索引日期為 2026-12-17；2026-12-21 為台灣 Public Release 消息日期，兩者分開記錄",
       "security_patch": "2026-11"
     },
@@ -850,8 +850,8 @@
       "verification": "已確認台灣 TWXM Internal Test 版本；尚無公開套件資訊。",
       "notes": "台灣 POCO X7 Pro（rodin_tw_global）HyperOS 4 Internal Beta 代表版本 OS4.0.0.2.XOJTWXM，Android 17。與 REDMI Turbo 4 為同平台型號，但網站依台灣市場名稱顯示 POCO X7 Pro。尚未找到可核實 Recovery／Fastboot 公開套件、檔名、大小或 MD5。",
       "device_type": "phone",
-      "image_url": "https://www.iij.ad.jp/news/pressrelease/2025/images/fig-press0304-1.png",
-      "image_source": "沿用 POCO X7 Pro Stable 卡片產品圖"
+      "image_url": "https://i02.appmifile.com/51_item_tw/14/01/2025/f0de10178a6402fcc046252635d48668.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "POCO X7 Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     },
     {
       "number": "22",
