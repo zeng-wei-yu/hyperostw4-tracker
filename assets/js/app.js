@@ -54,10 +54,12 @@ function card(x, displayNumber) {
     .map(([k,v]) => '<div class="firmware-fact"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("");
   return '<article class="firmware-card '+(x.category==="unconfirmed"?"is-pending":"")+'"><div class="card-topline"><span class="record-number">#'+String(displayNumber).padStart(2,"0")+'</span><span class="pill blue">'+deviceType+'</span><span class="pill '+(x.category==="unconfirmed"?"orange":"green")+'">'+esc(x.stage)+'</span><span class="verification">'+esc(x.verification||"狀態待確認")+'</span></div>'+(x.image_url?'<div class="device-image-wrap"><img src="'+esc(x.image_url)+'" alt="'+esc(x.device)+' 官方產品圖片" loading="lazy" decoding="async" onerror="this.parentElement.remove()"><span>圖片來源：官方產品頁</span></div>':'')+'<h3>'+esc(x.device)+'</h3><div class="device-code">'+esc(x.codename)+' · '+esc(x.region||"TWXM")+'</div>'+models+'<div class="firmware-facts">'+facts+'</div>'+(packages?'<div class="package-list"><h4>套件／大小</h4>'+packages+'</div>':'<div class="package-list"><h4>套件／大小</h4><p>待補／待核實</p></div>')+(x.notes?'<p class="firmware-notes">'+esc(x.notes)+'</p>':"")+(sources?'<div class="card-links">'+sources+'</div>':"")+'</article>';
 }
-fetch("data/firmware.json?v=20261222-03", { cache: "no-store" }).then(r => { if (!r.ok) throw Error("資料讀取失敗"); return r.json(); }).then(data => {
+fetch("data/firmware.json?v=20261222-05", { cache: "no-store" }).then(r => { if (!r.ok) throw Error("資料讀取失敗"); return r.json(); }).then(data => {
   const items = data.firmware || [], order = new Map(items.map((x,i)=>[x,i]));
   const stable = items.filter(x=>x.category==="stable").sort((a,b)=>order.get(a)-order.get(b));
-  const pending = items.filter(x=>x.category==="unconfirmed").sort((a,b)=>order.get(a)-order.get(b));
+  const betaPublic = items.filter(x=>x.stage==="Public Beta").sort((a,b)=>order.get(a)-order.get(b));
+  const betaInternal = items.filter(x=>x.stage==="Internal Beta").sort((a,b)=>order.get(a)-order.get(b));
+  const pending = items.filter(x=>x.category==="unconfirmed" && !["Public Beta","Internal Beta"].includes(x.stage)).sort((a,b)=>order.get(a)-order.get(b));
   if ($("#stat-total")) $("#stat-total").textContent = items.length;
   if ($("#stat-stable")) $("#stat-stable").textContent = stable.length;
   if ($("#stat-pending")) $("#stat-pending").textContent = pending.length;
@@ -76,6 +78,8 @@ fetch("data/firmware.json?v=20261222-03", { cache: "no-store" }).then(r => { if 
 
   if ($("#stable-count")) $("#stable-count").textContent = stable.length+" 筆";
   if ($("#pending-count")) $("#pending-count").textContent = pending.length+" 筆";
+  if ($("#public-beta-count")) $("#public-beta-count").textContent = betaPublic.length+" 筆";
+  if ($("#internal-beta-count")) $("#internal-beta-count").textContent = betaInternal.length+" 筆";
   if ($("#home-total")) $("#home-total").textContent = items.length;
   if ($("#home-phone")) $("#home-phone").textContent = items.filter(x=>x.device_type!=="tablet").length;
   if ($("#home-tablet")) $("#home-tablet").textContent = items.filter(x=>x.device_type==="tablet").length;
@@ -93,10 +97,12 @@ fetch("data/firmware.json?v=20261222-03", { cache: "no-store" }).then(r => { if 
         && (selectedType === "all" || (x.device_type || "phone") === selectedType)
         && (selectedBrand === "all" || brands.includes(selectedBrand));
     };
-    const a = stable.filter(match), b = pending.filter(match);
-    if ($("#stable-firmware")) $("#stable-firmware").innerHTML = a.map((x,i)=>card(x,i+1)).join("") || '<p class="empty-state">找不到符合的韌體紀錄</p>';
-    if ($("#pending-firmware")) $("#pending-firmware").innerHTML = b.map((x,i)=>card(x,i+1)).join("") || '<p class="empty-state">目前沒有符合的待核實紀錄</p>';
-    if (count) count.textContent = "搜尋結果 "+(a.length+b.length)+" 筆";
+    const a = stable.filter(match), p = betaPublic.filter(match), i = betaInternal.filter(match), b = pending.filter(match);
+    if ($("#stable-firmware")) $("#stable-firmware").innerHTML = a.map((x,n)=>card(x,n+1)).join("") || '<p class="empty-state">找不到符合的韌體紀錄</p>';
+    if ($("#public-beta-firmware")) $("#public-beta-firmware").innerHTML = p.map((x,n)=>card(x,n+1)).join("") || '<p class="empty-state">目前沒有符合的 Public Beta 紀錄</p>';
+    if ($("#internal-beta-firmware")) $("#internal-beta-firmware").innerHTML = i.map((x,n)=>card(x,n+1)).join("") || '<p class="empty-state">目前沒有符合的 Internal Beta 紀錄</p>';
+    if ($("#pending-firmware")) $("#pending-firmware").innerHTML = b.map((x,n)=>card(x,n+1)).join("") || '<p class="empty-state">目前沒有符合的待核實紀錄</p>';
+    if (count) count.textContent = "搜尋結果 "+(a.length+p.length+i.length+b.length)+" 筆";
   };
   render();
   if (search) search.addEventListener("input",render);
