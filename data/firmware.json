@@ -910,7 +910,7 @@
     {
       "number": "26",
       "category": "unconfirmed",
-      "stage": "Public Beta",
+      "stage": "Beta spotted",
       "device": "Xiaomi 15T Pro",
       "codename": "klimt_tw_global",
       "version": "OS4.0.0.1.XOSTWXM",
@@ -926,7 +926,7 @@
           "url": "https://telegram.me/s/TECH_MUKUL?before=82027"
         }
       ],
-      "verification": "已確認台灣 HyperOS 4 Beta build；來源稱 Beta spotted，未確認可下載套件或正式測試者推送。",
+      "verification": "已確認台灣 HyperOS 4 Beta build spotted；來源未證實屬 Internal Beta 或 Public Beta，因此不強行歸類。",
       "notes": "台灣 Xiaomi 15T Pro（klimt_tw_global）HyperOS 4：OS4.0.0.1.XOSTWXM，Android 17。2026 年 8 月消息明確標示 Taiwan／Beta Update Spotted，Stable build 尚未 ready。來源未明確證實 Public Beta 測試者實際收到 OTA，因此此筆先列 Beta（待確認測試類型），不當作已公開發放的 Public Beta 套件。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
