@@ -666,17 +666,21 @@
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
-      "release_date_note": "2026-12-16 為 Stable Ready 消息日期，非套件更新日期；台灣 Stable rollout 尚未開始",
+      "release_date_note": "2026-12-16 為首次 Stable Ready 消息日期；2026-12-22 再次確認仍為 Ready，均非套件更新日期；台灣 Stable rollout 尚未開始",
       "packages": [],
       "md5": null,
       "sources": [
+        {
+          "label": "台灣 POCO X8 Pro HyperOS 4 Stable Ready 消息（2026-12-22）",
+          "url": "https://t.me/TECH_MUKUL/85740"
+        },
         {
           "label": "台灣 HyperOS 4 Stable Ready 消息",
           "url": "https://t.me/s/TECH_MUKUL?q=%23POCOX8Pro"
         }
       ],
-      "verification": "台灣 Stable Ready 韌體已確認；尚未開始 Stable rollout，亦未取得可核實的 Recovery／Fastboot 套件",
-      "notes": "台灣版 POCO X8 Pro HyperOS 4 OS4.0.2.0.XPJTWXM（Android 17，TWXM）已列為 Stable Ready，但來源明確表示 Stable rollout 尚未開始。2026-12-16 為消息日期，不作為套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
+      "verification": "台灣版 OS4.0.2.0.XPJTWXM（Android 17，TWXM）已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。2026-12-22 再次確認仍處於 Ready 階段；尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
+      "notes": "台灣版 POCO X8 Pro HyperOS 4 OS4.0.2.0.XPJTWXM（Android 17，TWXM）已列為 Stable Ready。2026-12-16 為先前 Stable Ready 消息日期；2026-12-22 再次確認 Stable rollout 尚未開始。以上均為狀態消息日期，非套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持待核實，不視為公開推送。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/334_item_au/25/03/2026/5509f5f1c1f16f16f943a892b2ae22e8.png?q=85&thumb=1",
       "image_source": "POCO X8 Pro 官方薄荷綠配色；Xiaomi Australia 官方產品圖"
