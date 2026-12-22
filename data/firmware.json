@@ -740,8 +740,8 @@
       "verification": "台灣版 OS4.0.1.0.XNCTWXM 已再次確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
       "notes": "台灣版 Xiaomi 14 HyperOS 4 OS4.0.1.0.XNCTWXM（Android 17，TWXM）已列為 Stable Ready。2026-12-22 的來源再次確認該版本仍處於 Stable Ready，台灣 Stable rollout 尚未開始；此日期為消息日期，非套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不視為公開推送。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/725_item_pe/19/11/2024/6fd269429e97838a401872e2e34dad99.png",
-      "image_source": "Xiaomi 14 白色正反面產品圖；Xiaomi 官方 CDN PNG（透明背景）"
+      "image_url": "https://i02.appmifile.com/840_item_tw/27/02/2024/04bfb022c4e91a1dde83839ee9d9c720.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "Xiaomi 14 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     },
     {
       "number": "18",
