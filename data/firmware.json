@@ -215,32 +215,57 @@
     {
       "number": "01",
       "category": "stable",
-      "stage": "Public Release",
+      "stage": "Full Release",
       "device": "Xiaomi 15",
       "codename": "dada_tw_global",
       "version": "OS4.0.1.0.XOCTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-14",
-      "release_date_note": "來源標示日期",
+      "release_date": "2026-12-22",
+      "release_date_note": "2026-12-22 為台灣 Full Release 公告日期；套件檔名標示 build date 為 2026-12-03，兩者分開記錄",
       "packages": [
         {
           "type": "Recovery ROM",
-          "size": "8.6 GB"
+          "size": "8.6 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOCTWXM/dada_tw_global-ota_full-OS4.0.1.0.XOCTWXM-user-17.0-85bfe8fa86.zip",
+          "source": "使用者提供的韌體下載連結（Mirror）"
+        },
+        {
+          "type": "Fastboot ROM",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOCTWXM/dada_tw_global_images_OS4.0.1.0.XOCTWXM_20261203.0000.00_17.0_tw_50bb89758e.tgz",
+          "source": "使用者提供的韌體下載連結（Mirror）"
         }
       ],
       "md5": "85bfe8fa86f2062eaa469dac9924e23c",
       "sources": [
         {
-          "label": "韌體來源",
+          "label": "台灣 Xiaomi 15 HyperOS 4 Full Release 公告（2026-12-22）",
+          "url": "https://t.me/TECH_MUKUL/86122"
+        },
+        {
+          "label": "HyperOS 4 Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOCTWXM/dada_tw_global-ota_full-OS4.0.1.0.XOCTWXM-user-17.0-85bfe8fa86.zip"
+        },
+        {
+          "label": "Fastboot ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOCTWXM/dada_tw_global_images_OS4.0.1.0.XOCTWXM_20261203.0000.00_17.0_tw_50bb89758e.tgz"
+        },
+        {
+          "label": "既有台灣版韌體索引",
           "url": "https://hyperosupdate.com/firmware/dada_tw_global-Stable-OS4.0.1.0.XOCTWXM"
         }
       ],
-      "verification": "已有來源索引",
+      "verification": "台灣版 OS4.0.1.0.XOCTWXM（Android 17，TWXM）於 2026-12-22 確認進入 Full Release。使用者提供 Recovery ROM 與 Fastboot ROM 下載連結；Recovery ROM 約 8.6 GB，MD5 沿用既有韌體索引已確認值 85bfe8fa86f2062eaa469dac9924e23c。Fastboot ROM 未提供套件大小與 MD5，因此不推測。套件檔名標示 build date 為 2026-12-03，與 Full Release 公告日期分開記錄。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/120_item_tw/07/03/2025/4b59660a6d1437285c0b2295a714e028.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "Xiaomi 15 台灣官方產品圖片；Xiaomi 台灣官方 CDN",
-      "notes": "台灣版 OS4.0.1.0.XOCTWXM，Android 17。韌體索引標示 2026-12-14；另有更新追蹤頻道於 12/17 標示 Public Release，兩者分別保留，不將消息日期直接覆蓋韌體索引日期。"
+      "notes": "台灣版 Xiaomi 15（dada_tw_global）HyperOS 4 OS4.0.1.0.XOCTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-22 進入 Full Release。Recovery ROM 約 8.6 GB，MD5：85bfe8fa86f2062eaa469dac9924e23c；另提供 Fastboot ROM。Fastboot 套件大小及 MD5 未確認，不填入推測值。Fastboot 檔名標示 build date 2026-12-03，並非發布日期。",
+      "build_date": "2026-12-03",
+      "security_patch": "2026-11"
     },
     {
       "number": "03",
