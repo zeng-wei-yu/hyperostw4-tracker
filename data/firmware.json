@@ -34,6 +34,50 @@
   },
   "firmware": [
     {
+      "number": "04",
+      "category": "stable",
+      "stage": "Public Release",
+      "device": "Xiaomi 15T Pro",
+      "codename": "klimt_tw_global",
+      "version": "OS4.0.1.0.XOSTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-18",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "7.6 GB",
+          "url": "https://memeosupdates.com/hyperos/klimt/version/OS4.0.1.0.XOSTWXM",
+          "source": "使用者提供的 MemeOS Updates Recovery ROM 下載資訊頁"
+        }
+      ],
+      "md5": "b5ff0aae8c816aa679d070f780b13862",
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 15T Pro HyperOS 4 Public Release 公告（2026-12-18）",
+          "url": "https://t.me/miui_download/38849"
+        },
+        {
+          "label": "Recovery ROM 下載資訊頁（MemeOS Updates）",
+          "url": "https://memeosupdates.com/hyperos/klimt/version/OS4.0.1.0.XOSTWXM"
+        },
+        {
+          "label": "先前台灣 Stable Ready／尚未開始 Stable rollout 紀錄",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi15TPro"
+        },
+        {
+          "label": "台灣版 Stable 韌體索引",
+          "url": "https://hyperosupdate.com/firmware/klimt_tw_global-Stable-OS4.0.1.0.XOSTWXM"
+        }
+      ],
+      "verification": "台灣版 OS4.0.1.0.XOSTWXM（Android 17，TWXM）已於 2026-12-18 出現 Public Release 公告，並提供 Recovery ROM 下載資訊頁。先前 2026-12-14 的 Stable Ready 紀錄已更新為 Public Release；此處保留既有韌體索引的套件大小與 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
+      "notes": "台灣版 Xiaomi 15T Pro HyperOS 4 OS4.0.1.0.XOSTWXM（Android 17，TWXM）已於 2026-12-18 進入 Public Release。Recovery ROM 約 7.6 GB，MD5：b5ff0aae8c816aa679d070f780b13862；下載資訊頁由 MemeOS Updates 提供。Changelog（Basic experience）包含降低系統負載與記憶體使用、精準工作負載排程、CPU／GPU 功耗最佳化、圖形渲染與遊戲幀率穩定性改善。先前 Stable Ready 記錄已更新為正式發布，不另建立重複卡片。",
+      "release_date_note": "2026-12-18 為台灣 Public Release 消息及 Recovery ROM 頁面標示日期；與先前 2026-12-14 的 Stable Ready／韌體索引紀錄分開辨識"
+    },
+    {
       "number": "12",
       "category": "stable",
       "stage": "Public Release",
@@ -233,39 +277,6 @@
       "notes": "OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026-12。資料來源對推送階段有 Pilot 與 China Taiwan Stable 不同標示，網站以 Stable 韌體已建立、分批推送中呈現，不宣稱所有裝置均已收到 OTA。Recovery 檔名 pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip。",
       "image_url": "https://mobileosupdates.com/wp-content/themes/miuidownload/devicephotos/pudding_3.webp",
       "image_source": "MobileOSUpdates 裝置產品圖（使用者指定）"
-    },
-    {
-      "number": "04",
-      "category": "stable",
-      "stage": "Ready Release",
-      "device": "Xiaomi 15T Pro",
-      "codename": "klimt_tw_global",
-      "version": "OS4.0.1.0.XOSTWXM",
-      "android": "Android 17",
-      "region": "TWXM",
-      "release_date": "2026-12-14",
-      "packages": [
-        {
-          "type": "Recovery ROM",
-          "size": "7.6 GB"
-        }
-      ],
-      "md5": "b5ff0aae8c816aa679d070f780b13862",
-      "sources": [
-        {
-          "label": "韌體來源",
-          "url": "https://hyperosupdate.com/firmware/klimt_tw_global-Stable-OS4.0.1.0.XOSTWXM"
-        },
-        {
-          "label": "台灣 Stable Ready／尚未開始 Stable rollout 消息",
-          "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi15TPro"
-        }
-      ],
-      "verification": "台灣 Stable 韌體已建立（OS4.0.1.0.XOSTWXM），目前為 Stable Ready；來源明確表示 Stable rollout 尚未開始。已有 Recovery ROM 索引，但不能據此宣稱已向使用者推送。",
-      "device_type": "phone",
-      "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
-      "notes": "台灣版 Xiaomi 15T Pro HyperOS 4 OS4.0.1.0.XOSTWXM（Android 17，TWXM）。Recovery ROM 韌體索引日期為 2026-12-14，大小約 7.6 GB，MD5：b5ff0aae8c816aa679d070f780b13862。台灣消息將此版本標示為 Stable Ready，並明確指出 Stable rollout 尚未開始；因此本站保留在已有韌體索引區，階段標示為 Stable Ready，不代表 OTA 已推送。"
     },
     {
       "number": "10",
