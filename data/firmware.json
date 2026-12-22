@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-22",
   "summary": {
-    "total": 20,
+    "total": 26,
     "stable": 13,
-    "unconfirmed": 7,
+    "unconfirmed": 13,
     "scope": [
       "phone",
       "tablet"
@@ -580,7 +580,7 @@
         }
       ],
       "verification": "已找到多筆台灣 Internal Beta 索引，最新為 OS4.0.0.4.XPLTWXM；尚無可核實公開套件",
-      "notes": "台灣 HyperOS 4 Android 17 測試序列已找到多筆 Internal Beta 紀錄：OS4.0.0.1.XPLTWXM（2026-09-04）、OS4.0.0.2.XPLTWXM（2026-09-16）、OS4.0.0.3.XPLTWXM（2026-10-10）、OS4.0.0.4.XPLTWXM（2026-11-12）；另有多筆 .PRE 內部測試版本。最新可確認版本為 OS4.0.0.4.XPLTWXM。尚未找到 Recovery／Fastboot 公開套件、檔名、大小或 MD5，因此維持 Internal Beta／未確認。台灣 HyperOS 3 最新索引為 OS3.0.304.0.WPLTWXM；Global 的 OS4.0.2.0.XPLMIXM 及其他地區 Stable 版本不可當作 TWXM 更新。",
+      "notes": "台灣 HyperOS 4 Android 17 測試序列已找到多筆 Internal Beta 紀錄：OS4.0.0.1.XPLTWXM（2026-09-04）、OS4.0.0.2.XPLTWXM（2026-09-16）、OS4.0.0.3.XPLTWXM（2026-10-10）、OS4.0.0.4.XPLTWXM（2026-11-12）；另有多筆 .PRE 內部測試版本。最新可確認版本為 OS4.0.0.4.XPLTWXM。尚未找到 Recovery／Fastboot 公開套件、檔名、大小或 MD5，因此維持 Internal Beta／未確認。台灣 HyperOS 3 最新索引為 OS3.0.304.0.WPLTWXM；Global 的 OS4.0.2.0.XPLMIXM 及其他地區 Stable 版本不可當作 TWXM 更新。 已整理可確認的測試序列：OS4.0.0.1.XPLTWXM（2026-09-04）、OS4.0.0.2.XPLTWXM（2026-09-16）、OS4.0.0.3.XPLTWXM（2026-10-10）、OS4.0.0.4.XPLTWXM（2026-11-12）；另有多筆 .PRE 內部測試 build。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/968_item_it/12/03/2026/ecbfe2e5b00446fd613071d6ecabe44f.png?q=85&thumb=1",
       "image_source": "POCO X8 Pro Max 官方淺藍色版本；Xiaomi Italia 官方產品圖"
@@ -612,7 +612,7 @@
         }
       ],
       "verification": "已找到台灣兩個 Internal Beta 版本索引；最新為 OS4.0.0.2.XOLTWXM，尚未找到可核實公開套件",
-      "notes": "台灣 HyperOS 4 Android 17 測試版本時間線：OS4.0.0.1.XOLTWXM（2026-09-11，Internal Test）；OS4.0.0.2.XOLTWXM（2026-10-16，Internal Test）。最新可確認版本為 OS4.0.0.2.XOLTWXM，代號 onyx_tw_global。XiaomiTime 更新追蹤頻道明確標示 Taiwan／Internal Test。尚未找到可獨立核實的 Recovery／Fastboot 套件頁、檔名、大小或 MD5，因此不填入推測資料。台灣目前可查到的 HyperOS 3 正式韌體為 OS3.0.304.0.WOLTWXM；其他地區的 HyperOS 4 Stable 不代表台灣 TWXM 已推出。",
+      "notes": "台灣 HyperOS 4 Android 17 測試版本時間線：OS4.0.0.1.XOLTWXM（2026-09-11，Internal Test）；OS4.0.0.2.XOLTWXM（2026-10-16，Internal Test）。最新可確認版本為 OS4.0.0.2.XOLTWXM，代號 onyx_tw_global。XiaomiTime 更新追蹤頻道明確標示 Taiwan／Internal Test。尚未找到可獨立核實的 Recovery／Fastboot 套件頁、檔名、大小或 MD5，因此不填入推測資料。台灣目前可查到的 HyperOS 3 正式韌體為 OS3.0.304.0.WOLTWXM；其他地區的 HyperOS 4 Stable 不代表台灣 TWXM 已推出。 台灣 Internal Beta 時間線：OS4.0.0.1.XOLTWXM（2026-09-11）、OS4.0.0.2.XOLTWXM（2026-10-16）。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/549_item_uk/20/06/2025/d2eea5eb165609da0ad99b921a28def9.png",
       "image_source": "POCO 官方 CDN PNG 多配色產品展示圖",
@@ -728,7 +728,7 @@
         }
       ],
       "verification": "已找到台灣 TWXM Beta 版本 OS4.0.0.1.XNATWXM；來源未提供可核實公開套件資訊。",
-      "notes": "台灣版 Xiaomi 14 Ultra HyperOS 4 測試版本 OS4.0.0.1.XNATWXM（Android 17）。更新追蹤來源於 2026 年 9 月標示 Taiwan／Beta。未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不填入推測資料。",
+      "notes": "台灣版 Xiaomi 14 Ultra HyperOS 4 測試版本 OS4.0.0.1.XNATWXM（Android 17）。更新追蹤來源於 2026 年 9 月標示 Taiwan／Beta。未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不填入推測資料。 後續補充台灣測試序列：OS4.0.0.2.XNATWXM（2026-10-23）、OS4.0.0.3.XNATWXM（2026-11-16）；與最早 OS4.0.0.1.XNATWXM 合併保留。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/608_item_my/02/04/2024/8a79b6fc3889b267870fe7224b725630.png",
       "image_source": "Xiaomi 14 Ultra 白色正反面官方產品圖；Xiaomi Malaysia 官方產品頁"
@@ -761,6 +761,176 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/562_operatorx_operatorx_opx/26/09/2024/dbd8ab2e47beb33c1e0b9aa96287b35c.png?q=85&thumb=1&w=500",
       "image_source": "Xiaomi MIX Flip 官方產品圖；Xiaomi 官方 CDN"
+    },
+    {
+      "number": "21",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "POCO X7 Pro",
+      "codename": "rodin_tw_global",
+      "version": "OS4.0.0.2.XOJTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-09-13 Internal Test 索引日期；非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 POCO X7 Pro OS4.0.0.2 Internal Test 紀錄",
+          "url": "https://t.me/s/miui_download/30420"
+        },
+        {
+          "label": "同一台灣版本紀錄（搜尋索引）",
+          "url": "https://t.me/s/miui_download/19971?q=%23rodin_tw_global"
+        }
+      ],
+      "verification": "已確認台灣 TWXM Internal Test 版本；尚無公開套件資訊。",
+      "notes": "台灣 POCO X7 Pro（rodin_tw_global）HyperOS 4 Internal Test：OS4.0.0.2.XOJTWXM，Android 17，日期 2026-09-13。與 REDMI Turbo 4 為同平台型號，但網站依台灣市場名稱顯示 POCO X7 Pro。尚未找到可核實 Recovery／Fastboot 公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://www.iij.ad.jp/news/pressrelease/2025/images/fig-press0304-1.png",
+      "image_source": "沿用 POCO X7 Pro Stable 卡片產品圖"
+    },
+    {
+      "number": "22",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi 13",
+      "codename": "fuxi_tw_global",
+      "version": "OS4.0.0.1.XMCTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-10-22 Internal Test 索引日期；非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 13 OS4.0.0.1 Internal Test 紀錄",
+          "url": "https://t.me/s/miui_download?after=35153"
+        },
+        {
+          "label": "台灣 Xiaomi 13 版本搜尋紀錄",
+          "url": "https://telegram.me/s/miui_download?q=%23fuxi_tw_global"
+        }
+      ],
+      "verification": "已確認台灣 TWXM Internal Test 版本；未找到公開套件。",
+      "notes": "台灣 Xiaomi 13（fuxi_tw_global）HyperOS 4 Internal Test：OS4.0.0.1.XMCTWXM，Android 17，日期 2026-10-22。注意同一裝置後續仍有 HyperOS 3.1 台灣 Stable 韌體，這筆是 HyperOS 4 測試分支，不代表 HyperOS 4 已正式推出。尚未找到可核實公開套件。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/725_item_pe/19/11/2024/6fd269429e97838a401872e2e34dad99.png",
+      "image_source": "沿用 Xiaomi 系列官方產品圖"
+    },
+    {
+      "number": "23",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi 15 Ultra",
+      "codename": "xuanyuan_tw_global",
+      "version": "OS4.0.0.3.XOATWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "最新可核實的此批次索引日期為 2026-10-22；非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 15 Ultra Internal Test 版本時間線",
+          "url": "https://t.me/s/miui_download/24156?q=%23xuanyuan_tw_global"
+        },
+        {
+          "label": "台灣 Xiaomi 15 Ultra 10 月測試紀錄",
+          "url": "https://t.me/s/miui_download?before=32948"
+        }
+      ],
+      "verification": "已確認多個台灣 TWXM Internal Test build；尚未找到公開套件。",
+      "notes": "台灣 Xiaomi 15 Ultra（xuanyuan_tw_global）HyperOS 4 Internal Beta 時間線：OS4.0.0.1.XOATWXM（2026-08-22）、OS4.0.0.2.XOATWXM（2026-10-01）、OS4.0.0.3.XOATWXM（2026-10-22）。目前收錄可查到的台灣版本序列，並非宣稱完整所有內部 build。尚未找到可核實 Recovery／Fastboot 公開套件。",
+      "device_type": "phone",
+      "image_url": "https://i05.appmifile.com/527_item_uk/28/10/2025/aa009fd5109708603d2bce6bd7faaffa.png?q=85&thumb=1",
+      "image_source": "沿用 Xiaomi 15 Ultra Stable 卡片產品圖"
+    },
+    {
+      "number": "24",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi 17",
+      "codename": "pudding_tw_global",
+      "version": "OS4.0.0.2.XPCTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-09-24 Internal Test 索引日期；非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 17 OS4.0.0.2 Internal Test 紀錄",
+          "url": "https://t.me/s/miui_download?before=32063"
+        },
+        {
+          "label": "台灣 Xiaomi 17 Internal Test 索引",
+          "url": "https://t.me/s/miui_download?before=32067"
+        }
+      ],
+      "verification": "已確認台灣 TWXM Internal Test 版本；後續已進入 Stable，保留測試歷史。",
+      "notes": "台灣 Xiaomi 17（pudding_tw_global）HyperOS 4 Internal Test：OS4.0.0.2.XPCTWXM，Android 17，日期 2026-09-24。後續台灣版本已進入 Stable，本站保留早期測試階段紀錄。尚未找到可獨立核實的測試套件公開下載資料。",
+      "device_type": "phone",
+      "image_url": "https://mobileosupdates.com/wp-content/themes/miuidownload/devicephotos/pudding_3.webp",
+      "image_source": "沿用 Xiaomi 17 Stable 卡片產品圖"
+    },
+    {
+      "number": "25",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "POCO F9 Pro",
+      "codename": "athens_tw_global",
+      "version": "OS4.0.0.1.XPITWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-10-01 Internal Test 索引日期；非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 POCO F9 Pro OS4.0.0.1 Internal Test 紀錄",
+          "url": "https://t.me/s/miui_download?before=32949"
+        },
+        {
+          "label": "台灣 POCO F9 Pro 測試版本索引",
+          "url": "https://t.me/s/miui_download?before=32948"
+        }
+      ],
+      "verification": "已確認台灣 TWXM Internal Test 版本；後續已進入 Stable，保留測試歷史。",
+      "notes": "台灣 POCO F9 Pro（athens_tw_global）HyperOS 4 Internal Test：OS4.0.0.1.XPITWXM，Android 17，日期 2026-10-01。台灣正式名稱以 POCO F9 Pro 為主，不採用中國市場 REDMI K100 Pro 名稱。後續已進入 Stable，保留測試歷史。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/973_operatorx_operatorx_xm/21/08/2026/5921d9fa000f52c9517921faefce5377.png?q=85&thumb=1&w=720",
+      "image_source": "沿用 POCO F9 Pro Stable 卡片產品圖"
+    },
+    {
+      "number": "26",
+      "category": "unconfirmed",
+      "stage": "Public Beta",
+      "device": "Xiaomi 15T Pro",
+      "codename": "klimt_tw_global",
+      "version": "OS4.0.0.1.XOSTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026 年 8 月 Beta spotted 消息；未取得精確套件日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 15T Pro HyperOS 4 Beta spotted 公告",
+          "url": "https://telegram.me/s/TECH_MUKUL?before=82027"
+        }
+      ],
+      "verification": "已確認台灣 HyperOS 4 Beta build；來源稱 Beta spotted，未確認可下載套件或正式測試者推送。",
+      "notes": "台灣 Xiaomi 15T Pro（klimt_tw_global）HyperOS 4：OS4.0.0.1.XOSTWXM，Android 17。2026 年 8 月消息明確標示 Taiwan／Beta Update Spotted，Stable build 尚未 ready。來源未明確證實 Public Beta 測試者實際收到 OTA，因此此筆先列 Beta（待確認測試類型），不當作已公開發放的 Public Beta 套件。",
+      "device_type": "phone",
+      "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
+      "image_source": "沿用 Xiaomi 15T Pro Stable 卡片產品圖"
     }
   ],
   "device_types": {
