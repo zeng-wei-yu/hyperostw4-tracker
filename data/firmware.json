@@ -456,6 +456,10 @@
         {
           "label": "韌體來源",
           "url": "https://hyperosupdate.com/firmware/myron_tw_global-Stable-OS4.0.1.0.XPMTWXM"
+        },
+        {
+          "label": "台灣 Stable Ready／尚未開始 rollout 消息",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23POCOF8Ultra"
         }
       ],
       "verification": "台灣 Stable 韌體已建立並列為 Ready；來源明確表示 Stable rollout 尚未開始。",
