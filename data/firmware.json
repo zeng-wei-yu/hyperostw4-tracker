@@ -238,8 +238,8 @@
       ],
       "verification": "已有來源索引",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/939_item_th/27/02/2025/dbdc958d733f844debf44ee02a51c4fb.png",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
+      "image_url": "https://i02.appmifile.com/120_item_tw/07/03/2025/4b59660a6d1437285c0b2295a714e028.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "Xiaomi 15 台灣官方產品圖片；Xiaomi 台灣官方 CDN",
       "notes": "台灣版 OS4.0.1.0.XOCTWXM，Android 17。韌體索引標示 2026-12-14；另有更新追蹤頻道於 12/17 標示 Public Release，兩者分別保留，不將消息日期直接覆蓋韌體索引日期。"
     },
     {
@@ -772,8 +772,8 @@
       "verification": "已確認台灣版 OS4.0.1.0.XOCTWXM 曾於 2026-12-15 提供 Beta testers；同版本後續於 12/17 進入 Public Release。此卡保留 Beta 階段歷史。",
       "notes": "台灣 Xiaomi 15 HyperOS 4 Public Beta 代表版本 OS4.0.1.0.XOCTWXM，Android 17。2026-12-15 為 Beta testers 推送消息；同一版本後續已列入 Stable／Public Release，因此 Public Beta 與 Stable 階段分開保留。此卡只顯示該階段目前代表版本，不另拆同階段舊 build。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/939_item_th/27/02/2025/dbdc958d733f844debf44ee02a51c4fb.png",
-      "image_source": "Xiaomi 15 官方產品圖；Xiaomi 官方 CDN"
+      "image_url": "https://i02.appmifile.com/120_item_tw/07/03/2025/4b59660a6d1437285c0b2295a714e028.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "Xiaomi 15 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     },
     {
       "number": "19",
