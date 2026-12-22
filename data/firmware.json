@@ -511,8 +511,8 @@
       ],
       "verification": "台灣版 OS4.0.1.0.XPMTWXM（Android 17，TWXM）已於 2026-12-14 出現 Full Release 公告。Recovery ROM 與 Fastboot ROM 下載連結均已提供；韌體索引日期維持 2026-12-02，與公告日期分開記錄。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/869_operator_sg/17/11/2025/b0fc8559de0f1379aa5f181792a6c40a.png",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
+      "image_url": "https://i02.appmifile.com/42_item_tw/19/11/2025/2d9a46efce0cc2303efc55f5dfd5089e.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "POCO F8 Ultra 台灣官方產品圖片；Xiaomi 台灣官方 CDN",
       "notes": "台灣版 POCO F8 Ultra HyperOS 4 OS4.0.1.0.XPMTWXM（Android 17，TWXM）已於 2026-12-14 進入 Full Release。安全性更新為 2026 年 11 月。Recovery ROM 約 8.4 GB，並提供 Fastboot ROM 下載連結；Recovery ROM MD5：05b5dcf568c8c3bfe6ce5e75a5222389。韌體索引日期為 2026-12-02，2026-12-14 為 Full Release 公告日期，兩者分開記錄。",
       "release_date_note": "2026-12-02 為台灣版 Recovery ROM 韌體索引日期；2026-12-14 為 Full Release 公告日期，兩者分開記錄",
       "security_patch": "2026-11"
