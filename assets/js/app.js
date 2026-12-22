@@ -54,7 +54,7 @@ function card(x, displayNumber) {
     .map(([k,v]) => '<div class="firmware-fact"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("");
   return '<article class="firmware-card '+(x.category==="unconfirmed"?"is-pending":"")+'"><div class="card-topline"><span class="record-number">#'+String(displayNumber).padStart(2,"0")+'</span><span class="pill blue">'+deviceType+'</span><span class="pill '+(x.category==="unconfirmed"?"orange":"green")+'">'+esc(x.stage)+'</span><span class="verification">'+esc(x.verification||"狀態待確認")+'</span></div>'+(x.image_url?'<div class="device-image-wrap"><img src="'+esc(x.image_url)+'" alt="'+esc(x.device)+' 官方產品圖片" loading="lazy" decoding="async" onerror="this.parentElement.remove()"><span>圖片來源：官方產品頁</span></div>':'')+'<h3>'+esc(x.device)+'</h3><div class="device-code">'+esc(x.codename)+' · '+esc(x.region||"TWXM")+'</div>'+models+'<div class="firmware-facts">'+facts+'</div>'+(packages?'<div class="package-list"><h4>套件／大小</h4>'+packages+'</div>':'<div class="package-list"><h4>套件／大小</h4><p>待補／待核實</p></div>')+(x.notes?'<p class="firmware-notes">'+esc(x.notes)+'</p>':"")+(sources?'<div class="card-links">'+sources+'</div>':"")+'</article>';
 }
-fetch("data/firmware.json?v=20261222-02", { cache: "no-store" }).then(r => { if (!r.ok) throw Error("資料讀取失敗"); return r.json(); }).then(data => {
+fetch("data/firmware.json?v=20261222-03", { cache: "no-store" }).then(r => { if (!r.ok) throw Error("資料讀取失敗"); return r.json(); }).then(data => {
   const items = data.firmware || [], order = new Map(items.map((x,i)=>[x,i]));
   const stable = items.filter(x=>x.category==="stable").sort((a,b)=>order.get(a)-order.get(b));
   const pending = items.filter(x=>x.category==="unconfirmed").sort((a,b)=>order.get(a)-order.get(b));
@@ -83,11 +83,16 @@ fetch("data/firmware.json?v=20261222-02", { cache: "no-store" }).then(r => { if 
     const latest = [...stable].sort((a,b)=>(b.release_date||"").localeCompare(a.release_date||"")).slice(0,4);
     $("#latest-firmware").innerHTML = latest.map(x => '<article class="firmware-card"><div class="card-topline"><span class="pill blue">'+(x.device_type==="tablet"?"平板":"手機")+'</span><span class="pill green">'+esc(x.stage)+'</span></div><h3>'+esc(x.device)+'</h3><div class="device-code">'+esc(x.version)+'</div><p class="firmware-notes">發布日期：'+esc(x.release_date||"待核實")+'</p><a class="button" href="firmware.html">查看韌體資料 →</a></article>').join("");
   }
-  const search = $("#firmware-search"), deviceFilter = $("#device-filter"), count = $("#result-count");
+  const search = $("#firmware-search"), filterButtons = document.querySelectorAll("[data-filter-group] [data-filter-value]"), count = $("#result-count");
+  let selectedType = "all", selectedBrand = "all";
   const render = () => {
     const q = (search?.value || "").trim().toLowerCase();
-    const type = deviceFilter?.value || "all";
-    const match = x => [x.device,x.codename,x.version,x.stage,x.android,...(x.models||[])].join(" ").toLowerCase().includes(q) && (type === "all" || (x.device_type || "phone") === type);
+    const match = x => {
+      const brand = /^(Xiaomi|REDMI|POCO)\\b/i.exec(x.device || "")?.[1]?.toLowerCase() || "other";
+      return [x.device,x.codename,x.version,x.stage,x.android,...(x.models||[])].join(" ").toLowerCase().includes(q)
+        && (selectedType === "all" || (x.device_type || "phone") === selectedType)
+        && (selectedBrand === "all" || brand === selectedBrand);
+    };
     const a = stable.filter(match), b = pending.filter(match);
     if ($("#stable-firmware")) $("#stable-firmware").innerHTML = a.map((x,i)=>card(x,i+1)).join("") || '<p class="empty-state">找不到符合的韌體紀錄</p>';
     if ($("#pending-firmware")) $("#pending-firmware").innerHTML = b.map((x,i)=>card(x,i+1)).join("") || '<p class="empty-state">目前沒有符合的待核實紀錄</p>';
@@ -95,7 +100,23 @@ fetch("data/firmware.json?v=20261222-02", { cache: "no-store" }).then(r => { if 
   };
   render();
   if (search) search.addEventListener("input",render);
-  if (deviceFilter) deviceFilter.addEventListener("change",render);
+  filterButtons.forEach(button => button.addEventListener("click", () => {
+    const group = button.closest("[data-filter-group]")?.dataset.filterGroup;
+    const value = button.dataset.filterValue;
+    if (value === "all") { selectedType = "all"; selectedBrand = "all"; }
+    else if (group === "type") selectedType = value;
+    else if (group === "brand") selectedBrand = value;
+    filterButtons.forEach(item => {
+      const itemGroup = item.closest("[data-filter-group]")?.dataset.filterGroup;
+      const active = item.dataset.filterValue === "all"
+        ? selectedType === "all" && selectedBrand === "all"
+        : itemGroup === "type" ? item.dataset.filterValue === selectedType
+        : item.dataset.filterValue === selectedBrand;
+      item.classList.toggle("active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
+    render();
+  }));
 }).catch(() => ["#stable-firmware","#pending-firmware","#latest-firmware"].forEach(s => { const e=$(s); if(e)e.textContent="目前無法載入資料，請稍後再試"; }));
 const chat = $("#random-chat");
 if (chat) {
