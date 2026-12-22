@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-22",
   "summary": {
-    "total": 31,
+    "total": 39,
     "stable": 14,
-    "unconfirmed": 17,
+    "unconfirmed": 25,
     "scope": [
       "phone",
       "tablet"
@@ -1074,6 +1074,206 @@
       "image_url": "https://i02.appmifile.com/539_item_tw/24/06/2025/8a020212bd8971bee9f00f3d16bbe177.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "POCO F7 台灣官方產品圖片；Xiaomi 台灣官方 CDN",
       "release_date_note": "2026-12-22 為使用者提供的 Stable Ready 消息日期，非套件更新日期；台灣 Stable rollout 尚未開始"
+    },
+    {
+      "number": "32",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "REDMI Note 14 Pro+ 5G",
+      "codename": "amethyst_tw_global",
+      "version": "OS4.0.1.0.XOPTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-10-22 為 Internal Test 偵測消息日期，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Internal Test 偵測紀錄（XiaomiTime）",
+          "url": "https://t.me/s/miui_download/35122"
+        }
+      ],
+      "verification": "台灣 TWXM OS4.0.1.0.XOPTWXM 已有 Internal Beta 階段消息紀錄。這代表測試版本／測試狀態被發現，不代表已公開推送；目前沒有可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 REDMI Note 14 Pro+ 5G HyperOS 4 Internal Beta 紀錄。依照追蹤站規則保留此測試階段；目前沒有可核實的公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i05.appmifile.com/993_item_uk/06/01/2025/80b55f94f6e733c9716b6fd07475d418.png?q=85&thumb=1",
+      "image_source": "REDMI Note 14 Pro+ 5G 官方產品渲染圖；Xiaomi UK 官方 CDN"
+    },
+    {
+      "number": "33",
+      "category": "unconfirmed",
+      "stage": "Beta Spotted",
+      "device": "REDMI Note 14 Pro+ 5G",
+      "codename": "amethyst_tw_global",
+      "version": "OS4.0.1.0.XOPTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-10-21 為 Beta Spotted 消息日期，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Beta Spotted 公告（TECH_MUKUL）",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23REDMINote14ProPlus5G"
+        }
+      ],
+      "verification": "台灣 TWXM OS4.0.1.0.XOPTWXM 已有 Beta Spotted 階段消息紀錄。這代表測試版本／測試狀態被發現，不代表已公開推送；目前沒有可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 REDMI Note 14 Pro+ 5G HyperOS 4 Beta Spotted 紀錄。依照追蹤站規則保留此測試階段；目前沒有可核實的公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i05.appmifile.com/993_item_uk/06/01/2025/80b55f94f6e733c9716b6fd07475d418.png?q=85&thumb=1",
+      "image_source": "REDMI Note 14 Pro+ 5G 官方產品渲染圖；Xiaomi UK 官方 CDN"
+    },
+    {
+      "number": "34",
+      "category": "unconfirmed",
+      "stage": "Beta Spotted",
+      "device": "REDMI 17 5G",
+      "codename": "creek_tw_global",
+      "version": "OS4.0.0.1.XAVTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-08 為 Beta Spotted 消息月份，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Beta Spotted 公告（TECH_MUKUL）",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23REDMI17"
+        }
+      ],
+      "verification": "台灣 TWXM OS4.0.0.1.XAVTWXM 已有 Beta Spotted 階段消息紀錄。這代表測試版本／測試狀態被發現，不代表已公開推送；目前沒有可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 REDMI 17 5G HyperOS 4 Beta Spotted 紀錄。依照追蹤站規則保留此測試階段；目前沒有可核實的公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://www.vodafone.es/c/tienda/tol/img/1500417999663/lateral-xiaomi-redmi-17-5g-256gb-negro/",
+      "image_source": "REDMI 17 5G 產品渲染圖；Vodafone 產品頁"
+    },
+    {
+      "number": "35",
+      "category": "unconfirmed",
+      "stage": "Beta Spotted",
+      "device": "REDMI Note 15 5G",
+      "codename": "待確認",
+      "version": "OS4.0.0.1.XPQTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-09 為 Beta Spotted 消息月份，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Beta Spotted 公告（TECH_MUKUL）",
+          "url": "https://t.me/s/TECH_MUKUL/82335"
+        }
+      ],
+      "verification": "台灣 TWXM OS4.0.0.1.XPQTWXM 已有 Beta Spotted 階段消息紀錄。這代表測試版本／測試狀態被發現，不代表已公開推送；目前沒有可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 REDMI Note 15 5G HyperOS 4 Beta Spotted 紀錄。依照追蹤站規則保留此測試階段；目前沒有可核實的公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://mistore.dk/cdn/shop/files/P17Blue_Back.png?v=1768492355&width=1500",
+      "image_source": "REDMI Note 15 5G 產品渲染圖；Mi Store Denmark"
+    },
+    {
+      "number": "36",
+      "category": "unconfirmed",
+      "stage": "Beta Spotted",
+      "device": "REDMI Note 15 Pro 5G",
+      "codename": "待確認",
+      "version": "OS4.0.0.2.XPPTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-08 為 Beta Spotted 消息月份，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Beta Spotted 公告（TECH_MUKUL）",
+          "url": "https://t.me/s/TECH_MUKUL/82054"
+        }
+      ],
+      "verification": "台灣 TWXM OS4.0.0.2.XPPTWXM 已有 Beta Spotted 階段消息紀錄。這代表測試版本／測試狀態被發現，不代表已公開推送；目前沒有可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 REDMI Note 15 Pro 5G HyperOS 4 Beta Spotted 紀錄。依照追蹤站規則保留此測試階段；目前沒有可核實的公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/267_item_jp/09/01/2026/10827c4d17fee9e37d5d96a48a151e98.png",
+      "image_source": "REDMI Note 15 Pro 5G 官方產品渲染圖；Xiaomi Japan 官方 CDN"
+    },
+    {
+      "number": "37",
+      "category": "unconfirmed",
+      "stage": "Beta Spotted",
+      "device": "REDMI Note 17 5G",
+      "codename": "待確認",
+      "version": "OS4.0.0.1.XPUTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-09 為 Beta Spotted 消息月份，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Beta Spotted 公告（TECH_MUKUL）",
+          "url": "https://t.me/s/TECH_MUKUL/82274"
+        }
+      ],
+      "verification": "台灣 TWXM OS4.0.0.1.XPUTWXM 已有 Beta Spotted 階段消息紀錄。這代表測試版本／測試狀態被發現，不代表已公開推送；目前沒有可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 REDMI Note 17 5G HyperOS 4 Beta Spotted 紀錄。依照追蹤站規則保留此測試階段；目前沒有可核實的公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://www.xiaomistore.pt/cdn/shop/files/redmi-note-17-5g_9d2a9e3d-46bb-49cf-9112-25d13e0b8e2f.png?v=1787818931&width=600",
+      "image_source": "REDMI Note 17 5G 產品渲染圖；Xiaomi Store Portugal"
+    },
+    {
+      "number": "38",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "REDMI Note 17 Pro 5G",
+      "codename": "iolite_tw_global",
+      "version": "OS4.0.0.1.XDQTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-08-31 為 Internal Test 偵測消息日期，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Internal Test 偵測紀錄（XiaomiTime）",
+          "url": "https://t.me/s/miui_download/28417"
+        }
+      ],
+      "verification": "台灣 TWXM OS4.0.0.1.XDQTWXM 已有 Internal Beta 階段消息紀錄。這代表測試版本／測試狀態被發現，不代表已公開推送；目前沒有可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 REDMI Note 17 Pro 5G HyperOS 4 Internal Beta 紀錄。依照追蹤站規則保留此測試階段；目前沒有可核實的公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://www.xiaomistore.pt/cdn/shop/files/redmi-note-pro-17-5g.png?v=1787843861&width=1200",
+      "image_source": "REDMI Note 17 Pro 5G 產品渲染圖；Xiaomi Store Portugal"
+    },
+    {
+      "number": "39",
+      "category": "unconfirmed",
+      "stage": "Beta Spotted",
+      "device": "REDMI Note 17 Pro 5G",
+      "codename": "iolite_tw_global",
+      "version": "OS4.0.0.1.XDQTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-08 為 Beta Spotted 消息月份，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Beta Spotted 公告（TECH_MUKUL）",
+          "url": "https://t.me/s/TECH_MUKUL/82081"
+        }
+      ],
+      "verification": "台灣 TWXM OS4.0.0.1.XDQTWXM 已有 Beta Spotted 階段消息紀錄。這代表測試版本／測試狀態被發現，不代表已公開推送；目前沒有可核實的 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 REDMI Note 17 Pro 5G HyperOS 4 Beta Spotted 紀錄。依照追蹤站規則保留此測試階段；目前沒有可核實的公開套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://www.xiaomistore.pt/cdn/shop/files/redmi-note-pro-17-5g.png?v=1787843861&width=1200",
+      "image_source": "REDMI Note 17 Pro 5G 產品渲染圖；Xiaomi Store Portugal"
     }
   ],
   "device_types": {
