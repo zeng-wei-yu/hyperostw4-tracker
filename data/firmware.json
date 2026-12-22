@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "summary": {
     "total": 17,
     "stable": 13,
@@ -32,16 +32,16 @@
       "version": "OS4.0.1.0.XOJTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-21",
+      "release_date": "2026-12-17",
       "packages": [
         {
           "type": "Recovery ROM",
-          "size": "7.8 GB",
+          "size": "7.1 GB",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOJTWXM/rodin_tw_global-ota_full-OS4.0.1.0.XOJTWXM-user-17.0-c7a5457add.zip",
           "source": "使用者提供的韌體下載連結（Mirror）"
         }
       ],
-      "md5": null,
+      "md5": "c7a5457adda216a3aa4d02e9c7965578",
       "sources": [
         {
           "label": "台灣 HyperOS 4 Public Release 發布消息",
@@ -54,14 +54,18 @@
         {
           "label": "先前台灣 Public Release 推送開始消息",
           "url": "https://t.me/TECH_MUKUL/85997"
+        },
+        {
+          "label": "Recovery ROM 韌體資料與 MD5",
+          "url": "https://xmfirmwareupdater.com/hyperos/rodin/stable/OS4.0.1.0.XOJTWXM/"
         }
       ],
-      "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已公開發布；2026-12-21 的補充發布消息再次標示 Release，並提供 Basic experience Changelog。已取得 Recovery ROM Mirror 下載連結，套件大小 7.8 GB。檔名尾碼 c7a5457add 不是完整 MD5，故 MD5 欄位不填。安全性更新為 2026 年 11 月。",
-      "notes": "台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM Mirror 下載連結由使用者提供，套件大小 7.8 GB。補充 Changelog（Basic experience）提及降低系統負載與記憶體使用、精準工作負載排程、改善 CPU/GPU 功耗、降低圖形渲染造成的 UI 耗電與卡頓，以及提升高負載遊戲情境的幀率穩定性。原始消息後續內容未完整提供，因此不推測其餘變更。下載檔名中的 c7a5457add 為檔名尾碼，未取得完整 MD5，故不將其當作 MD5。",
+      "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）Recovery ROM 韌體索引日期為 2026-12-17；2026-12-21 另有台灣 Public Release 消息。Recovery ROM 7.1 GB，MD5 已由韌體索引確認。",
+      "notes": "台灣版 HyperOS 4 版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM 套件日期為 2026-12-17，套件大小 7.1 GB，MD5：c7a5457adda216a3aa4d02e9c7965578。2026-12-21 為 Public Release 消息日期，不覆蓋套件日期。Changelog（Basic experience）包含系統負載與記憶體使用最佳化、工作負載排程、CPU/GPU 功耗改善及遊戲幀率穩定性調整。",
       "device_type": "phone",
       "image_url": "https://www.iij.ad.jp/news/pressrelease/2025/images/fig-press0304-1.png",
       "image_source": "POCO X7 Pro 黑色／綠色／黃色官方機身配色展示圖；圖片來源：IIJmio 新品發布資料",
-      "release_date_note": "2026-12-21 台灣公開發布日期；依來源標示 Release",
+      "release_date_note": "Recovery ROM 韌體索引日期為 2026-12-17；2026-12-21 為台灣 Public Release 消息日期，兩者分開記錄",
       "security_patch": "2026-11"
     },
     {
@@ -76,17 +80,17 @@
       "version": "OS4.0.1.0.XPITWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-21",
-      "release_date_note": "2026-12-21 台灣 Public Release 公開發布日期；依來源標示 Release",
+      "release_date": "2026-12-16",
+      "release_date_note": "Recovery ROM 韌體索引日期為 2026-12-16；2026-12-21 為台灣 Public Release 消息日期，兩者分開記錄",
       "packages": [
         {
           "type": "Recovery ROM",
-          "size": "8.4 GB",
+          "size": "8.9 GB",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPITWXM/athens_tw_global-ota_full-OS4.0.1.0.XPITWXM-user-17.0-027d02172d.zip",
           "source": "使用者提供的韌體下載連結（Mirror）"
         }
       ],
-      "md5": null,
+      "md5": "027d02172d808933726ad4bf22873b5f",
       "sources": [
         {
           "label": "台灣 HyperOS 4 Public Release 發布消息",
@@ -103,10 +107,14 @@
         {
           "label": "先前台灣 HyperOS 4 Rollout Started 推送消息",
           "url": "https://t.me/TECH_MUKUL/86058"
+        },
+        {
+          "label": "Recovery ROM 韌體資料、套件大小與 MD5",
+          "url": "https://hyperosupdate.com/firmware/athens_tw_global-Stable-OS4.0.1.0.XPITWXM"
         }
       ],
-      "verification": "台灣版 OS4.0.1.0.XPITWXM（Android 17，TWXM）已公開發布；2026-12-21 的發布消息標示 Public Release，並提供 Recovery ROM Mirror 下載連結，套件大小 8.4 GB。安全性更新為 2026 年 11 月。檔名尾碼 027d02172d 不是完整 MD5，故 MD5 欄位不填。",
-      "notes": "POCO F9 Pro（同平台名稱 REDMI K100 Pro）台灣版 HyperOS 4 已公開發布，版本 OS4.0.1.0.XPITWXM，Android 17，安全性更新 2026 年 11 月。2026-12-21 為來源標示的 Public Release 日期。已取得 Recovery ROM Mirror 下載連結，套件大小 8.4 GB。檔名尾碼 027d02172d 為檔名識別尾碼，未取得完整 MD5，不將其當作 MD5。",
+      "verification": "台灣版 OS4.0.1.0.XPITWXM（Android 17，TWXM）Recovery ROM 韌體索引日期為 2026-12-16；2026-12-21 另有台灣 Public Release 消息。Recovery ROM 8.9 GB，完整 MD5 已由韌體索引確認。",
+      "notes": "POCO F9 Pro（同平台名稱 REDMI K100 Pro）台灣版 HyperOS 4 版本 OS4.0.1.0.XPITWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM 韌體索引日期為 2026-12-16，套件大小 8.9 GB，MD5：027d02172d808933726ad4bf22873b5f。2026-12-21 為台灣 Public Release 消息日期，與套件日期分開記錄。",
       "device_type": "phone",
       "image_url": "https://brahimgsm.com/uploads/products/20260905-e9259c426b59.webp",
       "image_source": "POCO F9 Pro 黑色正反面產品圖；BrahimGSM 商品素材（透明背景）",
@@ -222,7 +230,7 @@
     {
       "number": "04",
       "category": "stable",
-      "stage": "Stable",
+      "stage": "Stable Ready",
       "device": "Xiaomi 15T Pro",
       "codename": "klimt_tw_global",
       "version": "OS4.0.1.0.XOSTWXM",
@@ -240,12 +248,17 @@
         {
           "label": "韌體來源",
           "url": "https://hyperosupdate.com/firmware/klimt_tw_global-Stable-OS4.0.1.0.XOSTWXM"
+        },
+        {
+          "label": "台灣 Stable Ready／尚未開始 Stable rollout 消息",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi15TPro"
         }
       ],
-      "verification": "已有來源索引",
+      "verification": "台灣 Stable 韌體已建立（OS4.0.1.0.XOSTWXM），目前為 Stable Ready；來源明確表示 Stable rollout 尚未開始。已有 Recovery ROM 索引，但不能據此宣稱已向使用者推送。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
-      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材"
+      "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
+      "notes": "台灣版 Xiaomi 15T Pro HyperOS 4 OS4.0.1.0.XOSTWXM（Android 17，TWXM）。Recovery ROM 韌體索引日期為 2026-12-14，大小約 7.6 GB，MD5：b5ff0aae8c816aa679d070f780b13862。台灣消息將此版本標示為 Stable Ready，並明確指出 Stable rollout 尚未開始；因此本站保留在已有韌體索引區，階段標示為 Stable Ready，不代表 OTA 已推送。"
     },
     {
       "number": "10",
