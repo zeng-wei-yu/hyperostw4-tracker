@@ -132,7 +132,7 @@
       "android": "Android 17",
       "region": "TWXM",
       "release_date": "2026-12-16",
-      "release_date_note": "Recovery ROM 韌體索引日期為 2026-12-16；2026-12-21 為台灣 Public Release 消息日期，兩者分開記錄",
+      "release_date_note": "Recovery ROM 韌體索引日期為 2026-12-16；2026-12-21 曾有台灣 Public Release 消息，2026-12-22 再有台灣版更新資訊及下載頁確認。公告日期與套件索引日期分開記錄。",
       "packages": [
         {
           "type": "Recovery ROM",
@@ -162,10 +162,14 @@
         {
           "label": "Recovery ROM 韌體資料、套件大小與 MD5",
           "url": "https://hyperosupdate.com/firmware/athens_tw_global-Stable-OS4.0.1.0.XPITWXM"
+        },
+        {
+          "label": "台灣 POCO F9 Pro／REDMI K100 Pro HyperOS 4 更新資訊與 Recovery ROM 下載頁（2026-12-22）",
+          "url": "https://memeosupdates.com/hyperos/athens/version/OS4.0.1.0.XPITWXM"
         }
       ],
-      "verification": "台灣版 OS4.0.1.0.XPITWXM（Android 17，TWXM）Recovery ROM 韌體索引日期為 2026-12-16；2026-12-21 另有台灣 Public Release 消息。Recovery ROM 8.9 GB，完整 MD5 已由韌體索引確認。",
-      "notes": "POCO F9 Pro台灣版 HyperOS 4 版本 OS4.0.1.0.XPITWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM 韌體索引日期為 2026-12-16，套件大小 8.9 GB，MD5：027d02172d808933726ad4bf22873b5f。2026-12-21 為台灣 Public Release 消息日期，與套件日期分開記錄。",
+      "verification": "台灣版 OS4.0.1.0.XPITWXM（Android 17，TWXM）已確認為 Public Release。Recovery ROM 韌體索引日期為 2026-12-16，既有索引確認套件大小 8.9 GB、MD5 027d02172d808933726ad4bf22873b5f。2026-12-22 使用者另提供 POCO F9 Pro／REDMI K100 Pro 更新資訊及 MemeOS Updates 下載頁；該頁目前無法由本次工具直接讀取，因此不以其內容覆寫既有已核實的套件大小與 MD5。",
+      "notes": "POCO F9 Pro 台灣版 HyperOS 4 版本 OS4.0.1.0.XPITWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM 韌體索引日期為 2026-12-16，套件大小 8.9 GB，MD5：027d02172d808933726ad4bf22873b5f。2026-12-21 為台灣 Public Release 消息日期；2026-12-22 再有 POCO F9 Pro／REDMI K100 Pro 更新資訊及 MemeOS Updates 下載頁。台灣網站仍以 POCO F9 Pro 為主要裝置名稱，不另以中國市場 REDMI K100 Pro 建立重複機型。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/973_operatorx_operatorx_xm/21/08/2026/5921d9fa000f52c9517921faefce5377.png?q=85&thumb=1&w=720",
       "image_source": "POCO F9 Pro 極光綠正反面官方產品圖；Xiaomi Philippines 官方 CDN",
