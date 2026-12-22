@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-22",
   "summary": {
-    "total": 27,
+    "total": 28,
     "stable": 13,
-    "unconfirmed": 14,
+    "unconfirmed": 15,
     "scope": [
       "phone",
       "tablet"
@@ -710,7 +710,7 @@
       "stage": "Internal Beta",
       "device": "Xiaomi 14 Ultra",
       "codename": "aurora_tw_global",
-      "version": "OS4.0.0.1.XNATWXM",
+      "version": "OS4.0.0.3.XNATWXM",
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
@@ -960,6 +960,31 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/925_operator_sg/03/06/2026/26a053bd0f4ab186d8f810f14d02e72d.png",
       "image_source": "沿用 Xiaomi 17T Pro Stable 卡片產品圖"
+    },
+    {
+      "number": "28",
+      "category": "unconfirmed",
+      "stage": "Ready Release",
+      "device": "Xiaomi 14 Ultra",
+      "codename": "aurora_tw_global",
+      "version": "OS4.0.1.0.XNATWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-12-22 為 Stable Ready 消息日期，非套件更新日期；台灣 Stable rollout 尚未開始",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 14 Ultra HyperOS 4 Stable Ready 消息",
+          "url": "https://t.me/TECH_MUKUL/85471"
+        }
+      ],
+      "verification": "台灣版 OS4.0.1.0.XNATWXM 已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
+      "notes": "台灣版 Xiaomi 14 Ultra HyperOS 4 OS4.0.1.0.XNATWXM（Android 17，TWXM）已進入 Stable Ready 階段，但穩定版尚未開始 rollout。2026-12-22 為消息日期，非套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5；待正式 Stable rollout 或套件資料出現後再更新。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/608_item_my/02/04/2024/8a79b6fc3889b267870fe7224b725630.png",
+      "image_source": "沿用 Xiaomi 14 Ultra Internal Beta 卡片官方產品圖"
     }
   ],
   "device_types": {
