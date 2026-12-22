@@ -677,8 +677,8 @@
       "version": "OS4.0.1.0.XOCTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-15",
-      "release_date_note": "2026-12-15 為台灣 Beta testers 推送消息日期；後續同版本於 12/17 進入 Public Release",
+      "release_date": null,
+      "release_date_note": "2026-12-15 為 Beta testers 推送消息日期，非韌體套件索引日期；同版本後續於 12/17 進入 Public Release",
       "packages": [
         {
           "type": "Recovery ROM",
