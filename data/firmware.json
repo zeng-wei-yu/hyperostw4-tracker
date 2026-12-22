@@ -591,8 +591,8 @@
       "device_type": "phone",
       "security_patch": "2026-11",
       "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
-      "image_url": "https://i02.appmifile.com/925_operator_sg/03/06/2026/26a053bd0f4ab186d8f810f14d02e72d.png",
-      "image_source": "Xiaomi 官方 CDN PNG 多配色產品展示圖"
+      "image_url": "https://i02.appmifile.com/411_item_tw/18/05/2026/02f4b0d522f804e4a5f7257ddec345dc.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "Xiaomi 17T Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     },
     {
       "number": "30",
@@ -997,8 +997,8 @@
       "verification": "已確認台灣 TWXM Internal Test PRE build；未找到可核實公開測試套件。",
       "notes": "台灣 Xiaomi 17T Pro（warhol_tw_global）HyperOS 4 早期 Internal Test build：OS4.0.260905.1.XPSTWXM.PRE，Android 17，日期 2026-09-05。PRE 為早期開發分支，與後續 OS4.0.1.0.XPSTWXM Stable 版本分開記錄；此筆不代表已公開提供 Beta OTA。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/925_operator_sg/03/06/2026/26a053bd0f4ab186d8f810f14d02e72d.png",
-      "image_source": "沿用 Xiaomi 17T Pro Stable 卡片產品圖"
+      "image_url": "https://i02.appmifile.com/411_item_tw/18/05/2026/02f4b0d522f804e4a5f7257ddec345dc.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "Xiaomi 17T Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     },
     {
       "number": "28",
