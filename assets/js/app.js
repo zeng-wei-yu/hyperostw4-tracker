@@ -47,7 +47,7 @@ const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const link = (url,label) => url ? '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>' : "";
 function card(x, displayNumber) {
   const packages = (x.packages || []).map(p => '<div class="package-row"><span>'+esc(p.type)+'</span><strong>'+esc(p.size || "大小待補")+'</strong>'+(p.url?link(p.url,"下載／查看"):"")+'</div>').join("");
-  const sources = (x.sources || []).map(s => link(s.url,s.label)).join("");
+  const sources = x.category === "unconfirmed" ? (x.sources || []).map(s => link(s.url,s.label)).join("") : "";
   const deviceType = x.device_type === "tablet" ? "平板" : "手機";
   const models = x.models && x.models.length ? '<p class="model-alias">適用型號：'+x.models.map(esc).join("・")+'</p>' : "";
   const facts = [["HyperOS 4 版本",x.version],["Android",x.android],["發布日期",x.release_date||x.release_date_note||"待補／待核實"],["建置日期",x.build_date||"未提供"],["安全性更新",x.security_patch||"尚未提供"],["MD5",x.md5||"待補／待核實"]]
