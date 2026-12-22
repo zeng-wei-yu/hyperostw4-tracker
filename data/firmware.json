@@ -230,7 +230,7 @@
     {
       "number": "04",
       "category": "stable",
-      "stage": "Stable Ready",
+      "stage": "Ready Release",
       "device": "Xiaomi 15T Pro",
       "codename": "klimt_tw_global",
       "version": "OS4.0.1.0.XOSTWXM",
@@ -610,7 +610,7 @@
     {
       "number": "15",
       "category": "unconfirmed",
-      "stage": "Stable Ready",
+      "stage": "Ready Release",
       "device": "POCO X8 Pro",
       "codename": "klee_tw_global",
       "version": "OS4.0.2.0.XPJTWXM",
@@ -635,7 +635,7 @@
     {
       "number": "16",
       "category": "unconfirmed",
-      "stage": "Stable Ready",
+      "stage": "Ready Release",
       "device": "Xiaomi 14",
       "codename": "houji_tw_global",
       "version": "OS4.0.1.0.XNCTWXM",
