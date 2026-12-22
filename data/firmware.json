@@ -1326,8 +1326,8 @@
       "verification": "台灣版 OS4.0.1.0.XNPTWXM（TWXM）已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。此紀錄代表穩定版建置已就緒，不代表已開始正式推送。尚未取得可核實的 Recovery／Fastboot 套件，因此不填入套件大小或 MD5。Android 版本尚待確認。",
       "notes": "台灣 POCO F6（peridot_tw_global）HyperOS 4 Stable Ready 紀錄，版本 OS4.0.1.0.XNPTWXM。2026-12-23 為消息日期，非套件更新日期。來源明確表示 Stable rollout 尚未開始，因此目前不視為正式發布或已可下載。Android 版本及 Recovery／Fastboot 套件資訊尚待確認。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f6/PC/44726d5abef8ddfc1866f273af249552.jpg",
-      "image_source": "POCO F6 台灣官方產品頁圖片；Xiaomi 官方 CDN"
+      "image_url": "https://i02.appmifile.com/770_item_tw/21/05/2024/b4e9ab015543cce4cc8bdf9c05171e31.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "POCO F6 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     }
   ],
   "device_types": {
