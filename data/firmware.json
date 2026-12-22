@@ -637,8 +637,8 @@
       "verification": "使用者提供的台灣完整發布資訊確認 Xiaomi 17T、OS4.0.1.0.XPTTWXM（TWXM）、Android 17、Public Release、安全性更新 2026 年 11 月、發布日期 2026-12-22，並提供 8.2 GB Recovery ROM 直連。先前 2026-12-22 的 Rollout Started 公告作為推送開始紀錄保留。MD5 未提供，故不推算或填寫。",
       "notes": "台灣版 Xiaomi 17T HyperOS 4 OS4.0.1.0.XPTTWXM 已進入 Public Release。Android 17，安全性更新 2026-11，發布日期 2026-12-22。Recovery ROM 8.2 GB，使用者提供 Mirror 直連。檔名末段雖含識別字串，但未提供完整 MD5，故 MD5 欄保持空值。Changelog 連結另列來源。",
       "device_type": "phone",
-      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-17t/pc/abee331d4239f7408165d0493a0126b8.png",
-      "image_source": "Xiaomi 17T 官方產品頁產品展示圖；Xiaomi 台灣官方 CDN",
+      "image_url": "https://i02.appmifile.com/275_item_my/18/05/2026/000885a5369d22fb8944b068dc21c9a3.png",
+      "image_source": "Xiaomi 17T 黑色正反面官方產品展示圖；Xiaomi Malaysia 官方 CDN",
       "android": "Android 17",
       "security_patch": "2026-11"
     },
