@@ -1,6 +1,9 @@
 # 台灣 HyperOS 4 追蹤站
 **TW HyperOS 4 Tracker**
 
+由一位來自台灣的大學生，使用 ChatGPT 製作的一個小網站
+如果喜歡，不吝嗇在我的 Instagram 跟 Threads 點讚 👍
+
 專門整理台灣市場 Xiaomi、REDMI 與 POCO 手機及平板的 HyperOS 4 韌體資訊，追蹤版本、發布階段與可查證的下載來源。
 
 - **正式網站：** https://zeng-wei-yu.github.io/hyperostw4-tracker/
@@ -34,7 +37,6 @@
 | 標籤說明 | `labels.html` | 說明更新階段、ROM 類型及日期欄位 |
 | 回報窗口 | `report.html` | 提供社群平台及 Email 回報管道 |
 | 網站歷史暨彩蛋室 | `EasterEgg.html` | 記錄網站製作故事、版本沿革、幕後內容及訪客留言 |
-| 隱藏頁面 | `egg.html` | 獨立的隱藏彩蛋頁面 |
 
 ### 韌體列表特色
 
@@ -97,7 +99,6 @@
 ├── labels.html                # 標籤說明
 ├── report.html                # 回報窗口
 ├── EasterEgg.html             # 網站歷史暨彩蛋室
-├── egg.html                   # 隱藏彩蛋頁
 ├── README.md                  # 專案說明
 ├── assets/
 │   ├── css/
