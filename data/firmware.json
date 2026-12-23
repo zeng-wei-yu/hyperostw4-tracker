@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-23",
   "summary": {
-    "total": 43,
+    "total": 44,
     "stable": 14,
-    "unconfirmed": 29,
+    "unconfirmed": 30,
     "scope": [
       "phone",
       "tablet"
@@ -1416,6 +1416,35 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/31_item_tw/24/09/2024/92a6262336082865e92821f03f680f8c.png",
       "image_source": "Xiaomi 14T Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
+    },
+    {
+      "number": "44",
+      "category": "unconfirmed",
+      "stage": "Ready Release",
+      "device": "REDMI Note 14 Pro+ 5G",
+      "codename": "amethyst_tw_global",
+      "version": "OS4.0.1.0.XOPTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-12-23 為台灣 Stable Ready 消息日期，非套件更新日期；來源明確表示台灣 Stable rollout 尚未開始",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 REDMI Note 14 Pro+ 5G Stable Ready 公告（2026-12-23）",
+          "url": "https://t.me/TECH_MUKUL/86147"
+        },
+        {
+          "label": "REDMI Note 14 Pro+ 5G 台灣官方產品頁",
+          "url": "https://www.mi.com/tw/product/redmi-note-14-pro-plus-5g/"
+        }
+      ],
+      "verification": "台灣版 OS4.0.1.0.XOPTWXM（TWXM）已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。此紀錄代表穩定版建置已就緒，不代表已開始正式推送。此版本先前已有 Internal Beta 與 Beta Spotted 紀錄，本筆獨立保留 Ready Release 階段。尚未取得可核實的 Recovery／Fastboot 套件，因此不填入套件大小或 MD5。",
+      "notes": "台灣 REDMI Note 14 Pro+ 5G（amethyst_tw_global）HyperOS 4 OS4.0.1.0.XOPTWXM，Android 17。2026-12-23 確認為 Stable Ready，台灣 Stable rollout 尚未開始。此日期為狀態消息日期，非套件更新日期；目前沒有可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。既有 Internal Beta 與 Beta Spotted 歷史紀錄保留，不與本筆合併。",
+      "device_type": "phone",
+      "image_url": "https://i05.appmifile.com/993_item_uk/06/01/2025/80b55f94f6e733c9716b6fd07475d418.png?q=85&thumb=1",
+      "image_source": "REDMI Note 14 Pro+ 5G 官方產品渲染圖；Xiaomi UK 官方 CDN"
     }
   ],
   "device_types": {
