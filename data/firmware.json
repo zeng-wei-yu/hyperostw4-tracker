@@ -580,14 +580,14 @@
     {
       "number": "05",
       "category": "stable",
-      "stage": "Public Release",
+      "stage": "Full Release",
       "device": "Xiaomi 17T Pro",
       "codename": "warhol_tw_global",
       "version": "OS4.0.1.0.XPSTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": null,
-      "release_date_note": "Recovery ROM 資料頁標示 2026-12-08；Fastboot 資料頁標示 2026-12-14；另有索引標示 12-02，日期依套件／資料源而異",
+      "release_date": "2026-12-14",
+      "release_date_note": "2026-12-14 為台灣 Full Release／全面推送消息日期；Recovery ROM 與 Fastboot ROM 的套件索引日期分別記錄，不以公告日期覆蓋套件日期。",
       "packages": [
         {
           "type": "Recovery ROM",
@@ -615,12 +615,16 @@
         {
           "label": "版本資料交叉核對",
           "url": "https://rom.123wen.cn/en/firmware/xiaomi-17t-pro-warhol/tw/os4.0.1.0.xpstwxm/"
+        },
+        {
+          "label": "台灣 Xiaomi 17T Pro HyperOS 4 Full Release 消息（2026-12-14）",
+          "url": "https://t.me/s/TECH_MUKUL?q=%23Xiaomi17TPro"
         }
       ],
-      "verification": "台灣 Stable Recovery ROM 已公開索引，版本 OS4.0.1.0.XPSTWXM。",
+      "verification": "台灣版 OS4.0.1.0.XPSTWXM（Android 17，TWXM）已於 2026-12-14 確認進入 Full Release，代表全面推送階段。既有 Recovery ROM 與 Fastboot ROM 資訊保留；不同資料站對套件日期的標示分開辨識，不與 Full Release 公告日期混為一談。",
       "device_type": "phone",
       "security_patch": "2026-11",
-      "notes": "版本 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。不同資料站對發布日期標示 12/02、Recovery 12/08、Fastboot 12/14，故不將不同套件日期硬合併成單一日期。Recovery 檔名 warhol_tw_global-ota_full-OS4.0.1.0.XPSTWXM-user-17.0-3701da0174.zip；Fastboot 檔名 warhol_tw_global_images_OS4.0.1.0.XPSTWXM_20261124.0000.00_17.0_tw_0c1d8df488.tgz。MD5 為 Recovery ROM。",
+      "notes": "台灣 Xiaomi 17T Pro（warhol_tw_global）HyperOS 4 OS4.0.1.0.XPSTWXM，Android 17，安全性更新 2026-11。2026-12-14 進入 Full Release／全面推送。Recovery 與 Fastboot ROM 資訊沿用既有已收錄資料；不同資料站對發布／套件日期標示 12/02、12/08、12/14，另有 Fastboot 檔名 build date 2026-11-24，均分開辨識，不將其混為同一日期。",
       "image_url": "https://i02.appmifile.com/411_item_tw/18/05/2026/02f4b0d522f804e4a5f7257ddec345dc.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "Xiaomi 17T Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     },
