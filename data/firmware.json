@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-26",
   "summary": {
-    "total": 45,
+    "total": 46,
     "stable": 15,
-    "unconfirmed": 30,
+    "unconfirmed": 31,
     "scope": [
       "phone",
       "tablet"
@@ -80,13 +80,13 @@
     {
       "number": "12",
       "category": "stable",
-      "stage": "Public Release",
+      "stage": "Full Release",
       "device": "POCO X7 Pro",
       "codename": "rodin_tw_global",
       "version": "OS4.0.1.0.XOJTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-25",
       "packages": [
         {
           "type": "Recovery ROM",
@@ -112,14 +112,18 @@
         {
           "label": "Recovery ROM 韌體資料與 MD5",
           "url": "https://xmfirmwareupdater.com/hyperos/rodin/stable/OS4.0.1.0.XOJTWXM/"
+        },
+        {
+          "label": "台灣 Full Release／Rollout Completed 公告（2026-12-25）",
+          "url": "https://t.me/s/TECH_MUKUL?after=85654"
         }
       ],
-      "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）Recovery ROM 韌體索引日期為 2026-12-17；2026-12-21 另有台灣 Public Release 消息。Recovery ROM 7.1 GB，MD5 已由韌體索引確認。",
-      "notes": "台灣版 HyperOS 4 版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM 套件日期為 2026-12-17，套件大小 7.1 GB，MD5：c7a5457adda216a3aa4d02e9c7965578。2026-12-21 為 Public Release 消息日期，不覆蓋套件日期。Changelog（Basic experience）包含系統負載與記憶體使用最佳化、工作負載排程、CPU/GPU 功耗改善及遊戲幀率穩定性調整。",
+      "verification": "台灣版 OS4.0.1.0.XOJTWXM（Android 17，TWXM）已於 2026-12-25 出現 Full Release／Rollout Completed 公告。Recovery ROM 韌體索引日期為 2026-12-17；套件大小與 MD5 沿用已核實資料。",
+      "notes": "台灣版 HyperOS 4 版本 OS4.0.1.0.XOJTWXM，Android 17，安全性更新 2026 年 11 月。Recovery ROM 套件日期為 2026-12-17，套件大小 7.1 GB，MD5：c7a5457adda216a3aa4d02e9c7965578。2026-12-21 為 Public Release 消息日期，2026-12-25 為 Full Release／Rollout Completed 公告日期。Changelog（Basic experience）包含系統負載與記憶體使用最佳化、工作負載排程、CPU/GPU 功耗改善及遊戲幀率穩定性調整。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/51_item_tw/14/01/2025/f0de10178a6402fcc046252635d48668.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "POCO X7 Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN",
-      "release_date_note": "Recovery ROM 韌體索引日期為 2026-12-17；2026-12-21 為台灣 Public Release 消息日期，兩者分開記錄",
+      "release_date_note": "Recovery ROM 韌體索引日期為 2026-12-17；2026-12-21 為 Public Release 消息日期；2026-12-25 為台灣 Full Release／Rollout Completed 公告日期，三者分開記錄",
       "security_patch": "2026-11"
     },
     {
@@ -923,21 +927,21 @@
       "stage": "Internal Beta",
       "device": "Xiaomi MIX Flip",
       "codename": "ruyi_tw_global",
-      "version": "OS4.0.0.1.XNITWXM",
+      "version": "OS4.0.0.2.XNITWXM",
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
-      "release_date_note": "來源於 2026 年 9 月標示 Taiwan Beta；未取得可確認的精確套件日期",
+      "release_date_note": "2026-11-06 為台灣 Internal Test 偵測日期，非套件更新日期",
       "packages": [],
       "md5": null,
       "sources": [
         {
-          "label": "台灣 Internal Beta 公告（2026-09-29）",
-          "url": "https://t.me/miui_download/32781"
+          "label": "台灣 Internal Beta 偵測（2026-11-06）",
+          "url": "https://t.me/s/miui_download/37539"
         }
       ],
-      "verification": "已找到台灣 TWXM Beta 版本 OS4.0.0.1.XNITWXM；來源未提供可核實公開套件資訊。",
-      "notes": "台灣版 Xiaomi MIX Flip HyperOS 4 測試版本 OS4.0.0.1.XNITWXM（Android 17）。更新追蹤來源於 2026 年 9 月標示 Taiwan／Beta。未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不填入推測資料。",
+      "verification": "已確認 Xiaomi MIX Flip 台灣 TWXM Internal Beta 更新至 OS4.0.0.2.XNITWXM，來源標示 Internal Test，偵測日期為 2026-11-06。較早的 OS4.0.0.1.XNITWXM 已由此較新版本取代作為最新同階段紀錄；沒有可核實的公開套件資訊。",
+      "notes": "台灣版 Xiaomi MIX Flip HyperOS 4 最新可確認 Internal Beta 為 OS4.0.0.2.XNITWXM（Android 17）。2026-11-06 偵測到此版本；先前 OS4.0.0.1.XNITWXM 為較早的同階段版本，不另保留為最新卡片。未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此不填入推測資料。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/562_operatorx_operatorx_opx/26/09/2024/dbd8ab2e47beb33c1e0b9aa96287b35c.png?q=85&thumb=1&w=500",
       "image_source": "Xiaomi MIX Flip 官方產品圖；Xiaomi 官方 CDN"
@@ -1123,21 +1127,25 @@
       "stage": "Ready Release",
       "device": "Xiaomi 14 Ultra",
       "codename": "aurora_tw_global",
-      "version": "OS4.0.1.0.XNATWXM",
+      "version": "OS4.0.2.0.XNATWXM",
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
-      "release_date_note": "2026-12-22 為 Stable Ready 消息日期，非套件更新日期；台灣 Stable rollout 尚未開始",
+      "release_date_note": "2026-12-26 查核時已找到台灣 Stable Ready 消息；此為消息查核日期，非套件更新日期，且 Stable rollout 尚未開始",
       "packages": [],
       "md5": null,
       "sources": [
         {
           "label": "台灣 Stable Ready 公告（2026-12-12）",
           "url": "https://t.me/TECH_MUKUL/85471"
+        },
+        {
+          "label": "台灣 Xiaomi 14 Ultra OS4.0.2.0.XNATWXM Stable Ready 公告",
+          "url": "https://t.me/s/TECH_MUKUL?after=86116&q=%23hyperos4"
         }
       ],
-      "verification": "台灣版 OS4.0.1.0.XNATWXM 已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
-      "notes": "台灣版 Xiaomi 14 Ultra HyperOS 4 OS4.0.1.0.XNATWXM（Android 17，TWXM）已進入 Stable Ready 階段，但穩定版尚未開始 rollout。2026-12-22 為消息日期，非套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5；待正式 Stable rollout 或套件資料出現後再更新。",
+      "verification": "台灣版 Xiaomi 14 Ultra OS4.0.2.0.XNATWXM（Android 17，TWXM）已確認為 Stable Ready build；來源明確標示 Stable rollout 尚未開始。此版本取代先前 OS4.0.1.0.XNATWXM 作為最新 Ready Release 紀錄。尚未取得可核實 Recovery／Fastboot 套件，不視為已公開推送。",
+      "notes": "台灣版 Xiaomi 14 Ultra HyperOS 4 最新 Stable Ready 版本為 OS4.0.2.0.XNATWXM（Android 17，TWXM）。2026-12-26 查核時已找到此版本的 Stable Ready 消息；來源明確表示 Stable rollout 尚未開始。先前 OS4.0.1.0.XNATWXM 為較早 Ready 版本，不另保留為最新同階段卡片。尚未取得可核實 Recovery／Fastboot 套件、檔名、大小或 MD5。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/486_item_tw/27/02/2024/f8b536a9fc492bacf98b64dbb73248cb.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "Xiaomi 14 Ultra 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
@@ -1528,6 +1536,31 @@
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/993_item_uk/06/01/2025/80b55f94f6e733c9716b6fd07475d418.png?q=85&thumb=1",
       "image_source": "REDMI Note 14 Pro+ 5G 官方產品渲染圖；Xiaomi UK 官方 CDN"
+    },
+    {
+      "number": "46",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "POCO F8 Ultra",
+      "codename": "myron_tw_global",
+      "version": "OS4.0.0.3.XPMTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-11-05 為台灣 Internal Test 偵測日期，非套件更新日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Internal Beta 偵測（2026-11-05）",
+          "url": "https://t.me/s/miui_download/23570?q=%23myron"
+        }
+      ],
+      "verification": "已確認 POCO F8 Ultra（myron_tw_global）台灣 TWXM Internal Test 版本 OS4.0.0.3.XPMTWXM，偵測日期為 2026-11-05。這是獨立於既有 Stable Full Release 的測試階段紀錄；沒有可核實的公開 Recovery／Fastboot 套件資訊。",
+      "notes": "台灣版 POCO F8 Ultra HyperOS 4 Internal Beta 版本 OS4.0.0.3.XPMTWXM（Android 17），於 2026-11-05 偵測。既有 OS4.0.1.0.XPMTWXM Stable Full Release 紀錄保留，不與此測試階段合併。未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/42_item_tw/19/11/2025/2d9a46efce0cc2303efc55f5dfd5089e.png?thumb=1&w=840&h=840&f=webp&q=85",
+      "image_source": "POCO F8 Ultra 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
     }
   ],
   "device_types": {
