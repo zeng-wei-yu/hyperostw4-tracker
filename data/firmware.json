@@ -2,9 +2,9 @@
   "schema_version": 2,
   "last_updated": "2026-12-26",
   "summary": {
-    "total": 46,
+    "total": 48,
     "stable": 15,
-    "unconfirmed": 31,
+    "unconfirmed": 33,
     "scope": [
       "phone",
       "tablet"
@@ -1561,6 +1561,68 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/42_item_tw/19/11/2025/2d9a46efce0cc2303efc55f5dfd5089e.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "POCO F8 Ultra 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
+    },
+    {
+      "number": "47",
+      "category": "unconfirmed",
+      "stage": "Ready Release",
+      "device": "Xiaomi 13T",
+      "codename": "aristotle_tw_global",
+      "version": "OS4.0.1.0.XMFTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-12-26 為台灣 Stable Ready 消息日期，非套件更新日期；來源明確表示台灣 Stable rollout 尚未開始",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Stable Ready 公告（2026-12-26）",
+          "url": "https://t.me/TECH_MUKUL/86337"
+        },
+        {
+          "label": "Xiaomi 13T 台灣官方產品頁",
+          "url": "https://www.mi.com/tw/product/xiaomi-13t-leica/"
+        },
+        {
+          "label": "台灣 Xiaomi 13T HyperOS 4 Internal Beta 偵測紀錄",
+          "url": "https://t.me/s/miui_download?before=25076&q=%23aristotle_tw_global"
+        }
+      ],
+      "verification": "台灣版 Xiaomi 13T（aristotle_tw_global）HyperOS 4 OS4.0.1.0.XMFTWXM（Android 17，TWXM）已出現 Stable Ready 公告。來源明確表示目前僅為 Ready Stable build，台灣 Stable rollout 尚未開始。未取得可核實的 Recovery／Fastboot 套件，因此不填入套件大小或 MD5。",
+      "notes": "台灣版 Xiaomi 13T HyperOS 4 OS4.0.1.0.XMFTWXM（Android 17，TWXM）已進入 Stable Ready。2026-12-26 為公告消息日期，非套件更新日期；目前尚未開始 Stable rollout。未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。另有獨立 Internal Beta PRE 紀錄，兩個階段分開保留。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13t-leica/PC/0508e57c524312d8067dd2b3d28555fb.png",
+      "image_source": "Xiaomi 13T 台灣官方產品頁圖片；Xiaomi 官方 CDN"
+    },
+    {
+      "number": "48",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "Xiaomi 13T",
+      "codename": "aristotle_tw_global",
+      "version": "OS4.0.261007.1.XMFTWXM.PRE",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-10-07 為 Internal Test 偵測日期，非套件更新日期；PRE 為早期開發分支",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 Internal Test 偵測（2026-10-07）",
+          "url": "https://t.me/s/miui_download?before=25076&q=%23aristotle_tw_global"
+        },
+        {
+          "label": "Xiaomi 13T 台灣官方產品頁",
+          "url": "https://www.mi.com/tw/product/xiaomi-13t-leica/"
+        }
+      ],
+      "verification": "HyperOS Updates Download Telegram 索引記錄 Xiaomi 13T Taiwan OS4.0.261007.1.XMFTWXM.PRE（Android 17），偵測日期 2026-10-07。PRE 表示早期開發分支，不能據此認定為實際發放給測試者的 OTA。未取得可核實公開套件資訊。",
+      "notes": "台灣 Xiaomi 13T HyperOS 4 早期開發分支 OS4.0.261007.1.XMFTWXM.PRE，Android 17，於 2026-10-07 偵測。依追蹤站規則將 PRE 保留為 Internal Beta／早期開發紀錄，但此標記不代表實際 OTA 已發給測試者。沒有可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13t-leica/PC/0508e57c524312d8067dd2b3d28555fb.png",
+      "image_source": "Xiaomi 13T 台灣官方產品頁圖片；Xiaomi 官方 CDN"
     }
   ],
   "device_types": {
