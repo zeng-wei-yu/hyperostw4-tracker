@@ -178,39 +178,62 @@
     {
       "number": "13",
       "category": "stable",
-      "stage": "Public Release",
+      "stage": "Full Release",
       "device": "Xiaomi Pad Mini",
       "device_type": "tablet",
       "codename": "turner_tw_global",
       "version": "OS4.0.1.0.XAOTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-14",
+      "release_date": "2026-12-24",
       "build_date": null,
       "security_patch": "2026-11",
       "packages": [
         {
           "type": "Recovery ROM",
           "size": "6.8 GB",
-          "url": "https://hyperosupdate.com/firmware/turner_tw_global-Stable-OS4.0.1.0.XAOTWXM",
-          "source": "韌體資訊頁；頁面提供官方 CDN 下載入口"
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XAOTWXM/turner_tw_global-ota_full-OS4.0.1.0.XAOTWXM-user-17.0-cac59eaf0b.zip",
+          "source": "使用者提供的下載連結（Mirror）；套件大小與 MD5 由台灣韌體索引交叉確認"
+        },
+        {
+          "type": "Fastboot ROM",
+          "size": "7.8 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XAOTWXM/turner_tw_global_images_OS4.0.1.0.XAOTWXM_20261207.0000.00_17.0_tw_44e93caaaf.tgz",
+          "source": "使用者提供的下載連結（Mirror）；套件大小與 Fastboot 檔名由台灣韌體索引交叉確認"
         }
       ],
       "md5": "cac59eaf0b75c6f45a1421ccc8724556",
       "sources": [
         {
-          "label": "韌體與下載資訊",
-          "url": "https://hyperosupdate.com/firmware/turner_tw_global-Stable-OS4.0.1.0.XAOTWXM"
+          "label": "台灣 Xiaomi Pad Mini HyperOS 4 Full Release 公告（2026-12-24）",
+          "url": "https://t.me/TECH_MUKUL/86193"
         },
         {
-          "label": "版本資料交叉核對",
-          "url": "https://rom.123wen.cn/en/firmware/redmi-k-pad-turner/tw/os4.0.1.0.xaotwxm/"
+          "label": "HyperOS 4 Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XAOTWXM/turner_tw_global-ota_full-OS4.0.1.0.XAOTWXM-user-17.0-cac59eaf0b.zip"
+        },
+        {
+          "label": "Fastboot ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XAOTWXM/turner_tw_global_images_OS4.0.1.0.XAOTWXM_20261207.0000.00_17.0_tw_44e93caaaf.tgz"
+        },
+        {
+          "label": "台灣 Recovery ROM 韌體資料、套件大小與 MD5",
+          "url": "https://mirom.ezbox.idv.tw/en/phone/turner/"
+        },
+        {
+          "label": "台灣 Fastboot ROM 韌體索引與套件大小",
+          "url": "https://miuirom.org/tablets/xiaomi-pad-mini"
         }
       ],
-      "verification": "台灣 Stable Recovery ROM 已上架；12/18 有新版本發布紀錄",
-      "notes": "台灣市場正式名稱為 Xiaomi Pad Mini，平台代號 TURNER。OS4.0.1.0.XAOTWXM，Android 17，安全性更新 2026-11。索引日期 12/14；更新追蹤頻道於 12/18 記錄 Stable Recovery ROM，版本與 MD5 相符。尚未取得可直接寫入的 CDN 檔案網址，因此連至韌體資訊頁。",
+      "verification": "台灣版 OS4.0.1.0.XAOTWXM（Android 17，TWXM）於 2026-12-24 確認進入 Full Release。Recovery ROM 與 Fastboot ROM 下載連結由使用者提供；Recovery ROM 索引資料為 6.8 GB，MD5 cac59eaf0b75c6f45a1421ccc8724556；Fastboot ROM 索引資料為 7.8 GB，檔名 build date 為 2026-12-07。Recovery ROM 韌體索引日期為 2026-12-14，Fastboot ROM 索引日期為 2026-12-07；2026-12-24 是 Full Release 公告日期。原有 Public Release 階段更新為 Full Release，因屬同一版本的推送階段進展，不另建立重複韌體紀錄。",
+      "notes": "台灣市場正式名稱為 Xiaomi Pad Mini，平台代號 TURNER。OS4.0.1.0.XAOTWXM，Android 17，安全性更新 2026-11。2026-12-24 確認進入 Full Release。Recovery ROM 約 6.8 GB，MD5：cac59eaf0b75c6f45a1421ccc8724556；Fastboot ROM 約 7.8 GB。Recovery ROM 索引日期為 2026-12-14，Fastboot ROM 索引日期及檔名 build date 為 2026-12-07；Full Release 公告日期為 2026-12-24。原有 Public Release 狀態更新為 Full Release，不另建立重複紀錄。",
       "image_url": "https://i02.appmifile.com/70_operatorx_operatorx_opx/25/09/2025/91d1516ce6c4fcc7aad7274d0fd1ca36.png",
-      "image_source": "Xiaomi Pad Mini 官方紫色版本；Xiaomi Global 官方產品圖"
+      "image_source": "Xiaomi Pad Mini 官方紫色版本；Xiaomi Global 官方產品圖",
+      "release_date_note": "2026-12-24 為台灣 Full Release 公告日期；Recovery ROM 索引日期為 2026-12-14，Fastboot ROM 索引日期為 2026-12-07，日期類型分開記錄。"
     },
     {
       "number": "01",
