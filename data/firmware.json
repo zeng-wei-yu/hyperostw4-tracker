@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "summary": {
-    "total": 44,
-    "stable": 14,
+    "total": 45,
+    "stable": 15,
     "unconfirmed": 30,
     "scope": [
       "phone",
@@ -266,6 +266,66 @@
       "notes": "台灣版 Xiaomi 15（dada_tw_global）HyperOS 4 OS4.0.1.0.XOCTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-22 進入 Full Release。Recovery ROM 約 8.6 GB，MD5：85bfe8fa86f2062eaa469dac9924e23c；另提供 Fastboot ROM。Fastboot 套件大小及 MD5 未確認，不填入推測值。Fastboot 檔名標示 build date 2026-12-03，並非發布日期。",
       "build_date": "2026-12-03",
       "security_patch": "2026-11"
+    },
+    {
+      "number": "45",
+      "category": "stable",
+      "stage": "Full Release",
+      "device": "Xiaomi 17",
+      "codename": "pudding_tw_global",
+      "version": "OS4.0.2.0.XPCTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-24",
+      "release_date_note": "2026-12-24 為台灣 Full Release 公告日期；Recovery ROM 索引日期為 2026-12-17，Fastboot ROM 索引日期為 2026-12-24；套件檔名標示 build date 為 2026-12-03，日期類型分開記錄。",
+      "build_date": "2026-12-03",
+      "security_patch": "2026-12",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "7.7 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.2.0.XPCTWXM/pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip",
+          "source": "使用者提供的下載連結（Mirror）；套件大小與 MD5 由台灣韌體索引交叉確認"
+        },
+        {
+          "type": "Fastboot ROM",
+          "size": "9.4 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.2.0.XPCTWXM/pudding_tw_global_images_OS4.0.2.0.XPCTWXM_20261203.0000.00_17.0_tw_478a028174.tgz",
+          "source": "使用者提供的下載連結（Mirror）；套件大小由台灣韌體索引交叉確認"
+        }
+      ],
+      "md5": "b946ab99b9c55b7855729cd5f833fccc",
+      "sources": [
+        {
+          "label": "台灣 Xiaomi 17 HyperOS 4 Full Release 公告（2026-12-24）",
+          "url": "https://t.me/TECH_MUKUL/86190"
+        },
+        {
+          "label": "HyperOS 4 Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.2.0.XPCTWXM/pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip"
+        },
+        {
+          "label": "Fastboot ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.2.0.XPCTWXM/pudding_tw_global_images_OS4.0.2.0.XPCTWXM_20261203.0000.00_17.0_tw_478a028174.tgz"
+        },
+        {
+          "label": "台灣版 Recovery ROM 韌體資料、套件大小與 MD5",
+          "url": "https://mirom.ezbox.idv.tw/phone/pudding/"
+        },
+        {
+          "label": "台灣版 Stable Fastboot ROM 韌體索引",
+          "url": "https://mifirm.net/model/pudding.ttt"
+        }
+      ],
+      "verification": "台灣版 OS4.0.2.0.XPCTWXM（Android 17，TWXM）於 2026-12-24 確認進入 Full Release。Recovery ROM 與 Fastboot ROM 下載連結由使用者提供；Recovery ROM 大小 7.7 GB、MD5 b946ab99b9c55b7855729cd5f833fccc，Fastboot ROM 大小 9.4 GB，均有台灣版韌體索引交叉確認。Recovery ROM 索引日期為 2026-12-17，Fastboot ROM 索引日期為 2026-12-24；檔名 build date 為 2026-12-03。既有同版本 Mi Pilot 紀錄保留，另新增 Full Release 階段。",
+      "device_type": "phone",
+      "image_url": "https://mobileosupdates.com/wp-content/themes/miuidownload/devicephotos/pudding_3.webp",
+      "image_source": "MobileOSUpdates 裝置產品圖（使用者指定）",
+      "notes": "台灣 Xiaomi 17（pudding_tw_global）HyperOS 4 OS4.0.2.0.XPCTWXM，Android 17，安全性更新 2026 年 12 月。2026-12-24 進入 Full Release。Recovery ROM 約 7.7 GB，MD5：b946ab99b9c55b7855729cd5f833fccc；Fastboot ROM 約 9.4 GB。Recovery ROM 韌體索引日期為 2026-12-17，Fastboot ROM 索引日期為 2026-12-24；兩個套件檔名均標示 build date 2026-12-03，不能將 build date 當作發布日期。原有同版本 Mi Pilot 階段紀錄保留，不覆蓋歷史。"
     },
     {
       "number": "03",
