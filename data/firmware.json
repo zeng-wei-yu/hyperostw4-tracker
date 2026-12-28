@@ -36,19 +36,24 @@
     {
       "number": "04",
       "category": "stable",
-      "stage": "Public Release",
+      "stage": "Full Release",
       "device": "Xiaomi 15T Pro",
       "codename": "klimt_tw_global",
       "version": "OS4.0.1.0.XOSTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-18",
+      "release_date": "2026-12-28",
       "packages": [
         {
           "type": "Recovery ROM",
           "size": "7.6 GB",
           "url": "https://memeosupdates.com/hyperos/klimt/version/OS4.0.1.0.XOSTWXM",
           "source": "使用者提供的 MemeOS Updates Recovery ROM 下載資訊頁"
+        },
+        {
+          "type": "Fastboot ROM",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOSTWXM/klimt_tw_global_images_OS4.0.1.0.XOSTWXM_20261202.0000.00_17.0_tw_827f83b141.tgz",
+          "source": "使用者提供的 Fastboot ROM Mirror 直連"
         }
       ],
       "md5": "b5ff0aae8c816aa679d070f780b13862",
@@ -68,14 +73,19 @@
         {
           "label": "台灣版 Stable 韌體索引",
           "url": "https://hyperosupdate.com/firmware/klimt_tw_global-Stable-OS4.0.1.0.XOSTWXM"
+        },
+        {
+          "label": "Fastboot ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOSTWXM/klimt_tw_global_images_OS4.0.1.0.XOSTWXM_20261202.0000.00_17.0_tw_827f83b141.tgz"
         }
       ],
-      "verification": "台灣版 OS4.0.1.0.XOSTWXM（Android 17，TWXM）已於 2026-12-18 出現 Public Release 公告，並提供 Recovery ROM 下載資訊頁。先前 2026-12-14 的 Stable Ready 紀錄已更新為 Public Release；此處保留既有韌體索引的套件大小與 MD5。",
+      "verification": "台灣版 OS4.0.1.0.XOSTWXM（Android 17，TWXM）於 2026-12-28 確認進入 Full Release。Recovery ROM 與 Fastboot ROM 直連由使用者提供；Recovery ROM MD5 由台灣版韌體索引交叉核對。Recovery ROM 約 7.6 GB，與既有台灣韌體索引資料一致。 Fastboot ROM 檔名 build date 為 2026-12-02；目前未取得可核實的 Fastboot 套件大小，故不填入。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
       "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
-      "notes": "台灣版 Xiaomi 15T Pro HyperOS 4 OS4.0.1.0.XOSTWXM（Android 17，TWXM）已於 2026-12-18 進入 Public Release。Recovery ROM 約 7.6 GB，MD5：b5ff0aae8c816aa679d070f780b13862；下載資訊頁由 MemeOS Updates 提供。Changelog（Basic experience）包含降低系統負載與記憶體使用、精準工作負載排程、CPU／GPU 功耗最佳化、圖形渲染與遊戲幀率穩定性改善。先前 Stable Ready 記錄已更新為正式發布，不另建立重複卡片。",
-      "release_date_note": "2026-12-18 為台灣 Public Release 消息及 Recovery ROM 頁面標示日期；與先前 2026-12-14 的 Stable Ready／韌體索引紀錄分開辨識"
+      "notes": "台灣版 Xiaomi 15T Pro HyperOS 4 OS4.0.1.0.XOSTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-28 進入 Full Release。Recovery ROM 約 7.6 GB，MD5：b5ff0aae8c816aa679d070f780b13862；另提供 Fastboot ROM。Fastboot 套件大小未取得可靠索引資料，不填入推測值；檔名 build date 為 2026-12-02，與 Full Release 公告日期分開記錄。 原有 Public Release 階段更新為 Full Release，不另建立重複紀錄。",
+      "release_date_note": "2026-12-28 為台灣 Full Release 公告日期；Recovery ROM 索引日期與 Fastboot ROM 檔名 build date（2026-12-02）分開記錄。",
+      "security_patch": "2026-11"
     },
     {
       "number": "12",
@@ -718,22 +728,27 @@
     {
       "number": "30",
       "category": "stable",
-      "stage": "Public Release",
+      "stage": "Full Release",
       "device": "Xiaomi 17T",
       "codename": "chagall_tw_global",
       "version": "OS4.0.1.0.XPTTWXM",
       "region": "TWXM",
-      "release_date": "2026-12-22",
-      "release_date_note": "2026-12-22 為使用者提供的台灣 Public Release 公告所標示發布日期；目前沒有獨立韌體索引日期可供交叉確認。",
+      "release_date": "2026-12-28",
+      "release_date_note": "2026-12-28 為台灣 Full Release 公告日期；Recovery ROM 索引日期與 Fastboot ROM 檔名 build date（2026-12-09）分開記錄。",
       "packages": [
         {
           "type": "Recovery ROM",
           "size": "8.2 GB",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPTTWXM/chagall_tw_global-ota_full-OS4.0.1.0.XPTTWXM-user-17.0-5a58e40f69.zip",
           "source": "使用者提供的 Recovery ROM Mirror 直連"
+        },
+        {
+          "type": "Fastboot ROM",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPTTWXM/chagall_tw_global_images_OS4.0.1.0.XPTTWXM_20261209.0000.00_17.0_tw_d3bd1a0d7f.tgz",
+          "source": "使用者提供的 Fastboot ROM Mirror 直連"
         }
       ],
-      "md5": null,
+      "md5": "5a58e40f691549d947fe89343b75c250",
       "sources": [
         {
           "label": "台灣 Xiaomi 17T HyperOS 4 Public Release／Rollout Started 公告（2026-12-22）",
@@ -750,10 +765,18 @@
         {
           "label": "Recovery ROM 下載（Mirror）",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPTTWXM/chagall_tw_global-ota_full-OS4.0.1.0.XPTTWXM-user-17.0-5a58e40f69.zip"
+        },
+        {
+          "label": "Fastboot ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPTTWXM/chagall_tw_global_images_OS4.0.1.0.XPTTWXM_20261209.0000.00_17.0_tw_d3bd1a0d7f.tgz"
+        },
+        {
+          "label": "台灣版 Stable 韌體索引（套件資訊與 MD5）",
+          "url": "https://hyperosupdate.com/firmware/chagall_tw_global-Stable-OS4.0.1.0.XPTTWXM"
         }
       ],
-      "verification": "使用者提供的台灣完整發布資訊確認 Xiaomi 17T、OS4.0.1.0.XPTTWXM（TWXM）、Android 17、Public Release、安全性更新 2026 年 11 月、發布日期 2026-12-22，並提供 8.2 GB Recovery ROM 直連。先前 2026-12-22 的 Rollout Started 公告作為推送開始紀錄保留。MD5 未提供，故不推算或填寫。",
-      "notes": "台灣版 Xiaomi 17T HyperOS 4 OS4.0.1.0.XPTTWXM 已進入 Public Release。Android 17，安全性更新 2026-11，發布日期 2026-12-22。Recovery ROM 8.2 GB，使用者提供 Mirror 直連。檔名末段雖含識別字串，但未提供完整 MD5，故 MD5 欄保持空值。Changelog 連結另列來源。",
+      "verification": "台灣版 OS4.0.1.0.XPTTWXM（Android 17，TWXM）於 2026-12-28 確認進入 Full Release。Recovery ROM 與 Fastboot ROM 直連由使用者提供；Recovery ROM MD5 由台灣版韌體索引交叉核對。公告容量為 8.2 GB，韌體索引列出的 Recovery ROM 約 7.8 GB，存在容量標示差異，網站保留公告容量並註明差異。 Fastboot ROM 檔名 build date 為 2026-12-09；目前未取得可核實的 Fastboot 套件大小，故不填入。",
+      "notes": "台灣版 Xiaomi 17T HyperOS 4 OS4.0.1.0.XPTTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-28 進入 Full Release。Recovery ROM 約 8.2 GB，MD5：5a58e40f691549d947fe89343b75c250；另提供 Fastboot ROM。Fastboot 套件大小未取得可靠索引資料，不填入推測值；檔名 build date 為 2026-12-09，與 Full Release 公告日期分開記錄。發布公告容量 8.2 GB 與台灣韌體索引約 7.8 GB 有差異，本站暫保留公告容量並註明差異。 原有 Public Release 階段更新為 Full Release，不另建立重複紀錄。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/275_item_my/18/05/2026/000885a5369d22fb8944b068dc21c9a3.png",
       "image_source": "Xiaomi 17T 黑色正反面官方產品展示圖；Xiaomi Malaysia 官方 CDN",
