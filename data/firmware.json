@@ -2,8 +2,8 @@
   "schema_version": 2,
   "last_updated": "2026-12-28",
   "summary": {
-    "total": 49,
-    "stable": 16,
+    "total": 50,
+    "stable": 17,
     "unconfirmed": 33,
     "scope": [
       "phone",
@@ -1668,6 +1668,47 @@
       "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f9-ultra/pc/icon-screen39-1.png",
       "image_source": "POCO F9 Ultra 台灣官方產品頁圖片；Xiaomi 官方 CDN",
       "notes": "台灣 POCO F9 Ultra（songyuan_tw_global）HyperOS 4 OS4.0.1.0.XGNTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-28 進入 Public Release。Recovery ROM 依台灣韌體索引記錄為 8.4 GB，MD5：2940c60dc7a1247a8b1a93f9ea8312be。發布資訊所列 9.2GB 與索引 8.4G 有差異，故採用可交叉核對的索引數值。"
+    },
+    {
+      "number": "50",
+      "category": "stable",
+      "stage": "Public Release",
+      "device": "Xiaomi Pad 8 Pro",
+      "codename": "piano_tw_global",
+      "version": "OS4.0.1.0.XPYTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-28",
+      "release_date_note": "2026-12-28 為使用者提供之台灣 Public Release 公告日期；Recovery ROM 套件檔名含 build hash，但目前未取得可獨立核對的台灣索引日期。",
+      "security_patch": "2026-11",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "9.1 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPYTWXM/piano_tw_global-ota_full-OS4.0.1.0.XPYTWXM-user-17.0-f12b96f393.zip",
+          "source": "使用者提供的 Recovery ROM Mirror 連結及公告容量"
+        }
+      ],
+      "md5": null,
+      "sources": [
+        {
+          "label": "Recovery ROM 下載來源（Mirror，使用者提供）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPYTWXM/piano_tw_global-ota_full-OS4.0.1.0.XPYTWXM-user-17.0-f12b96f393.zip"
+        },
+        {
+          "label": "HyperOS 4 Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Xiaomi Pad 8 Pro 台灣官方產品頁",
+          "url": "https://www.mi.com/tw/product/xiaomi-pad-8-pro/"
+        }
+      ],
+      "verification": "版本尾碼 TWXM，對應台灣區域；2026-12-28 Public Release、Android 17、2026 年 11 月安全性更新及 9.1GB 容量依使用者提供的發布資訊記錄。Recovery ROM URL 檔名尾碼為 f12b96f393，但目前未找到可獨立核對完整 MD5 的台灣韌體索引，因此 MD5 保持 null。公開索引目前仍列出台灣舊版 HyperOS 3，尚未同步收錄此 HyperOS 4 版本；故本筆階段依提供的台灣 TWXM 公告記錄，並保留索引尚未同步的查證註記。",
+      "device_type": "tablet",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-pad-8-pro/pc/6502b28ba29a20350689b4692fcfaf88.png",
+      "image_source": "Xiaomi Pad 8 Pro 台灣官方產品頁圖片；Xiaomi 官方 CDN",
+      "notes": "台灣 Xiaomi Pad 8 Pro（piano_tw_global）HyperOS 4 OS4.0.1.0.XPYTWXM，Android 17，安全性更新 2026 年 11 月。依使用者提供的台灣發布資訊，2026-12-28 進入 Public Release。Recovery ROM 公告容量為 9.1 GB；目前無獨立可核實的完整 MD5，因此不填入推測值。"
     }
   ],
   "device_types": {
