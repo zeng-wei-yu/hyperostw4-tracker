@@ -47,8 +47,8 @@
         {
           "type": "Recovery ROM",
           "size": "7.6 GB",
-          "url": "https://memeosupdates.com/hyperos/klimt/version/OS4.0.1.0.XOSTWXM",
-          "source": "使用者提供的 MemeOS Updates Recovery ROM 下載資訊頁"
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOSTWXM/klimt_tw_global-ota_full-OS4.0.1.0.XOSTWXM-user-17.0-b5ff0aae8c.zip",
+          "source": "使用者提供的 Recovery ROM Mirror 直連；套件大小與 MD5 由台灣韌體索引交叉確認"
         },
         {
           "type": "Fastboot ROM",
@@ -77,6 +77,10 @@
         {
           "label": "Fastboot ROM 下載來源（Mirror）",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOSTWXM/klimt_tw_global_images_OS4.0.1.0.XOSTWXM_20261202.0000.00_17.0_tw_827f83b141.tgz"
+        },
+        {
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOSTWXM/klimt_tw_global-ota_full-OS4.0.1.0.XOSTWXM-user-17.0-b5ff0aae8c.zip"
         }
       ],
       "verification": "台灣版 OS4.0.1.0.XOSTWXM（Android 17，TWXM）於 2026-12-28 確認進入 Full Release。Recovery ROM 與 Fastboot ROM 直連由使用者提供；Recovery ROM MD5 由台灣版韌體索引交叉核對。Recovery ROM 約 7.6 GB，與既有台灣韌體索引資料一致。 Fastboot ROM 檔名 build date 為 2026-12-02；目前未取得可核實的 Fastboot 套件大小，故不填入。",
