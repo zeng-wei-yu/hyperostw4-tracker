@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-28",
   "summary": {
-    "total": 48,
-    "stable": 15,
+    "total": 49,
+    "stable": 16,
     "unconfirmed": 33,
     "scope": [
       "phone",
@@ -1623,6 +1623,51 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/568_item_tw/19/09/2023/3747e35b0f43a78c144c57c1ae2e1fc5.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "使用者提供的 Xiaomi 13T 台灣官方 CDN 產品圖片"
+    },
+    {
+      "number": "49",
+      "category": "stable",
+      "stage": "Public Release",
+      "device": "POCO F9 Ultra",
+      "codename": "songyuan_tw_global",
+      "version": "OS4.0.1.0.XGNTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2026-12-28",
+      "release_date_note": "2026-12-28 為台灣 Public Release 公告日期；與 Recovery ROM 韌體索引更新日期分開記錄。",
+      "security_patch": "2026-11",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "8.4 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XGNTWXM/songyuan_tw_global-ota_full-OS4.0.1.0.XGNTWXM-user-17.0-2940c60dc7.zip",
+          "source": "使用者提供的 Recovery ROM Mirror 連結；套件大小與 MD5 由台灣韌體索引交叉確認"
+        }
+      ],
+      "md5": "2940c60dc7a1247a8b1a93f9ea8312be",
+      "sources": [
+        {
+          "label": "台灣版 POCO F9 Ultra HyperOS 4 Recovery ROM 韌體資料、套件大小與 MD5",
+          "url": "https://mirom.ezbox.idv.tw/en/phone/songyuan/"
+        },
+        {
+          "label": "HyperOS 4 Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XGNTWXM/songyuan_tw_global-ota_full-OS4.0.1.0.XGNTWXM-user-17.0-2940c60dc7.zip"
+        },
+        {
+          "label": "POCO F9 Ultra 台灣官方產品頁",
+          "url": "https://www.mi.com/tw/product/poco-f9-ultra/"
+        }
+      ],
+      "verification": "台灣版 OS4.0.1.0.XGNTWXM（Android 17，TWXM）於 2026-12-28 進入 Public Release。Recovery ROM 檔名與 MD5 由台灣版韌體索引核對；索引記錄套件大小為 8.4G，MD5 為 2940c60dc7a1247a8b1a93f9ea8312be。使用者提供的發布資訊標示套件大小 9.2GB，與索引標示不同，網站採索引可查證的 8.4 GB，並保留差異說明。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f9-ultra/pc/icon-screen39-1.png",
+      "image_source": "POCO F9 Ultra 台灣官方產品頁圖片；Xiaomi 官方 CDN",
+      "notes": "台灣 POCO F9 Ultra（songyuan_tw_global）HyperOS 4 OS4.0.1.0.XGNTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-28 進入 Public Release。Recovery ROM 依台灣韌體索引記錄為 8.4 GB，MD5：2940c60dc7a1247a8b1a93f9ea8312be。發布資訊所列 9.2GB 與索引 8.4G 有差異，故採用可交叉核對的索引數值。"
     }
   ],
   "device_types": {
