@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "summary": {
-    "total": 50,
+    "total": 51,
     "stable": 17,
-    "unconfirmed": 33,
+    "unconfirmed": 34,
     "scope": [
       "phone",
       "tablet"
@@ -53,7 +53,8 @@
         {
           "type": "Fastboot ROM",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOSTWXM/klimt_tw_global_images_OS4.0.1.0.XOSTWXM_20261202.0000.00_17.0_tw_827f83b141.tgz",
-          "source": "使用者提供的 Fastboot ROM Mirror 直連"
+          "source": "使用者提供的 Fastboot ROM Mirror 直連；套件大小由 miuirom.org 與 MiFW 台灣索引交叉確認",
+          "size": "8.7 GB"
         }
       ],
       "md5": "b5ff0aae8c816aa679d070f780b13862",
@@ -81,13 +82,17 @@
         {
           "label": "Recovery ROM 下載來源（Mirror）",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XOSTWXM/klimt_tw_global-ota_full-OS4.0.1.0.XOSTWXM-user-17.0-b5ff0aae8c.zip"
+        },
+        {
+          "label": "台灣 Fastboot ROM 套件大小索引（miuirom.org）",
+          "url": "https://miuirom.org/phones/xiaomi-15t-pro"
         }
       ],
-      "verification": "台灣版 OS4.0.1.0.XOSTWXM（Android 17，TWXM）於 2026-12-28 確認進入 Full Release。Recovery ROM 與 Fastboot ROM 直連由使用者提供；Recovery ROM MD5 由台灣版韌體索引交叉核對。Recovery ROM 約 7.6 GB，與既有台灣韌體索引資料一致。 Fastboot ROM 檔名 build date 為 2026-12-02；目前未取得可核實的 Fastboot 套件大小，故不填入。",
+      "verification": "台灣版 OS4.0.1.0.XOSTWXM（Android 17，TWXM）於 2026-12-28 確認進入 Full Release。Recovery ROM 約 7.6 GB，MD5 由台灣版韌體索引交叉核對；Fastboot ROM 檔名 build date 為 2026-12-02，套件大小由 miuirom.org 與 MiFW 台灣索引交叉確認為約 8.7 GB。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/683_item_cz/19/09/2025/5ee16bacb68b9323125d3f571941b9c4.png",
       "image_source": "Xiaomi／POCO 官方 CDN PNG 產品素材",
-      "notes": "台灣版 Xiaomi 15T Pro HyperOS 4 OS4.0.1.0.XOSTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-28 進入 Full Release。Recovery ROM 約 7.6 GB，MD5：b5ff0aae8c816aa679d070f780b13862；另提供 Fastboot ROM。Fastboot 套件大小未取得可靠索引資料，不填入推測值；檔名 build date 為 2026-12-02，與 Full Release 公告日期分開記錄。 原有 Public Release 階段更新為 Full Release，不另建立重複紀錄。",
+      "notes": "台灣版 Xiaomi 15T Pro HyperOS 4 OS4.0.1.0.XOSTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-28 進入 Full Release。Recovery ROM 約 7.6 GB，MD5：b5ff0aae8c816aa679d070f780b13862；Fastboot ROM 約 8.7 GB，檔名 build date 為 2026-12-02，與 Full Release 公告日期分開記錄。",
       "release_date_note": "2026-12-28 為台灣 Full Release 公告日期；Recovery ROM 索引日期與 Fastboot ROM 檔名 build date（2026-12-02）分開記錄。",
       "security_patch": "2026-11"
     },
@@ -1129,21 +1134,25 @@
       "stage": "Internal Beta",
       "device": "Xiaomi 17T Pro",
       "codename": "warhol_tw_global",
-      "version": "OS4.0.260905.1.XPSTWXM.PRE",
+      "version": "OS4.0.261108.1.XPSTWXM.PRE",
       "android": "Android 17",
       "region": "TWXM",
       "release_date": null,
-      "release_date_note": "2026-09-05 Internal Test PRE build 索引日期；非公開發布日期",
+      "release_date_note": "2026-11-08 為最新可查台灣 Internal Test PRE build 偵測日期，非公開發布日期",
       "packages": [],
       "md5": null,
       "sources": [
         {
           "label": "台灣 Internal Test PRE build 公告（2026-09-05）",
           "url": "https://t.me/miui_download/29093"
+        },
+        {
+          "label": "台灣 Xiaomi 17T Pro Internal Test PRE build（2026-11-08）",
+          "url": "https://t.me/s/miui_download/26086?q=%23warhol"
         }
       ],
-      "verification": "已確認台灣 TWXM Internal Test PRE build；未找到可核實公開測試套件。",
-      "notes": "台灣 Xiaomi 17T Pro（warhol_tw_global）HyperOS 4 早期 Internal Test build：OS4.0.260905.1.XPSTWXM.PRE，Android 17，日期 2026-09-05。PRE 為早期開發分支，與後續 OS4.0.1.0.XPSTWXM Stable 版本分開記錄；此筆不代表已公開提供 Beta OTA。",
+      "verification": "已確認台灣 TWXM Internal Test PRE build OS4.0.261108.1.XPSTWXM.PRE，偵測日期為 2026-11-08；此版本較原紀錄 OS4.0.260905.1.XPSTWXM.PRE 新。PRE 為早期開發分支，不代表實際發放 OTA 給測試者；未找到可核實公開測試套件。",
+      "notes": "台灣 Xiaomi 17T Pro（warhol_tw_global）HyperOS 4 早期 Internal Test build 更新為目前可查最新版本 OS4.0.261108.1.XPSTWXM.PRE，Android 17，2026-11-08 偵測。PRE 為早期開發分支，與 OS4.0.1.0.XPSTWXM Stable 版本分開記錄；此筆不代表已公開提供 Beta OTA 或實際發放 OTA 給測試者。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/411_item_tw/18/05/2026/02f4b0d522f804e4a5f7257ddec345dc.png?thumb=1&w=840&h=840&f=webp&q=85",
       "image_source": "Xiaomi 17T Pro 台灣官方產品圖片；Xiaomi 台灣官方 CDN"
@@ -1736,6 +1745,31 @@
       "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-pad-8-pro/pc/6502b28ba29a20350689b4692fcfaf88.png",
       "image_source": "Xiaomi Pad 8 Pro 台灣官方產品頁圖片；Xiaomi 官方 CDN",
       "notes": "台灣 Xiaomi Pad 8 Pro（piano_tw_global）HyperOS 4 OS4.0.1.0.XPYTWXM，Android 17，安全性更新 2026 年 11 月。依使用者提供的台灣發布資訊，2026-12-28 進入 Public Release。Recovery ROM 公告容量為 9.1 GB；目前無獨立可核實的完整 MD5，因此不填入推測值。"
+    },
+    {
+      "number": "51",
+      "category": "unconfirmed",
+      "stage": "Internal Beta",
+      "device": "POCO X8 Pro",
+      "codename": "klee_tw_global",
+      "version": "OS4.0.261104.1.XPJTWXM.PRE",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": null,
+      "release_date_note": "2026-11-04 為台灣 Internal Test PRE build 偵測日期，非公開發布日期",
+      "packages": [],
+      "md5": null,
+      "sources": [
+        {
+          "label": "台灣 POCO X8 Pro Internal Test PRE build（2026-11-04）",
+          "url": "https://t.me/s/miui_download/22496?q=%23klee"
+        }
+      ],
+      "verification": "已確認 POCO X8 Pro（klee_tw_global）台灣 TWXM Internal Test PRE build OS4.0.261104.1.XPJTWXM.PRE，偵測日期為 2026-11-04。PRE 為早期開發分支，不代表實際發放 OTA 給測試者；未找到可核實公開測試套件。",
+      "notes": "台灣 POCO X8 Pro（klee_tw_global）HyperOS 4 Internal Beta 早期開發分支 OS4.0.261104.1.XPJTWXM.PRE，Android 17，2026-11-04 偵測。此紀錄與既有 #15 OS4.0.2.0.XPJTWXM Ready Release 分開保留；PRE 不代表實際發放 OTA 給測試者。尚無可核實的公開 Recovery／Fastboot 套件。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/334_item_au/25/03/2026/5509f5f1c1f16f16f943a892b2ae22e8.png?q=85&thumb=1",
+      "image_source": "POCO X8 Pro 官方薄荷綠配色；Xiaomi Australia 官方產品圖"
     }
   ],
   "device_types": {
