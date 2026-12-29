@@ -848,25 +848,29 @@
     },
     {
       "number": "15",
-      "category": "unconfirmed",
-      "stage": "Ready Release",
+      "category": "stable",
+      "stage": "Public Release",
       "device": "POCO X8 Pro",
       "codename": "klee_tw_global",
       "version": "OS4.0.2.0.XPJTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": null,
-      "release_date_note": "2026-12-16 為首次 Stable Ready 消息日期；2026-12-22 為再次確認日期，兩者均非套件更新日期；台灣 Stable rollout 尚未開始",
+      "release_date": "2026-12-29",
+      "release_date_note": "2026-12-29 為使用者提供的 Threads OTA 收到回報日期，代表台灣版推送已開始；不代表所有裝置均已收到更新",
       "packages": [],
       "md5": null,
       "sources": [
+        {
+          "label": "台灣 POCO X8 Pro OTA 收到回報（Threads，2026-12-29）",
+          "url": "https://www.threads.com/share/GuNXp5SCe"
+        },
         {
           "label": "台灣 Stable Ready 公告（2026-12-16）",
           "url": "https://t.me/TECH_MUKUL/85740"
         }
       ],
-      "verification": "台灣版 OS4.0.2.0.XPJTWXM（Android 17，TWXM）已確認為 Stable build，來源明確標示 Currently READY as a Stable build，且 Stable rollout is not yet available。2026-12-16 為首次 Ready 消息；2026-12-22 再次確認仍處於 Ready 階段。尚未取得可核實的 Recovery／Fastboot 套件，因此不視為已公開推送。",
-      "notes": "台灣版 POCO X8 Pro HyperOS 4 OS4.0.2.0.XPJTWXM（Android 17，TWXM）目前為 Stable Ready。2026-12-16 為首次 Stable Ready 消息日期；2026-12-22 再次確認台灣 Stable rollout 尚未開始。兩者均為狀態消息日期，非套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5，因此維持 Ready Release，不視為公開推送。",
+      "verification": "台灣版 OS4.0.2.0.XPJTWXM（Android 17，TWXM）原先確認為 Stable Ready。2026-12-29 使用者提供 Threads 回報，確認台灣 POCO X8 Pro 已收到此版本 OTA，因此更新為 Public Release。此回報可證明推送已開始，但不代表已向所有裝置完成推送。尚未取得可核實的 Recovery／Fastboot 套件，因此 packages 維持空陣列，MD5 維持 null。",
+      "notes": "台灣版 POCO X8 Pro HyperOS 4 OS4.0.2.0.XPJTWXM，Android 17。2026-12-29 起有台灣使用者回報收到 OTA，狀態更新為 Public Release。OTA 採分批推送的可能性仍需留意，Public Release 不代表所有裝置都已收到更新。尚無可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/334_item_au/25/03/2026/5509f5f1c1f16f16f943a892b2ae22e8.png?q=85&thumb=1",
       "image_source": "POCO X8 Pro 官方薄荷綠配色；Xiaomi Australia 官方產品圖"
