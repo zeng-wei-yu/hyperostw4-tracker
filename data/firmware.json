@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "summary": {
     "total": 51,
     "stable": 17,
@@ -1199,18 +1199,33 @@
       "version": "OS4.0.1.0.XPLTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": null,
-      "release_date_note": "2026-12-22 為 Mi Pilot Rollout Started 消息日期，非套件更新日期",
-      "packages": [],
+      "release_date": "2026-12-30",
+      "release_date_note": "2026-12-30 為台灣 POCO X8 Pro Max Mi Pilot 更新公告日期；不代表 Public Release",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "7.6 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPLTWXM/dash_tw_global-ota_full-OS4.0.1.0.XPLTWXM-user-17.0-e20fd56fb9.zip",
+          "source": "使用者提供的 Recovery ROM Mirror 直連；容量依公告標示"
+        }
+      ],
       "md5": null,
       "sources": [
         {
           "label": "台灣 Mi Pilot Rollout Started 公告（2026-12-22）",
           "url": "https://t.me/TECH_MUKUL/85502"
+        },
+        {
+          "label": "台灣 POCO X8 Pro Max Mi Pilot Recovery ROM（2026-12-30，使用者提供）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XPLTWXM/dash_tw_global-ota_full-OS4.0.1.0.XPLTWXM-user-17.0-e20fd56fb9.zip"
+        },
+        {
+          "label": "HyperOS 4 Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
         }
       ],
-      "verification": "來源明確標示 Mi Pilot Release Alert 及 Rollout Started。此紀錄代表 Mi Pilot 測試推送已開始，不代表 Public Release 或所有使用者均可取得更新。尚未取得可核實的 Recovery／Fastboot 套件資料。",
-      "notes": "台灣版 POCO X8 Pro Max HyperOS 4 OS4.0.1.0.XPLTWXM 已開始 Mi Pilot 推送。2026-12-22 為消息日期，非套件更新日期。尚未取得可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。",
+      "verification": "台灣版 POCO X8 Pro Max（dash_tw_global）OS4.0.1.0.XPLTWXM，Android 17，TWXM，狀態為 Mi Pilot Release。2026-12-22 已有 Mi Pilot Rollout Started 消息；2026-12-30 再有更新公告並提供 Recovery ROM Mirror，公告標示套件大小 7.6 GB。下載 URL 檔名尾碼含 e20fd56fb9，但未取得完整 MD5，故 MD5 維持 null。此版本仍屬 Mi Pilot，不代表 Public Release。",
+      "notes": "台灣 POCO X8 Pro Max HyperOS 4 OS4.0.1.0.XPLTWXM，Android 17，安全性更新 2026 年 11 月。Mi Pilot 推送於 2026-12-22 開始；2026-12-30 更新公告提供 Recovery ROM Mirror，容量 7.6 GB。檔名尾碼 e20fd56fb9 不是完整 MD5，故不填入 MD5。仍維持 Mi Pilot 階段，尚非公開正式推送。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/968_item_it/12/03/2026/ecbfe2e5b00446fd613071d6ecabe44f.png?q=85&thumb=1",
       "image_source": "POCO X8 Pro Max 官方淺藍色版本；Xiaomi Italia 官方產品圖"
