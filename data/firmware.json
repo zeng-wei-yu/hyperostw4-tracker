@@ -848,20 +848,35 @@
     },
     {
       "number": "15",
-      "category": "stable",
-      "stage": "Public Release",
+      "category": "unconfirmed",
+      "stage": "Mi Pilot",
       "device": "POCO X8 Pro",
       "codename": "klee_tw_global",
       "version": "OS4.0.2.0.XPJTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-29",
-      "release_date_note": "2026-12-29 為使用者提供的 Threads OTA 收到回報日期，代表台灣版推送已開始；不代表所有裝置均已收到更新",
-      "packages": [],
+      "release_date": "2026-12-30",
+      "release_date_note": "2026-12-30 為台灣 POCO X8 Pro Mi Pilot 更新公告日期；2026-12-29 的單一 OTA 收到回報不足以證明已進入一般 Public Release，故依明確標示的 Mi Pilot 資訊記錄。",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "7.6 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.2.0.XPJTWXM/klee_tw_global-ota_full-OS4.0.2.0.XPJTWXM-user-17.0-38bb6c3649.zip",
+          "source": "使用者提供的 Recovery ROM Mirror 直連；公告標示套件大小 7.6GB"
+        }
+      ],
       "md5": null,
       "sources": [
         {
-          "label": "台灣 POCO X8 Pro OTA 收到回報（Threads，2026-12-29）",
+          "label": "台灣 POCO X8 Pro Mi Pilot Release 公告（2026-12-30）",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "Recovery ROM 下載來源（Mirror）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.2.0.XPJTWXM/klee_tw_global-ota_full-OS4.0.2.0.XPJTWXM-user-17.0-38bb6c3649.zip"
+        },
+        {
+          "label": "先前台灣 POCO X8 Pro OTA 收到回報（Threads，2026-12-29）",
           "url": "https://www.threads.com/share/GuNXp5SCe"
         },
         {
@@ -869,8 +884,8 @@
           "url": "https://t.me/TECH_MUKUL/85740"
         }
       ],
-      "verification": "台灣版 OS4.0.2.0.XPJTWXM（Android 17，TWXM）原先確認為 Stable Ready。2026-12-29 使用者提供 Threads 回報，確認台灣 POCO X8 Pro 已收到此版本 OTA，因此更新為 Public Release。此回報可證明推送已開始，但不代表已向所有裝置完成推送。尚未取得可核實的 Recovery／Fastboot 套件，因此 packages 維持空陣列，MD5 維持 null。",
-      "notes": "台灣版 POCO X8 Pro HyperOS 4 OS4.0.2.0.XPJTWXM，Android 17。2026-12-29 起有台灣使用者回報收到 OTA，狀態更新為 Public Release。OTA 採分批推送的可能性仍需留意，Public Release 不代表所有裝置都已收到更新。尚無可核實的 Recovery／Fastboot 套件、檔名、大小或 MD5。",
+      "verification": "台灣版 POCO X8 Pro（klee_tw_global）OS4.0.2.0.XPJTWXM（Android 17，TWXM）於 2026-12-30 明確標示為 Mi Pilot Release，並提供 Recovery ROM Mirror，公告容量 7.6 GB。2026-12-29 的 Threads OTA 收到回報僅能證明有裝置收到更新，無法單獨證明已進入一般 Public Release，因此本筆依較明確的 Mi Pilot 階段標示。下載檔名尾碼 38bb6c3649 僅為部分 hash，非完整 MD5，故 MD5 保持 null。",
+      "notes": "台灣 POCO X8 Pro（klee_tw_global）HyperOS 4 OS4.0.2.0.XPJTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-30 公告標示 Mi Pilot Release。Recovery ROM 約 7.6 GB；檔名尾碼 38bb6c3649 不是完整 MD5，不填入推測值。2026-12-29 曾有 OTA 收到回報，但單一回報不足以確認一般 Public Release，故保留 Mi Pilot 階段。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/334_item_au/25/03/2026/5509f5f1c1f16f16f943a892b2ae22e8.png?q=85&thumb=1",
       "image_source": "POCO X8 Pro 官方薄荷綠配色；Xiaomi Australia 官方產品圖"
