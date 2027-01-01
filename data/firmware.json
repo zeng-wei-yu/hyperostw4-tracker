@@ -3,8 +3,8 @@
   "last_updated": "2027-01-01",
   "summary": {
     "total": 52,
-    "stable": 18,
-    "unconfirmed": 34,
+    "stable": 19,
+    "unconfirmed": 33,
     "scope": [
       "phone",
       "tablet"
@@ -848,15 +848,15 @@
     },
     {
       "number": "15",
-      "category": "unconfirmed",
-      "stage": "Mi Pilot",
+      "category": "stable",
+      "stage": "Public Release",
       "device": "POCO X8 Pro",
       "codename": "klee_tw_global",
       "version": "OS4.0.2.0.XPJTWXM",
       "android": "Android 17",
       "region": "TWXM",
-      "release_date": "2026-12-30",
-      "release_date_note": "2026-12-30 為台灣 POCO X8 Pro Mi Pilot 更新公告日期；2026-12-29 的單一 OTA 收到回報不足以證明已進入一般 Public Release，故依明確標示的 Mi Pilot 資訊記錄。",
+      "release_date": "2027-01-01",
+      "release_date_note": "2027-01-01 為非 Mi Pilot 一般使用者收到台灣 OTA 的友人回報日期，作為 Public Release 已開始推送的證據；不代表所有裝置均已收到更新。",
       "packages": [
         {
           "type": "Recovery ROM",
@@ -884,8 +884,8 @@
           "url": "https://t.me/TECH_MUKUL/85740"
         }
       ],
-      "verification": "台灣版 POCO X8 Pro（klee_tw_global）OS4.0.2.0.XPJTWXM（Android 17，TWXM）於 2026-12-30 明確標示為 Mi Pilot Release，並提供 Recovery ROM Mirror，公告容量 7.6 GB。2026-12-29 的 Threads OTA 收到回報僅能證明有裝置收到更新，無法單獨證明已進入一般 Public Release，因此本筆依較明確的 Mi Pilot 階段標示。下載檔名尾碼 38bb6c3649 僅為部分 hash，非完整 MD5，故 MD5 保持 null。",
-      "notes": "台灣 POCO X8 Pro（klee_tw_global）HyperOS 4 OS4.0.2.0.XPJTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-30 公告標示 Mi Pilot Release。Recovery ROM 約 7.6 GB；檔名尾碼 38bb6c3649 不是完整 MD5，不填入推測值。2026-12-29 曾有 OTA 收到回報，但單一回報不足以確認一般 Public Release，故保留 Mi Pilot 階段。",
+      "verification": "台灣版 POCO X8 Pro（klee_tw_global）OS4.0.2.0.XPJTWXM（Android 17，TWXM）原於 2026-12-30 標示為 Mi Pilot Release。2027-01-01 收到非 Mi Pilot 一般使用者 OTA 回報，據此確認台灣版 Public Release 已開始推送，並將同一版本紀錄由 Mi Pilot 更新為 Public Release，不另建立重複紀錄。此回報不代表所有裝置均已收到更新。Recovery ROM 約 7.6 GB；下載檔名尾碼 38bb6c3649 僅為部分 hash，非完整 MD5，因此 MD5 保持 null。",
+      "notes": "台灣 POCO X8 Pro（klee_tw_global）HyperOS 4 OS4.0.2.0.XPJTWXM，Android 17，安全性更新 2026 年 11 月。2026-12-30 曾公告 Mi Pilot Release；2027-01-01 收到非 Mi Pilot 一般使用者 OTA 回報，確認 Public Release 已開始推送。此日期為友人 OTA 收到回報日期，非所有裝置完成推送日期。Recovery ROM 約 7.6 GB；檔名尾碼 38bb6c3649 不是完整 MD5，不填入推測值。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/334_item_au/25/03/2026/5509f5f1c1f16f16f943a892b2ae22e8.png?q=85&thumb=1",
       "image_source": "POCO X8 Pro 官方薄荷綠配色；Xiaomi Australia 官方產品圖"
