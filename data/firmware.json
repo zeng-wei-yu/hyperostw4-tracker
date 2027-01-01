@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-01",
   "summary": {
-    "total": 51,
-    "stable": 17,
+    "total": 52,
+    "stable": 18,
     "unconfirmed": 34,
     "scope": [
       "phone",
@@ -1804,6 +1804,51 @@
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/334_item_au/25/03/2026/5509f5f1c1f16f16f943a892b2ae22e8.png?q=85&thumb=1",
       "image_source": "POCO X8 Pro 官方薄荷綠配色；Xiaomi Australia 官方產品圖"
+    },
+    {
+      "number": "52",
+      "category": "stable",
+      "stage": "Public Release",
+      "device": "REDMI 17 4G",
+      "codename": "leedsa_tw_global",
+      "version": "OS4.0.1.0.XDTTWXM",
+      "android": "Android 17",
+      "region": "TWXM",
+      "release_date": "2027-01-01",
+      "release_date_note": "2027-01-01 為使用者提供的台灣 Public Release 公告日期；非 Recovery ROM 套件檔名 build date。",
+      "security_patch": "2026-12",
+      "packages": [
+        {
+          "type": "Recovery ROM",
+          "size": "5.2 GB",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XDTTWXM/leedsa_tw_global-ota_full-OS4.0.1.0.XDTTWXM-user-17.0-0cd521cb0d.zip",
+          "source": "使用者提供的 Recovery ROM Mirror 直連及公告容量"
+        }
+      ],
+      "md5": null,
+      "sources": [
+        {
+          "label": "Recovery ROM 下載來源（Mirror，使用者提供）",
+          "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XDTTWXM/leedsa_tw_global-ota_full-OS4.0.1.0.XDTTWXM-user-17.0-0cd521cb0d.zip"
+        },
+        {
+          "label": "HyperOS 4 Changelog",
+          "url": "https://t.me/TECH_MUKUL/82565"
+        },
+        {
+          "label": "REDMI 17 台灣官方產品頁",
+          "url": "https://www.mi.com/tw/product/redmi-17/"
+        },
+        {
+          "label": "REDMI 17 台灣官方規格頁",
+          "url": "https://www.mi.com/tw/product/redmi-17/specs/"
+        }
+      ],
+      "verification": "依使用者提供的台灣 REDMI 17 4G 發布資訊，版本 OS4.0.1.0.XDTTWXM（Android 17，TWXM）於 2027-01-01 標示為 Public Release，安全性更新為 2026 年 12 月。Recovery ROM 連結由使用者提供，公告容量 5.2 GB。檔名尾碼 0cd521cb0d 僅為部分 hash，非完整 MD5，因此 MD5 保持 null。台灣官方產品頁名稱為 REDMI 17；本追蹤站依韌體 codename leedsa_tw_global 與此筆 4G 韌體資訊標示為 REDMI 17 4G，以區別既有 REDMI 17 5G（creek_tw_global）。",
+      "device_type": "phone",
+      "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-17/pc/bg-screen01-v2.png",
+      "image_source": "REDMI 17 台灣官方產品頁主視覺；Xiaomi 官方 CDN",
+      "notes": "台灣版 REDMI 17 4G（leedsa_tw_global）HyperOS 4 OS4.0.1.0.XDTTWXM，Android 17，安全性更新 2026 年 12 月。依使用者提供的發布資訊，2027-01-01 進入 Public Release。Recovery ROM 約 5.2 GB；檔名尾碼 0cd521cb0d 不是完整 MD5，因此不填入推測值。與 REDMI 17 5G（creek_tw_global）為不同機型，分開收錄。"
     }
   ],
   "device_types": {
