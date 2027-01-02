@@ -1231,6 +1231,10 @@
       "md5": null,
       "sources": [
         {
+          "label": "POCO X8 Pro Max 台灣 Recovery ROM 韌體資訊頁（MemeOS Updates，2027-01-02）",
+          "url": "https://memeosupdates.com/hyperos/dash/version/OS4.0.1.0.XPLTWXM"
+        },
+        {
           "label": "台灣 Mi Pilot Rollout Started 公告（2026-12-22）",
           "url": "https://t.me/TECH_MUKUL/85502"
         },
@@ -1243,8 +1247,8 @@
           "url": "https://t.me/TECH_MUKUL/82565"
         }
       ],
-      "verification": "台灣版 POCO X8 Pro Max（dash_tw_global）OS4.0.1.0.XPLTWXM，Android 17，TWXM，狀態為 Mi Pilot Release。2026-12-22 已有 Mi Pilot Rollout Started 消息；2026-12-30 再有更新公告並提供 Recovery ROM Mirror，公告標示套件大小 7.6 GB。下載 URL 檔名尾碼含 e20fd56fb9，但未取得完整 MD5，故 MD5 維持 null。此版本仍屬 Mi Pilot，不代表 Public Release。",
-      "notes": "台灣 POCO X8 Pro Max HyperOS 4 OS4.0.1.0.XPLTWXM，Android 17，安全性更新 2026 年 11 月。Mi Pilot 推送於 2026-12-22 開始；2026-12-30 更新公告提供 Recovery ROM Mirror，容量 7.6 GB。檔名尾碼 e20fd56fb9 不是完整 MD5，故不填入 MD5。仍維持 Mi Pilot 階段，尚非公開正式推送。",
+      "verification": "台灣版 POCO X8 Pro Max（dash_tw_global）OS4.0.1.0.XPLTWXM，Android 17，TWXM。2026-12-22 已有 Mi Pilot Rollout Started 消息；2026-12-30 提供 Recovery ROM Mirror，公告標示套件大小 7.6 GB。2027-01-02 MemeOS Updates 收錄此台灣版 Recovery ROM 資訊，並由 XiaomiTime／miui_download 的發布索引列為 #release。此索引標記與 Recovery ROM 可取得，不足以單獨證明一般非 Mi Pilot 使用者已收到 OTA；先前 Threads 回報者已確認為 Mi Pilot 測試人員，因此本站仍維持 Mi Pilot 階段，待一般使用者 OTA 證據再調整。下載 URL 檔名尾碼含 e20fd56fb9，但未取得完整 MD5，故 MD5 維持 null。",
+      "notes": "台灣 POCO X8 Pro Max HyperOS 4 OS4.0.1.0.XPLTWXM，Android 17，安全性更新 2026 年 11 月。Mi Pilot 推送於 2026-12-22 開始；2026-12-30 更新公告提供 Recovery ROM Mirror，容量 7.6 GB。2027-01-02 MemeOS Updates 新增台灣 Recovery ROM 資訊頁，XiaomiTime／miui_download 索引標示 #release；但這代表韌體發布／索引收錄，不足以證明一般使用者 OTA 已開始。先前 OTA 回報者確認是 Mi Pilot 測試人員，因此仍維持 Mi Pilot，尚非已確認的 Public Release。檔名尾碼 e20fd56fb9 不是完整 MD5，故不填入 MD5。",
       "device_type": "phone",
       "image_url": "https://i05.appmifile.com/968_item_it/12/03/2026/ecbfe2e5b00446fd613071d6ecabe44f.png?q=85&thumb=1",
       "image_source": "POCO X8 Pro Max 官方淺藍色版本；Xiaomi Italia 官方產品圖"
