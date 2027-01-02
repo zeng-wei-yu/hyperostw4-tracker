@@ -1840,6 +1840,10 @@
       "md5": null,
       "sources": [
         {
+          "label": "REDMI 17 4G 台灣 Recovery ROM 韌體資訊頁（MemeOS Updates，2027-01-02）",
+          "url": "https://memeosupdates.com/hyperos/leedsa/version/OS4.0.1.0.XDTTWXM"
+        },
+        {
           "label": "Recovery ROM 下載來源（Mirror，使用者提供）",
           "url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS4.0.1.0.XDTTWXM/leedsa_tw_global-ota_full-OS4.0.1.0.XDTTWXM-user-17.0-0cd521cb0d.zip"
         },
@@ -1856,11 +1860,11 @@
           "url": "https://www.mi.com/tw/product/redmi-17/specs/"
         }
       ],
-      "verification": "依使用者提供的台灣 REDMI 17 4G 發布資訊，版本 OS4.0.1.0.XDTTWXM（Android 17，TWXM）於 2027-01-01 標示為 Public Release，安全性更新為 2026 年 12 月。Recovery ROM 連結由使用者提供，公告容量 5.2 GB。檔名尾碼 0cd521cb0d 僅為部分 hash，非完整 MD5，因此 MD5 保持 null。台灣官方產品頁名稱為 REDMI 17；本追蹤站依韌體 codename leedsa_tw_global 與此筆 4G 韌體資訊標示為 REDMI 17 4G，以區別既有 REDMI 17 5G（creek_tw_global）。",
+      "verification": "依使用者提供的台灣 REDMI 17 4G 發布資訊，版本 OS4.0.1.0.XDTTWXM（Android 17，TWXM）於 2027-01-01 標示為 Public Release，安全性更新為 2026 年 12 月。Recovery ROM 連結由使用者提供，公告容量 5.2 GB。檔名尾碼 0cd521cb0d 僅為部分 hash，非完整 MD5，因此 MD5 保持 null。台灣官方產品頁名稱為 REDMI 17；本追蹤站依韌體 codename leedsa_tw_global 與此筆 4G 韌體資訊標示為 REDMI 17 4G，以區別既有 REDMI 17 5G（creek_tw_global）。 2027-01-02 MemeOS Updates 新增同版本台灣 Recovery ROM 資訊頁，頁面標題並列 POCO C95 Pro 與 REDMI 17 4G；此為同一 leedsa_tw_global 韌體的跨市場名稱索引，不代表 POCO C95 Pro 已確認為台灣正式上市名稱，也不改變本站以 REDMI 17 4G 為主的台灣紀錄。頁面提供的 Changelog 摘要包含系統負載與記憶體使用最佳化、工作負載排程改善，以及 CPU／GPU 功耗與圖形渲染最佳化；原文摘要截斷於遊戲頻率調整段落，未推測補寫後續內容。",
       "device_type": "phone",
       "image_url": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-17/pc/bg-screen01-v2.png",
       "image_source": "REDMI 17 台灣官方產品頁主視覺；Xiaomi 官方 CDN",
-      "notes": "台灣版 REDMI 17 4G（leedsa_tw_global）HyperOS 4 OS4.0.1.0.XDTTWXM，Android 17，安全性更新 2026 年 12 月。依使用者提供的發布資訊，2027-01-01 進入 Public Release。Recovery ROM 約 5.2 GB；檔名尾碼 0cd521cb0d 不是完整 MD5，因此不填入推測值。與 REDMI 17 5G（creek_tw_global）為不同機型，分開收錄。"
+      "notes": "台灣版 REDMI 17 4G（leedsa_tw_global）HyperOS 4 OS4.0.1.0.XDTTWXM，Android 17，安全性更新 2026 年 12 月。依使用者提供的發布資訊，2027-01-01 進入 Public Release。Recovery ROM 約 5.2 GB；檔名尾碼 0cd521cb0d 不是完整 MD5，因此不填入推測值。與 REDMI 17 5G（creek_tw_global）為不同機型，分開收錄。 2027-01-02 MemeOS Updates 收錄同版本 Recovery ROM，頁面並列 POCO C95 Pro 與 REDMI 17 4G，屬同一 leedsa_tw_global 韌體索引，不因此新增 POCO C95 Pro 台灣機型紀錄。"
     }
   ],
   "device_types": {
